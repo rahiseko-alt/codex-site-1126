@@ -18,6 +18,7 @@
 | Paintbox | [sites/paint-box](sites/paint-box/README.md) |
 | nagi nail studio 日本向けネイルサロン | [sites/nagi-nail-tokyo](sites/nagi-nail-tokyo/README.md) |
 | Townhouse | [sites/townhouse](sites/townhouse/README.md) |
+| sui nail atelier Townhouse の日本向け版 | [sites/sui-nail-atelier](sites/sui-nail-atelier/README.md) |
 | EVER | [sites/ever](sites/ever/README.md) |
 | Chillhouse Soho | [sites/chillhouse-soho](sites/chillhouse-soho/README.md) |
 | Tenoverten | [sites/tenoverten](sites/tenoverten/README.md) |
