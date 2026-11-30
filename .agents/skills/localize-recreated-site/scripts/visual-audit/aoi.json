@@ -1,0 +1,39 @@
+{
+  "variants": [
+    {
+      "name": "ever",
+      "url": "https://www.ever.co.id/",
+      "waitUntilHidden": ".loader"
+    },
+    {
+      "name": "aoi",
+      "url": "https://aoi-beauty-atelier.kkoheikosehira.chatgpt.site/",
+      "waitUntilHidden": ".loader"
+    },
+    {
+      "name": "aoi-color-trial",
+      "url": "https://aoi-beauty-atelier.kkoheikosehira.chatgpt.site/",
+      "waitUntilHidden": ".loader",
+      "css": "aoi-probe.css"
+    }
+  ],
+  "scenes": [
+    {
+      "name": "hero",
+      "root": ".section_header83",
+      "text": [".section_header83 h1", ".scroll-down-text-copy"]
+    },
+    {
+      "name": "access",
+      "root": ".section_layout517 .layout517_card",
+      "scroll": ".section_layout517",
+      "offset": 0.93,
+      "settleMs": 1200,
+      "text": [
+        ".section_layout517 h2",
+        ".section_layout517 .layout517_content-wrapper p",
+        ".section_layout517 .layout517_content-wrapper .button"
+      ]
+    }
+  ]
+}

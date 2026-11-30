@@ -1,0 +1,8 @@
+/* Comparison only. Applied in the browser by audit.mjs. */
+.section_layout517 .layout517_card {
+  --_primitives---colors--color: #526759;
+}
+
+.section_layout517 .layout517_content-wrapper .button {
+  color: #4e664b;
+}
