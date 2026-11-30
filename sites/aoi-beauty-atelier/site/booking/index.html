@@ -26,13 +26,14 @@ const courses = {
   'lash-extension':'まつ毛エクステ','keratine-filler-lift':'まつ毛リフト','stem-cell-lash-regrowth':'まつ毛ケア',
   'brow-bomber':'眉スタイリング','brow-face-threading':'顔・眉のスレッディング','manicure':'マニキュア',
   'nail-art':'ネイルアート','pedicure':'ペディキュア','waxing':'ワックスケア','semi-permanent-makeup':'メイク相談',
-  'ever-body':'ボディケア','lips-blush':'リップカラー相談','semi-permanent-eyebrow':'眉メイク相談'
+  'body-care':'ボディケア','lips-blush':'リップカラー相談','semi-permanent-eyebrow':'眉メイク相談'
 };
 const form = document.querySelector('form');
 const selected = new URLSearchParams(location.search).get('course');
 const aliases = {
   'brow-wax':'brow-bomber','brow-waxing-copy':'brow-bomber','body-waxing':'waxing','face-waxing':'waxing',
-  'special-guest-how-korea':'semi-permanent-makeup','prenatal-calm-for-mama':'ever-body','wood-sculpt':'ever-body','signature-lymphatic-massage':'ever-body'
+  'special-guest-how-korea':'semi-permanent-makeup','prenatal-calm-for-mama':'body-care','wood-sculpt':'body-care','signature-lymphatic-massage':'body-care',
+  'ever-body':'body-care'
 };
 for (const [id,name] of Object.entries(courses)) {
   form.elements.course.add(new Option(name,name,false,(aliases[selected] || selected) === id));

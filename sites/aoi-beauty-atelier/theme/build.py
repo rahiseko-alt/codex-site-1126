@@ -165,7 +165,8 @@ def link(url):
     if url.startswith('tel:') or 'whatsapp' in info.netloc:
         return '/booking/'
     if path.startswith('/services/'):
-        return '/booking/?course=' + quote(path.rsplit('/',1)[-1])
+        course = path.rsplit('/',1)[-1]
+        return '/booking/?course=' + quote('body-care' if course == 'ever-body' else course)
     if path == '/services' or 'instagram' in info.netloc:
         return '#services'
     if path in ('/about-us','/post'):
@@ -212,6 +213,12 @@ class LocalizedPage(HTMLParser):
                 new = link(old)
             elif key == 'href' and name == 'link' and 'icon' in attrs.get('rel',''):
                 new = media(old)
+            elif key == 'href' and name == 'link' and attrs.get('rel') == 'canonical':
+                new = ORIGIN + '/'
+            elif key == 'data-src' and attrs.get('data-animation-type') == 'lottie':
+                animation = urlsplit(old).path.lower()
+                if animation.endswith(('_ever.logomotion.white.json', '_ever-logo.json')):
+                    new = '/assets/aoi-wordmark-motion.json'
             elif key == 'lang':
                 new = 'ja'
             elif key == 'content' and name == 'meta':
