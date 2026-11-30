@@ -80,7 +80,7 @@ PREFIX_TEXT = {
 PALETTE = {'#96846f':'#718472','#9b754d':'#61765e','#7a6047':'#3f574b','#9b764e':'#6c815f','#f9f6f1':'#f2f5ee','#fafafa':'#f7f8f3','#f0e9dc':'#e8efe6'}
 LOGOS = {693:'aoi',1602:'aoi brows',1527:'aoi body',1598:'aoi make',1620:'aoi nails',2477:'aoi atelier',1371:'aoi wax',1477:'aoi lash',1412:'aoi wax',1744:'aoi atelier'}
 BRANDS = ('lash','brow','nails','wax','spmu','body','house')
-ALT = {'hero.webp':'目元を整えたアトリエのイメージ','hero-mobile.webp':'目元を整えたアトリエのイメージ','studio.webp':'木とセージ色を基調にしたサロンのイメージ','portrait.webp':'やわらかい窓辺の光に包まれた人物'}
+ALT = {'hero.webp':'目元を整えたアトリエのイメージ','hero-mobile.webp':'目元を整えたアトリエのイメージ','access-portrait.webp':'白い椿を頬に添えた女性のポートレート','portrait.webp':'やわらかい窓辺の光に包まれた人物'}
 SECTIONS = {'section_layout468':'services', 'section_layout517':'access', 'section_header80':'story'}
 ATTR = re.compile(r'(\s)([\w:-]+)\s*=\s*(["\'])(.*?)\3',re.S)
 BG = re.compile(r"""url\(\s*(?:"([^"]+)"|'([^']+)'|([^)]*))\s*\)""")
@@ -118,7 +118,7 @@ def media(url):
         n = int(re.search(r'potongan-(\d+)',path)[1])-12
         return f'/assets/tile-{n}.webp'
     if 'homepage 7 cta' in path:
-        return '/assets/studio.webp'
+        return '/assets/access-portrait.webp'
     if 'ever model' in path:
         return '/assets/portrait.webp'
     if 'homepage mobile' in path:
@@ -220,6 +220,11 @@ class LocalizedPage(HTMLParser):
         section_id = next((SECTIONS[c] for c in tag_classes if c in SECTIONS),None)
         if section_id and 'id' not in attrs:
             tag = tag[:-1] + f' id="{section_id}">'
+        if name == 'img' and 'layout517_image' in tag_classes:
+            # Keep the same photograph in the expanding frame, with an independently framed mobile source.
+            tag = ('<picture style="display: contents">'
+                   '<source media="(max-width: 767px)" srcset="/assets/access-portrait-mobile.webp">'
+                   + tag + '</picture>')
         self.parts.append(tag)
 
     def handle_starttag(self,name,attrs):
