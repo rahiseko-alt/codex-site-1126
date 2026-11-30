@@ -1,0 +1,52 @@
+@font-face {
+  font-family: "aoi Japanese Display";
+  src: url("/assets/fonts/aoi-display-ja.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.section_header83 h1.is-custom,
+#access h2 {
+  font-family: "aoi Japanese Display", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  font-weight: 400;
+  line-break: strict;
+  word-break: auto-phrase;
+}
+
+.section_header83 h1.is-custom {
+  margin-inline: auto;
+  font-size: clamp(3.25rem, 6.8vw, 7rem);
+  line-height: 1.15;
+  letter-spacing: 0.025em;
+}
+
+.section_header83 .header83_absolute-btm {
+  bottom: 2.5%;
+}
+
+#access h2 {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  line-height: 1.35;
+  letter-spacing: 0.04em;
+}
+
+#access .layout517_content-wrapper p {
+  max-inline-size: 28em;
+  margin-inline: auto;
+  line-height: 1.65;
+  line-break: strict;
+  word-break: auto-phrase;
+}
+
+@media (max-width: 767px) {
+  .section_header83 .hero-text-wrapper {
+    top: 25svh;
+  }
+
+  .section_header83 h1.is-custom {
+    max-inline-size: 8em;
+    font-size: clamp(1.875rem, 10.2vw, 3.25rem);
+    text-shadow: 0 1px 0.65em #16261d;
+  }
+}

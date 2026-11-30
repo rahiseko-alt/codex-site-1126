@@ -37,7 +37,7 @@ TEXT = {
     'ENDLESS POSSIBILITY WITH':'自分に合うケアを','PERSONALISED':'一人ひとりに','SERVICES':'施術メニュー',
     'At EVER, no detail is overlooked. Each service is carefully crafted to complement your natural features—because true beauty is personal':'日常の過ごし方やなりたい印象を伺い、その人に合ったメニューをご提案します。',
     'CHECK ALL SERVICES':'施術をすべて見る','Your Moment of Glow':'自分を整える時間を','Begins Here':'ここから',
-    'Let’s make this about you. A quiet moment for thoughtful treatments designed to restore balance and highlight your natural charm. Because feeling good starts here.':'忙しい日常から少し離れて、手元や目元を整える時間。東京のアトリエを想定した予約デモをご覧いただけます。',
+    'Let’s make this about you. A quiet moment for thoughtful treatments designed to restore balance and highlight your natural charm. Because feeling good starts here.':'東京のアトリエで、目元と手元を丁寧に。ご来店前に、予約の流れをご覧いただけます。',
     'FIND US':'アクセス','Frequently Asked Questions':'よくある質問',"Didn't find the answer to your question?":'気になることはありますか？',
     'Send it to us by chat. We will be happy to answer you!':'施術を選ぶ前に、予約デモで流れを確認できます。','Contact':'お問い合わせ',
     'What type of payment is accepted?':'どの支払い方法に対応していますか？',
@@ -77,7 +77,7 @@ PREFIX_TEXT = {
     'iv.) The type of treatments':'選ぶデザインやオフの有無でも、所要時間は変わります。',
 }
 
-PALETTE = {'#96846f':'#718472','#9b754d':'#61765e','#7a6047':'#3f574b','#9b764e':'#6c815f','#f9f6f1':'#f2f5ee','#fafafa':'#f7f8f3','#f0e9dc':'#e8efe6'}
+PALETTE = {'#96846f':'#526759','#9b754d':'#61765e','#7a6047':'#3f574b','#9b764e':'#4e664b','#f9f6f1':'#f2f5ee','#fafafa':'#f7f8f3','#f0e9dc':'#e8efe6'}
 LOGOS = {693:'aoi',1602:'aoi brows',1527:'aoi body',1598:'aoi make',1620:'aoi nails',2477:'aoi atelier',1371:'aoi wax',1477:'aoi lash',1412:'aoi wax',1744:'aoi atelier'}
 BRANDS = ('lash','brow','nails','wax','spmu','body','house')
 ALT = {'hero.webp':'目元を整えたアトリエのイメージ','hero-mobile.webp':'目元を整えたアトリエのイメージ','access-portrait.webp':'白い椿を頬に添えた女性のポートレート','portrait.webp':'やわらかい窓辺の光に包まれた人物'}
@@ -294,7 +294,11 @@ def main():
     parser.close()
     (out/'index.html').write_text(''.join(parser.parts))
     stylesheet = next(out.rglob('*webflow.shared*.css'))
-    stylesheet.write_text(color_and_media(stylesheet.read_text()).replace('Bradfordll, Georgia, sans-serif','Bradfordll, Georgia, "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif'))
+    css = color_and_media(stylesheet.read_text()).replace(
+        'Bradfordll, Georgia, sans-serif',
+        'Bradfordll, Georgia, "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif',
+    )
+    stylesheet.write_text(css + '\n' + (ROOT/'theme/typography.css').read_text())
 
 
 if __name__ == '__main__':

@@ -19,6 +19,7 @@ python3 -m http.server 4223 --directory dist
 
 - `theme/index.source.html` は元のトップページ。元店舗のトラッキングと店舗情報の構造化データを除外している。
 - `theme/build.py` に、日本語、画像・動画パス、ロゴ、配色、サイト内リンクの対応がある。
+- `theme/typography.css` にヒーローとアクセス欄の和文見出し・位置・行間を指定する。見出し用の Noto Serif CJK JP のサブセットとライセンスは `site/assets/fonts/` にある。
 - `site/assets/` は今回の写真・イラスト・ロゴ・動画。背景動画は生成写真に緩やかなカメラ移動を加えた素材。
 - `site/__assets/` はWebflow、GSAP、Flickity、Lenisの取得済み依存。ビルドでCSSの素材・配色と日本語のフォント候補を差し替える。演出用のJavaScriptは変更しない。
 - `site/booking/` で日本時間の予約確認を試せる。
