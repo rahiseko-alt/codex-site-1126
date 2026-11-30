@@ -81,6 +81,17 @@ PALETTE = {'#96846f':'#718472','#9b754d':'#61765e','#7a6047':'#3f574b','#9b764e'
 LOGOS = {693:'aoi',1602:'aoi brows',1527:'aoi body',1598:'aoi make',1620:'aoi nails',2477:'aoi atelier',1371:'aoi wax',1477:'aoi lash',1412:'aoi wax',1744:'aoi atelier'}
 BRANDS = ('lash','brow','nails','wax','spmu','body','house')
 ALT = {'hero.webp':'目元を整えたアトリエのイメージ','hero-mobile.webp':'目元を整えたアトリエのイメージ','access-portrait.webp':'白い椿を頬に添えた女性のポートレート','portrait.webp':'やわらかい窓辺の光に包まれた人物'}
+ALT.update({
+    'gallery-1.webp':'横から見たまつ毛の施術風景',
+    'gallery-2.webp':'鏡を使って眉の仕上がりを確認する場面',
+    'gallery-3.webp':'真上から見たネイルの色見本と手元',
+    'gallery-4.webp':'ワックスケアの道具を準備する手元',
+    'gallery-5.webp':'鏡の前でリップカラーを相談する二人',
+    'gallery-6.webp':'奥行きのある室内でボディケアを行う施術者',
+    'gallery-7.webp':'サロンの受付を人が通り過ぎる様子',
+    'gallery-8.webp':'石の上に置いたケア用品と枝葉',
+    'closing-poster.webp':'窓に目を向ける女性の横顔',
+})
 SECTIONS = {'section_layout468':'services', 'section_layout517':'access', 'section_header80':'story'}
 ATTR = re.compile(r'(\s)([\w:-]+)\s*=\s*(["\'])(.*?)\3',re.S)
 BG = re.compile(r"""url\(\s*(?:"([^"]+)"|'([^']+)'|([^)]*))\s*\)""")
@@ -96,7 +107,7 @@ def media(url):
         stem = 'care' if 'personalized' in path else 'closing'
         return f'/assets/{stem}.{path.rsplit(".",1)[-1]}'
     if 'poster-000' in path:
-        return '/assets/care-poster.webp' if 'personalized' in path else '/assets/hero.webp'
+        return '/assets/care-poster.webp' if 'personalized' in path else '/assets/closing-poster.webp'
     if 'logo_ever' in path:
         label = re.search(r'logo_ever\s*(lash|brow|nails|wax|spmu|body|house)',path)
         return '/assets/logo-' + (label[1] if label else 'house') + '.webp'
@@ -104,10 +115,11 @@ def media(url):
         return '/assets/icon.png'
     if 'homepage 2 sub brands' in path:
         n = 1 if 'landscape-01' in path else 2 if 'sub brands-02' in path else (int(re.search(r'landscape-(\d+)',path)[1])+1)
-        return f'/assets/service-{n}.webp'
+        return f'/assets/gallery-{n}.webp'
     if 'homepage 4 sub brands' in path:
-        n = int(re.search(r'sub brands (\d)',path)[1])
-        return f'/assets/service-{n}.webp'
+        n, angle = map(int, re.search(r'sub brands (\d).*?-(\d{2})(?:-p-\d+)?\.[^.]+$',path).groups())
+        series = 'gallery' if angle % 2 == 0 else 'service'
+        return f'/assets/{series}-{n}.webp'
     if 'sub-brands-ever' in path or 'sub-brands-' in path:
         for i, name in enumerate(BRANDS,1):
             if path.endswith('ever'+name+'.avif'):
@@ -116,7 +128,9 @@ def media(url):
         return '/assets/texture.webp'
     if 'logo potongan' in path:
         n = int(re.search(r'potongan-(\d+)',path)[1])-12
-        return f'/assets/tile-{n}.webp'
+        wide = {1:'gallery-8', 4:'gallery-4', 6:'gallery-7', 8:'texture'}
+        name = wide.get(n, f'tile-{n}')
+        return f'/assets/{name}.webp'
     if 'homepage 7 cta' in path:
         return '/assets/access-portrait.webp'
     if 'ever model' in path:
