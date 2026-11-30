@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>予約デモ｜aoi beauty atelier</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5ee;color:#293c34;font:16px/1.75 system-ui,sans-serif}main{width:min(560px,calc(100% - 36px));padding:clamp(20px,5vw,38px);margin:56px auto;background:#fff}a{color:inherit}h1{margin-bottom:10px;font-family:"Noto Serif CJK JP","Yu Mincho",serif;font-weight:500}form{display:grid;gap:15px;margin-top:24px}label{display:grid;gap:4px}select,input,button{min-height:44px;width:100%;font:inherit;color:inherit;border:1px solid #8da497;background:#fff;padding:8px 10px}button{margin-top:5px;background:#355348;color:white;cursor:pointer}output{display:block;margin-top:12px}
+</style>
+</head>
+<body>
+<main>
+<a href="/">aoi beauty atelier トップ</a>
+<h1>予約する日時を選ぶ</h1>
+<p>東京を舞台にした架空のサロンです。内容は送信されません。</p>
+<form>
+<label>メニュー<select name="course"></select></label>
+<label>来店希望日<input type="date" name="date" required></label>
+<label>希望時刻<select name="time"><option>11:00</option><option>13:00</option><option>15:00</option><option>17:00</option></select></label>
+<button type="submit">選択内容を確認</button>
+</form>
+<output aria-live="polite"></output>
+</main>
+<script>
+const courses = {
+  'lash-extension':'まつ毛エクステ','keratine-filler-lift':'まつ毛リフト','stem-cell-lash-regrowth':'まつ毛ケア',
+  'brow-bomber':'眉スタイリング','brow-face-threading':'顔・眉のスレッディング','manicure':'マニキュア',
+  'nail-art':'ネイルアート','pedicure':'ペディキュア','waxing':'ワックスケア','semi-permanent-makeup':'メイク相談',
+  'ever-body':'ボディケア','lips-blush':'リップカラー相談','semi-permanent-eyebrow':'眉メイク相談'
+};
+const form = document.querySelector('form');
+const selected = new URLSearchParams(location.search).get('course');
+const aliases = {
+  'brow-wax':'brow-bomber','brow-waxing-copy':'brow-bomber','body-waxing':'waxing','face-waxing':'waxing',
+  'special-guest-how-korea':'semi-permanent-makeup','prenatal-calm-for-mama':'ever-body','wood-sculpt':'ever-body','signature-lymphatic-massage':'ever-body'
+};
+for (const [id,name] of Object.entries(courses)) {
+  form.elements.course.add(new Option(name,name,false,(aliases[selected] || selected) === id));
+}
+const timeZone = 'Asia/Tokyo';
+form.elements.date.min = new Intl.DateTimeFormat('sv-SE',{timeZone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const values = new FormData(form);
+  const day = new Intl.DateTimeFormat('ja-JP',{timeZone,dateStyle:'long'}).format(new Date(values.get('date')+'T00:00:00+09:00'));
+  document.querySelector('output').textContent = [values.get('course'),day,values.get('time')+'（日本時間）'].join(' ／ ');
+});
+</script>
+</body>
+</html>

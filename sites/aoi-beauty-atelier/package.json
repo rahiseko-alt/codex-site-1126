@@ -1,0 +1,5 @@
+{
+  "name": "aoi-beauty-atelier",
+  "private": true,
+  "scripts": {"build": "python3 theme/build.py"}
+}

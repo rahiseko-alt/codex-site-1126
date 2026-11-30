@@ -20,6 +20,7 @@
 | Townhouse | [sites/townhouse](sites/townhouse/README.md) |
 | sui nail atelier Townhouse の日本向け版 | [sites/sui-nail-atelier](sites/sui-nail-atelier/README.md) |
 | EVER | [sites/ever](sites/ever/README.md) |
+| aoi beauty atelier EVER の日本向け版 | [sites/aoi-beauty-atelier](sites/aoi-beauty-atelier/README.md) |
 | Chillhouse Soho | [sites/chillhouse-soho](sites/chillhouse-soho/README.md) |
 | Tenoverten | [sites/tenoverten](sites/tenoverten/README.md) |
 | A Twosome Place の取得状況 | [sites/twosome](sites/twosome/README.md) |
