@@ -11,7 +11,6 @@
   font-family: "aoi Japanese Display", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
   font-weight: 400;
   line-break: strict;
-  word-break: auto-phrase;
 }
 
 .section_header83 h1.is-custom {
@@ -19,6 +18,10 @@
   font-size: clamp(3.25rem, 6.8vw, 7rem);
   line-height: 1.15;
   letter-spacing: 0.025em;
+}
+
+.section_header83 .hero-title-phrase {
+  white-space: nowrap;
 }
 
 .section_header83 .header83_absolute-btm {
@@ -41,12 +44,47 @@
 
 @media (max-width: 767px) {
   .section_header83 .hero-text-wrapper {
-    top: 25svh;
+    top: 30svh;
   }
 
   .section_header83 h1.is-custom {
-    max-inline-size: 8em;
     font-size: clamp(1.875rem, 10.2vw, 3.25rem);
     text-shadow: 0 1px 0.65em #16261d;
+  }
+
+  .section_header83 .hero-title-phrase {
+    display: block;
+  }
+}
+
+@media (max-width: 360px), (max-height: 500px) and (orientation: landscape) {
+  #access .layout517_content-wrapper {
+    padding: 0.875rem 1rem;
+  }
+
+  #access .layout517_content-wrapper .margin-bottom.margin-small {
+    margin-bottom: 0.75rem;
+  }
+
+  #access .layout517_content-wrapper .margin-top.margin-medium {
+    margin-top: 1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) and (max-height: 500px) and (orientation: landscape) {
+  .header83-image-background {
+    background-position: 50% 0, 50% 0, 50% -36svh;
+  }
+
+  #access .layout517_card {
+    max-inline-size: 23rem;
+  }
+
+  #access h2 {
+    font-size: 1.25rem;
+  }
+
+  #access .layout517_content-wrapper p {
+    line-height: 1.4;
   }
 }

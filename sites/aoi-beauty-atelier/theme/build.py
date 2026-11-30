@@ -8,6 +8,7 @@ from urllib.parse import quote, unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 ORIGIN = 'https://aoi-beauty-atelier.kkoheikosehira.chatgpt.site'
+HERO_TITLE = ('細部に宿る、', '美しさ。')
 TEXT = {
     'Ever Beauty In Every Detail':'aoi beauty atelier｜東京のビューティーサロン',
     'MENU':'メニュー', 'FACEBOOK':'アトリエ', 'INSTAGRAM':'デザイン',
@@ -18,7 +19,7 @@ TEXT = {
     '/ OUR STORY':'/ アトリエについて','/ JOURNAL':'/ ジャーナル','/ LOCATION':'/ アクセス','/ SERVICES':'/ 施術メニュー',
     'FOR BOOKING':'ご予約について','/ SCHEDULE VIA WHATSAPP':'/ 予約を見る','/ SCHEDULE VIA CALL':'/ 日時を選ぶ',
     'CONTACT US':'お問い合わせ','MAKE AN APPOINTMENT':'予約を見る',
-    'Beauty in every detail':'細部に宿る、美しさ。','Scroll to explore':'スクロールして見る',
+    'Scroll to explore':'スクロールして見る',
     '“ Your beauty is celebrated through every precise touch. ”':'「一つひとつの手仕事が、あなたらしさを引き立てる。」',
     'the art of Understated Beauty':'さりげない美しさを',
     'Every detail is designed with care to enhance your natural beauty without losing authenticity.':'もともとの表情を大切にしながら、細部を丁寧に整えていきます。',
@@ -258,6 +259,9 @@ class LocalizedPage(HTMLParser):
         key = ' '.join(data.split())
         if self.raw == 'style':
             data = color_and_media(data)
+        elif not self.raw and key == 'Beauty in every detail':
+            # Keep each phrase together across browser line-breaking engines.
+            data = ''.join(f'<span class="hero-title-phrase">{escape(phrase)}</span>' for phrase in HERO_TITLE)
         elif not self.raw:
             value = TEXT.get(key)
             if value is None:
