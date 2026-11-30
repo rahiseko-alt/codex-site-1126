@@ -5,7 +5,7 @@
 Choose the target from the [root site index](README.md), then read that site's own README. Run install, build, and preview commands from that site's folder. Each folder owns its source, dependencies, reference images, and hosting configuration. Follow the [site layout guide](docs/site-layout.md) when adding another site.
 
 For a Japanese-market variant based on an existing site, follow [localize-recreated-site](.agents/skills/localize-recreated-site/SKILL.md).
-For end-to-end site work, the [site-specialist agent](docs/agents/site-specialist.md) covers source research, reproduction checks, adaptation, and publication.
+For end-to-end site work, the [site-specialist agent](docs/agents/site-specialist.md) runs, verifies, and saves the reproduction, then pauses for explicit user approval of that version before adapting it.
 
 ## Agent skills
 
