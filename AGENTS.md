@@ -25,6 +25,8 @@ For end-to-end site work, use the [site-specialist workflow](docs/agents/site-sp
 3. **承認済みの再現版をアレンジする。** 判断するのは、指定された画像・色・文言・イラストなどを何に差し替えるかだけ。ページ数、区画、順序、配置、画面幅ごとの表示、演出、操作、導線は固定する。再現版とは別に保存し、確認できる場所と、原版・再現版・アレンジ版のテキスト比較表を提示する。比較表の該当箇所には「未確認」「曖昧」「推測」を明記する。
 4. **アレンジ版の承認を待つ。** ユーザーが提示した版を明示承認した時点で完成とする。修正指示を受けた場合はアレンジ版を更新し、その版を再提示する。
 
+再現・アレンジは、各工程の実装・検証・保存をサブエージェントに委任することを基本とする。[サイト制作の委任手順](docs/agents/site-specialist.md#サブエージェントに委任するとき)に従い、親エージェントがスキルの発動確認と版の承認を受ける。サブエージェントにも同じスキル、検証項目、合否基準を適用する。ユーザーが直接実行を指定した場合やサブを利用できない場合は、担当エージェントが同じ手順と承認条件で直接実行する。
+
 ## Agent skills
 
 Skills come from [mattpocock/skills](https://github.com/mattpocock/skills), installed into `.claude/skills/` with `npx skills add mattpocock/skills` and pinned in `skills-lock.json`. Do not edit them locally; update with `npx skills update`.
