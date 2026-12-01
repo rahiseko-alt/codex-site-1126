@@ -5,6 +5,13 @@ handover.md の保存上限（5 件）を超えて押し出された古いメモ
 
 ---
 
+## 2026-12-01 Chillhouse Soho と「うつろい」をページごとに文章で記録
+
+**記録したこと**
+
+- 保存版17ページの画面順、幅ごとの表示、操作、遷移を `sites/chillhouse-soho/docs/page-specification.md` に記録。
+- サブエージェントが独立に「うつろい」公開版の2ページを調査し、`sites/utsuroi-nail-spa/docs/current-page-specification.md` に記録。両仕様は各サイトのREADMEから開ける。
+
 ## 2026-12-01 Webサイトの演出検証を独立スキルにした
 
 **決めたこと**
