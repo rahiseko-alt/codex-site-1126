@@ -1,6 +1,6 @@
 # Chillhouse Soho
 
-[元サイト](https://chillhousesoho.com/) · [公開デモ](https://chillhouse-soho-site-recreation.kkoheikosehira.chatgpt.site/) · [検証記録](docs/design-qa.md)
+[元サイト](https://chillhousesoho.com/) · [公開デモ](https://chillhouse-soho-site-recreation.kkoheikosehira.chatgpt.site/) · [検証記録](docs/design-qa.md) · [ページ別の文章仕様](docs/page-specification.md)
 
 ## 起動
 

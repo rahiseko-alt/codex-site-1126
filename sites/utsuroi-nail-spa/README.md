@@ -1,6 +1,6 @@
 # うつろい Nail & Spa
 
-[公開版](https://utsuroi-nail-spa.kkoheikosehira.chatgpt.site/) · [検証記録](docs/design-qa.md) · [ページの対応と合格条件](docs/structure.md) · [参考にした Chillhouse Soho の保存版](../chillhouse-soho/README.md)
+[公開版](https://utsuroi-nail-spa.kkoheikosehira.chatgpt.site/) · [検証記録](docs/design-qa.md) · [ページの対応と合格条件](docs/structure.md) · [参考にした Chillhouse Soho の保存版](../chillhouse-soho/README.md) · [ページ別の文章仕様](docs/current-page-specification.md)
 
 東京・代々木上原を舞台にしたネイル＆スパのコンセプトサイト。施術の絞り込みから、日本時間の予約内容確認まで試せる。
 
