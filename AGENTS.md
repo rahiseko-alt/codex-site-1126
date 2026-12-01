@@ -6,7 +6,16 @@ Choose the target from the [root site index](README.md), then read that site's o
 
 For a Japanese-market variant based on an existing site, follow [localize-recreated-site](.agents/skills/localize-recreated-site/SKILL.md).
 When checking animations or interactions against a reference site, follow [verify-site-motion](.agents/skills/verify-site-motion/SKILL.md).
-For end-to-end site work, the [site-specialist agent](docs/agents/site-specialist.md) runs, verifies, and saves the reproduction, then pauses for explicit user approval of that version before adapting it.
+For end-to-end site work, use the [site-specialist workflow](docs/agents/site-specialist.md).
+
+### ユーザーからサイトのURLを受け取ったとき
+
+制作対象としてサイトのURLを受け取ったら、URLだけの依頼でも **完コピ（再現） → 承認 → アレンジ → 承認** の順で進める。これはスキルの指定や自動発動に関係なく適用するリポジトリ共通の作法。複数のURLを受け取った場合は、サイトごとに版と承認を管理する。
+
+1. **再現版を作る。** 原版のページ、区画の順序、画面幅ごとの配置、演出、操作、導線を確認する。完全再現はユーザーがデザインを所有するか再現許可がある場合に行う。第三者サイトを参考にする場合は、画面構成と機能を参照し、外観と素材は独自に制作する。再現版をサイト別のフォルダに保存し、確認できる場所と検証結果を提示する。確認できなかった箇所は明記する。
+2. **再現版の承認を待つ。** ユーザーの明示承認を受けた版をアレンジの基準に固定する。修正指示を受けた場合は再現版を更新し、その版を再提示する。
+3. **承認済みの再現版をアレンジする。** 判断するのは、指定された画像・色・文言・イラストなどを何に差し替えるかだけ。ページ数、区画、順序、配置、画面幅ごとの表示、演出、操作、導線は固定する。再現版とは別に保存し、確認できる場所と、原版・再現版・アレンジ版のテキスト比較表を提示する。比較表の該当箇所には「未確認」「曖昧」「推測」を明記する。
+4. **アレンジ版の承認を待つ。** ユーザーが提示した版を明示承認した時点で完成とする。修正指示を受けた場合はアレンジ版を更新し、その版を再提示する。
 
 ## Agent skills
 
