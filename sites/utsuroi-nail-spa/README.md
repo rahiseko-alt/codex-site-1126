@@ -2,7 +2,7 @@
 
 [公開版](https://utsuroi-nail-spa.kkoheikosehira.chatgpt.site/) · [検証記録](docs/design-qa.md) · [ページの対応と合格条件](docs/structure.md) · [参考にした Chillhouse Soho の保存版](../chillhouse-soho/README.md) · [ページ別の文章仕様](docs/current-page-specification.md) · [原版・再現版・アレンジ版の比較](https://utsuroi-nail-spa.kkoheikosehira.chatgpt.site/comparison/)
 
-東京・代々木上原を舞台にしたネイル＆スパのコンセプトサイト。施術の絞り込みから、日本時間の予約内容確認まで試せる。
+東京・代々木上原を舞台にしたネイル＆スパのコンセプトサイト。施術の絞り込みから、日本時間の予約内容確認まで試せる。現行の2ページ構成には、保存された再現版との未承認の構成差がある。
 
 ## 起動
 
@@ -17,7 +17,7 @@ python3 -m http.server 4224 --directory dist
 
 ## 比較資料
 
-`/comparison/` で原版・保存された再現版・アレンジ版を3列で確認できる。更新するときは [比較データ](site/comparison/data.json) の対象セルを編集する。`referenceToArchive` は原版から再現版、`status` は再現版からアレンジ版の変化。各セルの `evidence` と `note` に確認できた範囲を残す。未確認は `unverified`、対応が特定できない箇所は `ambiguous`、事実からの推測は `inferred` を使う。
+`/comparison/` に原版・再現版・現行うつろいのテキスト比較表がある。更新するときは [比較データ](site/comparison/data.json) を編集し、ビルドで表を生成する。`scope` が `within` の行は素材の差し替え、`outside` の行は未承認の構成差。各セルの `evidence` と `note` に確認できた範囲を残す。未確認は `unverified`、対応が特定できない箇所は `ambiguous`、事実からの推測は `inferred` を使う。
 
 ## 再公開
 

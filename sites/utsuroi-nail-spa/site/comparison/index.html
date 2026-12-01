@@ -3,118 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Chillhouse Soho原版・保存再現版・うつろいの差分。ページと中身を3列で比較できます。">
-  <title>サイトの差分比較 | Chillhouse Soho と うつろい</title>
+  <title>原版・再現版・現行うつろいの差分</title>
   <link rel="stylesheet" href="./comparison.css">
-  <script type="module" src="./comparison.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#details">差分一覧へ</a>
-  <header class="top-bar">
-    <span>サイト制作記録</span>
-    <a href="/">うつろいの公開版へ <span aria-hidden="true">↗</span></a>
-  </header>
   <main>
-    <header class="intro">
-      <p class="overline">Chillhouse Soho <span aria-hidden="true">→</span> うつろい Nail &amp; Spa</p>
-      <h1>サイトの差分比較</h1>
-      <p>原版から再現版へ残したもの、うつろいで追加・削除・変更したものを、同じ行で見比べられます。</p>
-    </header>
-
-    <div class="facts" aria-label="比較の要点">
-      <div><b>17 <span aria-hidden="true">→</span><span class="sr-only">から</span> 17</b><span>原版と再現版の確認ページ数</span></div>
-      <div><b>2</b><span>うつろいに独立ページとして残したもの</span></div>
-      <div><b>5</b><span>他のページに統合したもの</span></div>
-      <div><b>10</b><span>うつろいから省いたもの</span></div>
-    </div>
-
-    <section class="proof" aria-labelledby="proof-title">
-      <div class="section-heading">
-        <h2 id="proof-title">実画面で見比べる</h2>
-        <p>幅1,152pxで撮影したトップの主要部分。住所帯はそれぞれ動作中の一瞬です。</p>
-      </div>
-      <p class="scroll-hint">横にスワイプすると3版を比較できます。</p>
-      <div class="scroll-frame" tabindex="0" role="region" aria-label="原版、保存された再現版、アレンジ版のスクリーンショット">
-        <div class="previews">
-          <figure>
-            <figcaption><strong>原版</strong><span>Chillhouse Soho 公式</span></figcaption>
-            <img src="./original-hero.webp" width="672" height="285" alt="Chillhouse Soho公式の店内写真と中央の見出し">
-            <img src="./original-strip.webp" width="672" height="35" alt="公式版で横に流れるニューヨークの住所">
-            <a href="https://chillhousesoho.com/">原版を開く <span aria-hidden="true">↗</span></a>
-          </figure>
-          <figure>
-            <figcaption><strong>保存された再現版</strong><span>Chillhouse Soho 保存版</span></figcaption>
-            <img src="./saved-hero.webp" width="672" height="285" alt="保存版の店内写真と中央の見出し">
-            <img src="./saved-strip.webp" width="672" height="35" alt="保存版で横に流れるニューヨークの住所">
-            <a href="https://chillhouse-soho-site-recreation.kkoheikosehira.chatgpt.site/">再現版を開く <span aria-hidden="true">↗</span></a>
-          </figure>
-          <figure>
-            <figcaption><strong>アレンジ版</strong><span>うつろい Nail &amp; Spa</span></figcaption>
-            <img src="./adapted-hero.webp" width="672" height="280" alt="うつろいのワイン色のチェアと中央の日本語見出し">
-            <img src="./adapted-strip.webp" width="672" height="32" alt="うつろいの地名と屋号が横に流れる帯と停止ボタン">
-            <a href="/">アレンジ版を開く <span aria-hidden="true">↗</span></a>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="details" aria-labelledby="details-title">
-      <div class="section-heading">
-        <h2 id="details-title">差分一覧</h2>
-        <p>「維持」は該当する構成や機能について。確認範囲は各セルに書いています。</p>
-      </div>
-      <nav class="jump-links" aria-label="比較する範囲">
-        <a href="#page-changes">ページ一覧</a>
-        <a href="#home-changes">トップの中身</a>
-        <a href="#service-changes">施術一覧の中身</a>
-        <a href="#delivery-changes">公開先と外部機能</a>
-      </nav>
-      <div class="filters">
-        <label for="change-filter">変更の種類</label>
-        <select id="change-filter">
-          <option value="all">すべて</option>
-          <option value="keep">維持</option>
-          <option value="change">変更</option>
-          <option value="merge">統合</option>
-          <option value="remove">削除</option>
-          <option value="add">追加</option>
-        </select>
-        <label for="evidence-filter">確認の状態</label>
-        <select id="evidence-filter">
-          <option value="all">すべて</option>
-          <option value="caution">未確認・曖昧・推測</option>
-          <option value="unverified">未確認</option>
-          <option value="ambiguous">曖昧</option>
-          <option value="inferred">推測</option>
-          <option value="tested">画面・操作確認</option>
-          <option value="source">コード確認</option>
-        </select>
-        <p id="results" role="status">比較データを読み込み中</p>
-      </div>
-      <details class="evidence-guide">
-        <summary>確認タグの定義</summary>
-        <ul>
-          <li><b>コード確認</b>　公開HTMLや保存ソースで、記載した要素・順序・設定を確認。</li>
-          <li><b>画面・操作確認</b>　記載した画面・操作をブラウザで確認。</li>
-          <li><b>未確認</b>　対象の動作を確認できていない。確認できた部分をセル内に明記。</li>
-          <li><b>曖昧</b>　構造は確認できたが、どの区画に由来するか特定できない。</li>
-          <li><b>推測</b>　確認できた事実に基づく対応付け。現物の表示や制作経緯とは分けて記載。</li>
-        </ul>
-      </details>
-      <noscript>比較表の表示にはJavaScriptを使用します。<a href="./data.json">元データを開く</a>。</noscript>
-      <p class="scroll-hint">表は横にスワイプできます。左の項目名は固定されています。</p>
-      <div id="comparison-tables"></div>
-    </section>
-
-    <section class="sources" aria-labelledby="sources-title">
-      <h2 id="sources-title">検証記録と元データ</h2>
-      <p>2026年12月1日（日本時間）。原版と再現版は、収録17経路のHTTP応答・主要区画・見出しを照合。画面の完全一致や外部送信の成功を示す検証は未実施です。</p>
-      <ul>
-        <li><a href="./data.json">全セルの比較データ（JSON）</a></li>
-        <li><a href="https://github.com/rahiseko-alt/codex-site-1126/blob/main/sites/chillhouse-soho/docs/page-specification.md">Chillhouse Soho・17ページの仕様</a></li>
-        <li><a href="https://github.com/rahiseko-alt/codex-site-1126/blob/main/sites/utsuroi-nail-spa/docs/current-page-specification.md">うつろい・2ページの仕様</a></li>
-      </ul>
-    </section>
+    <h1>原版・再現版・現行うつろいの差分</h1>
+    <p><strong>差し替えで決めるのは、何の画像・色・文言などに置き換えるかだけ。</strong> ページ、区画の順序、配置、動き、操作、導線は固定します。</p>
+    <p>現行のうつろいには素材差し替えの範囲を超えた変更があります。該当箇所に「構成差・未承認」を付けています。</p>
+    <nav aria-label="比較表の目次">
+      <a href="#page-changes">ページ一覧</a> ·
+      <a href="#asset-changes">素材の差し替え</a> ·
+      <a href="#home-changes">トップ</a> ·
+      <a href="#service-changes">施術一覧</a> ·
+      <a href="#delivery-changes">外部機能</a>
+    </nav>
+    <!-- comparison-tables -->
+    <p>原版と再現版は17ページの主要区画・見出し順を照合。外部サービスの実送信など、確認していない内容は各セルに記載しています。</p>
+    <p><a href="./data.json">比較データ（JSON）</a></p>
   </main>
 </body>
 </html>

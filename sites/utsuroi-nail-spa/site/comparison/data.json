@@ -13,7 +13,7 @@
       "baseUrl": "https://chillhouse-soho-site-recreation.kkoheikosehira.chatgpt.site"
     },
     {
-      "title": "アレンジ版",
+      "title": "現行のうつろい",
       "brand": "うつろい Nail & Spa",
       "baseUrl": ""
     }
@@ -36,7 +36,7 @@
     {
       "id": "page-changes",
       "heading": "ページ一覧",
-      "description": "元の17ページを一覧化。別ページを残したもの、他ページにまとめたもの、掲載しなかったものを表示します。",
+      "description": "再現版の17ページに対し、現行は独立ページが2件。5件は別ページにまとまり、10件は掲載されていません。",
       "rows": [
         {
           "subject": "トップ",
@@ -61,7 +61,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "施術一覧",
@@ -86,7 +87,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "フェイシャル",
@@ -111,7 +113,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "赤外線サウナ",
@@ -136,7 +139,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "ボディ・マッサージ",
@@ -161,7 +165,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "ネイル",
@@ -186,7 +191,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "会員",
@@ -211,7 +217,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "カフェ",
@@ -236,7 +243,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "ネイルのルックブック",
@@ -261,7 +269,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "イベント",
@@ -286,7 +295,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "レビュー",
@@ -311,7 +321,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "よくある質問",
@@ -336,7 +347,8 @@
               "note": "役割が対応するため統合と分類。元のFAQ本文は移されていない。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "問い合わせ",
@@ -361,7 +373,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "店舗のプライバシー・モバイル規約",
@@ -386,7 +399,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "ブランドと店舗の紹介",
@@ -411,7 +425,8 @@
               "note": "扱う話題が対応するため統合と分類。元ページから移したという制作経緯は未確認。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "採用",
@@ -436,7 +451,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "Shopifyのプライバシーポリシー",
@@ -461,7 +477,93 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
+        }
+      ]
+    },
+    {
+      "id": "asset-changes",
+      "heading": "画像・色・文言の差し替え",
+      "description": "変更内容のうち、素材として差し替えた部分。",
+      "rows": [
+        {
+          "subject": "トップの店内写真",
+          "scope": "within",
+          "status": "change",
+          "referenceToArchive": "keep",
+          "cells": [
+            {
+              "route": null,
+              "text": "Sohoの店内写真。",
+              "evidence": "source",
+              "note": "原版のHTMLを確認。"
+            },
+            {
+              "route": null,
+              "text": "同じ店内写真。",
+              "evidence": "source",
+              "note": "再現版のHTMLを確認。"
+            },
+            {
+              "route": null,
+              "text": "代々木上原の設定に合わせたワイン色のチェアの写真。",
+              "evidence": "source",
+              "note": "現行テンプレートと画像を確認。表示枠の違いは下の表を参照。"
+            }
+          ]
+        },
+        {
+          "subject": "配色",
+          "scope": "within",
+          "status": "change",
+          "referenceToArchive": "keep",
+          "cells": [
+            {
+              "route": null,
+              "text": "薄いアイボリー、白、ラベンダー系など。",
+              "evidence": "source",
+              "note": "原版のスタイルを確認。"
+            },
+            {
+              "route": null,
+              "text": "薄いアイボリー、白、ラベンダー系など。",
+              "evidence": "source",
+              "note": "保存されたスタイルを確認。"
+            },
+            {
+              "route": null,
+              "text": "クリーム色とワイン色を中心に変更。",
+              "evidence": "source",
+              "note": "現行スタイルの配色設定を確認。"
+            }
+          ]
+        },
+        {
+          "subject": "ヒーローと住所帯の文言",
+          "scope": "within",
+          "status": "change",
+          "referenceToArchive": "keep",
+          "cells": [
+            {
+              "route": null,
+              "text": "英語の見出しとニューヨークの住所。",
+              "evidence": "source",
+              "note": "原版のHTMLを確認。"
+            },
+            {
+              "route": null,
+              "text": "英語の見出しとニューヨークの住所。",
+              "evidence": "source",
+              "note": "再現版のHTMLを確認。"
+            },
+            {
+              "route": null,
+              "text": "日本語の見出し、代々木上原と屋号。",
+              "evidence": "source",
+              "note": "現行テンプレートを確認。帯の操作差は下の表を参照。"
+            }
+          ]
         }
       ]
     },
@@ -493,7 +595,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "写真ヒーロー",
@@ -518,7 +621,8 @@
               "note": "変更後の画面を1152pxで撮影。演出の時間はソースの指定値。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "施術別の予約",
@@ -543,11 +647,12 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "横に流れる住所帯",
-          "status": "keep",
+          "status": "change",
           "cells": [
             {
               "route": null,
@@ -568,7 +673,8 @@
               "note": "Chromiumで時間差の変位、左へのループ、停止・再開を確認。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "住所帯直後の写真3枚",
@@ -593,7 +699,8 @@
               "note": "320〜1920pxの12条件で配置を確認。幅393・768・1440pxを撮影。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "会員バナー",
@@ -618,7 +725,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "おすすめ施術",
@@ -643,7 +751,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "店舗情報・営業時間",
@@ -668,7 +777,8 @@
               "note": "店舗を案内する役割で対応づけた。区画を直接引き継いだという記録は未確認。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "パッケージの横送り",
@@ -693,7 +803,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "レビュー",
@@ -718,7 +829,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "スタジオ紹介と施術への入口",
@@ -743,7 +855,8 @@
               "note": "独立した案内とリンクの設置は確認済み。どの原版区画からの派生かは特定できない。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "ホーム内FAQ",
@@ -768,7 +881,8 @@
               "note": "ホーム上の3問は確認済み。元FAQとの統合は機能上の分類。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         }
       ]
     },
@@ -800,7 +914,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "メディアと見出し",
@@ -825,7 +940,8 @@
               "note": "絞り込み、候補選択、写真・動画切り替え、非表示時の動画停止を操作確認。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "絞り込み",
@@ -850,7 +966,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "候補と1件の詳細の位置",
@@ -875,7 +992,8 @@
               "note": "320〜1920pxの12条件で配置を確認。候補を操作し詳細1件を確認。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "preserved"
         },
         {
           "subject": "施術の写真・時間・料金",
@@ -900,7 +1018,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "追加施術",
@@ -925,7 +1044,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "予約の動作",
@@ -950,7 +1070,8 @@
               "note": "施術の引き継ぎ、必須入力、日本時間での内容確認をブラウザで操作。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         }
       ]
     },
@@ -982,7 +1103,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "change"
+          "referenceToArchive": "change",
+          "scope": "record"
         },
         {
           "subject": "問い合わせの送信",
@@ -1007,7 +1129,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "外部の予約・決済",
@@ -1032,7 +1155,8 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "keep"
+          "referenceToArchive": "keep",
+          "scope": "outside"
         },
         {
           "subject": "比較資料",
@@ -1057,9 +1181,16 @@
               "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
             }
           ],
-          "referenceToArchive": "change"
+          "referenceToArchive": "change",
+          "scope": "record"
         }
       ]
     }
-  ]
+  ],
+  "scopeLabels": {
+    "outside": "構成差・未承認",
+    "within": "素材の差し替え",
+    "preserved": "比較箇所は維持",
+    "record": "公開・記録"
+  }
 }
