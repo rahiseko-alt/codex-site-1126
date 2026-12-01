@@ -42,6 +42,18 @@ Chromium をインストール済みなら、実行時に `CHROMIUM_PATH=/実行
 
 各場面の PNG と JSON が保存される。`measured` の `platformFonts` は要素全体で使った書体とグリフ数、`lines` は横書きの実測行、`segments` は改行候補。文字演出の最中やルビ混じりの箇所はスクリーンショットと合わせて読む。`contrast.violations` を修正候補にし、`contrast.manual` の項目は目視する。
 
+## ページ構成を自動で照合する
+
+サイトに合わせて、URL、順序、リンク、配置を設定する。[うつろいの実例](../../../../sites/utsuroi-nail-spa/docs/structure.json)では、トップと施術ページを別々に確認し、PC は動画が説明の左、スマホは上に来ることを確認する。設定の `sections` は上から見た順、`links` は対象セレクターと `href`、`layout` は画面サイズ別の左右・上下や横中央・横幅の条件。画面値は CSS ピクセル。
+
+補助ツールのフォルダで、上記の依存関係をインストールしてから次を実行する。
+
+```sh
+node verify-structure.mjs /path/to/site/docs/structure.json http://127.0.0.1:4224/
+```
+
+構成検査の結果と、画像や動作の目視結果を同じ検証記録に残す。構成検査の前に作った公開版にも適用し、指摘された既知の差を検出できるか確かめる。
+
 ## aoi での試行
 
 EVER の元版、aoi の公開版、aoi の配色試作で、ヒーローとアクセス欄を PC（1440 × 900）・スマホ（390 × 844）で比べた。

@@ -69,22 +69,24 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 }
 
 const plans = document.querySelector('.plans-rail');
-const planButtons = [...document.querySelectorAll('[data-plan-step]')];
-function updatePlanControls() {
-  const limit = plans.scrollWidth - plans.clientWidth;
-  planButtons[0].disabled = plans.scrollLeft <= 1;
-  planButtons[1].disabled = plans.scrollLeft >= limit - 1;
-}
-for (const button of planButtons) {
-  button.addEventListener('click', () => {
-    const step = Number(button.dataset.planStep);
-    const [first, second] = plans.children;
-    plans.scrollBy({
-      left: step * (second.offsetLeft - first.offsetLeft),
-      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+if (plans) {
+  const planButtons = [...document.querySelectorAll('[data-plan-step]')];
+  function updatePlanControls() {
+    const limit = plans.scrollWidth - plans.clientWidth;
+    planButtons[0].disabled = plans.scrollLeft <= 1;
+    planButtons[1].disabled = plans.scrollLeft >= limit - 1;
+  }
+  for (const button of planButtons) {
+    button.addEventListener('click', () => {
+      const step = Number(button.dataset.planStep);
+      const [first, second] = plans.children;
+      plans.scrollBy({
+        left: step * (second.offsetLeft - first.offsetLeft),
+        behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+      });
     });
-  });
+  }
+  plans.addEventListener('scroll', updatePlanControls, { passive: true });
+  new ResizeObserver(updatePlanControls).observe(plans);
+  updatePlanControls();
 }
-plans.addEventListener('scroll', updatePlanControls, { passive: true });
-new ResizeObserver(updatePlanControls).observe(plans);
-updatePlanControls();

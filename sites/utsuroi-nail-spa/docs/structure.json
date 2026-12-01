@@ -1,0 +1,133 @@
+{
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "mobile",
+      "width": 393,
+      "height": 730
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "sections": [
+        ".announcement",
+        ".header",
+        ".hero",
+        ".booking-shortcuts",
+        "#studio",
+        ".plans",
+        "#faq",
+        ".footer"
+      ],
+      "links": [
+        {
+          "selector": ".navigation a:first-child",
+          "href": "/services/"
+        },
+        {
+          "selector": ".hero [data-book]",
+          "href": "#booking"
+        },
+        {
+          "selector": ".booking-shortcuts a[data-book='nail']",
+          "href": "#booking"
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "first": ".hero",
+            "second": ".booking-shortcuts",
+            "position": "above"
+          },
+          {
+            "first": ".hero",
+            "second": "#main",
+            "position": "same-width"
+          },
+          {
+            "first": ".hero h1",
+            "second": ".hero",
+            "position": "center-x"
+          },
+          {
+            "first": ".hero [data-book]",
+            "second": ".hero",
+            "position": "center-x"
+          }
+        ],
+        "mobile": [
+          {
+            "first": ".hero",
+            "second": ".booking-shortcuts",
+            "position": "above"
+          },
+          {
+            "first": ".hero",
+            "second": "#main",
+            "position": "same-width"
+          },
+          {
+            "first": ".hero h1",
+            "second": ".hero",
+            "position": "center-x"
+          },
+          {
+            "first": ".hero [data-book]",
+            "second": ".hero",
+            "position": "center-x"
+          }
+        ]
+      }
+    },
+    {
+      "path": "/services/",
+      "sections": [
+        ".treatments-intro",
+        ".treatments-video",
+        ".treatments-intro-copy",
+        ".filters",
+        ".treatment-list",
+        ".treatment-details",
+        ".footer"
+      ],
+      "links": [
+        {
+          "selector": ".treatment-list a[data-book='face']",
+          "href": "#booking"
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "first": ".treatments-video",
+            "second": ".treatments-intro-copy",
+            "position": "left"
+          },
+          {
+            "first": ".treatments-intro",
+            "second": ".treatment-list",
+            "position": "above"
+          }
+        ],
+        "mobile": [
+          {
+            "first": ".treatments-video",
+            "second": ".treatments-intro-copy",
+            "position": "above"
+          },
+          {
+            "first": ".treatments-intro",
+            "second": ".treatment-list",
+            "position": "above"
+          }
+        ]
+      }
+    }
+  ]
+}

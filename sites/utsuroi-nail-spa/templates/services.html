@@ -1,0 +1,44 @@
+  <main id="main">
+    <section class="treatments service-page" id="treatments" aria-labelledby="treatments-heading">
+      <header class="treatments-intro" data-reveal>
+        <div class="treatments-video">
+          <video controls muted playsinline preload="none" poster="/assets/facial.webp" aria-label="フェイシャルを受ける女性の横顔の短い映像"><source src="/assets/facial-study.mp4" type="video/mp4">フェイシャルの施術風景</video>
+        </div>
+        <div class="treatments-intro-copy">
+          <p class="eyebrow">Treatments</p>
+          <h1 id="treatments-heading">施術を選ぶ</h1>
+          <p>手元から全身まで。今日の気分に合うケアを。</p>
+        </div>
+      </header>
+      <div class="filters" aria-label="施術の絞り込み" data-reveal>
+        <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+        <button type="button" data-filter="nail" aria-pressed="false">ネイル</button>
+        <button type="button" data-filter="face" aria-pressed="false">フェイシャル</button>
+        <button type="button" data-filter="body" aria-pressed="false">ボディ</button>
+      </div>
+      <p class="sr-only" id="filter-status" aria-live="polite"></p>
+      <h2 class="service-list-title">施術メニュー</h2>
+      <div class="treatment-list">
+        <article class="treatment" data-category="nail" data-reveal>
+          <div class="treatment-meta"><h3>ネイルケア＆カラー</h3><span>60分</span></div>
+          <p>爪の形と甘皮を整え、手元になじむ色を一緒に選びます。</p>
+          <details class="treatment-details"><summary>施術の流れ</summary><p>爪の形を整え、甘皮をケアしてからカラーを塗ります。色の濃さや仕上げは当日の相談を想定しています。</p></details>
+          <div class="treatment-end"><span>¥7,700</span><a href="#booking" data-book="nail">この施術を予約</a></div>
+        </article>
+        <article class="treatment" data-category="face" data-reveal>
+          <div class="treatment-meta"><h3>うるおいフェイシャル</h3><span>50分</span></div>
+          <p>やさしいクレンジングと保湿ケアで、肌をいたわるひととき。</p>
+          <details class="treatment-details"><summary>施術の流れ</summary><p>クレンジング、保湿マスク、仕上げの保湿を含むコースです。</p></details>
+          <div class="treatment-end"><span>¥9,900</span><a href="#booking" data-book="face">この施術を予約</a></div>
+        </article>
+        <article class="treatment" data-category="body" data-reveal>
+          <div class="treatment-meta"><h3>オイルボディケア</h3><span>75分</span></div>
+          <p>首と肩を中心に、呼吸のペースに合わせてゆっくりほぐします。</p>
+          <details class="treatment-details"><summary>施術の流れ</summary><p>首・肩から背中にかけてのオイルケアです。力の強さはお好みに合わせる想定です。</p></details>
+          <div class="treatment-end"><span>¥13,200</span><a href="#booking" data-book="body">この施術を予約</a></div>
+        </article>
+      </div>
+      <p class="price-note">価格は税込のデモ表示です。</p>
+    </section>
+
+  </main>

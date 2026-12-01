@@ -1,0 +1,84 @@
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow hero-location">東京・代々木上原</p>
+        <h1 id="hero-heading"><span>指先から、</span><span>ひと息。</span></h1>
+        <p class="hero-description">ネイルとスパ。日々の間に、<br>自分のための時間を。</p>
+        <a class="button button-light" href="#booking" data-book>予約する</a>
+      </div>
+      <div class="hero-photo">
+        <img src="/assets/studio.webp" alt="西日が差すスタジオの、深いワイン色のチェア" width="1440" height="960" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="booking-shortcuts" aria-labelledby="shortcuts-title">
+      <h2 id="shortcuts-title">ご予約</h2>
+      <div class="booking-shortcuts-links">
+        <a href="#booking" data-book="nail">ネイル</a>
+        <a href="#booking" data-book="face">フェイシャル</a>
+        <a href="#booking" data-book="body">ボディ</a>
+      </div>
+    </section>
+
+    <section class="studio section-pad" id="studio" aria-labelledby="studio-heading">
+      <div class="studio-inner" data-reveal>
+        <div>
+          <p class="eyebrow">The Studio</p>
+          <h2 id="studio-heading"><span>静かに過ごせる、</span><span>街の小さなスパ。</span></h2>
+        </div>
+        <div class="studio-note">
+          <p>手元を整える午後も、肩の力を抜く夕方も。東京・代々木上原の街を舞台にしたコンセプトスタジオです。</p>
+          <a href="#booking" class="button button-light" data-book>予約デモを開く</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="treatment-preview section-pad" id="treatments" aria-labelledby="preview-heading" data-reveal>
+      <div>
+        <p class="eyebrow">Treatments</p>
+        <h2 id="preview-heading">施術を選ぶ</h2>
+        <p>ネイル、フェイシャル、ボディ。ケアの流れと所要時間をご案内します。</p>
+        <a class="button button-outline" href="/services/">施術一覧へ</a>
+      </div>
+      <img src="/assets/nails.webp" alt="ワイン色とヌードカラーのネイル" width="512" height="1024" loading="lazy">
+    </section>
+
+    <section class="plans section-pad" aria-labelledby="plans-heading" data-reveal>
+      <div class="plans-heading">
+        <div><p class="eyebrow">Care pairings</p><h2 id="plans-heading">過ごし方を選ぶ</h2></div>
+        <div class="plans-controls">
+          <button type="button" data-plan-step="-1" aria-controls="plans-rail" aria-label="前の提案">前へ</button>
+          <button type="button" data-plan-step="1" aria-controls="plans-rail" aria-label="次の提案">次へ</button>
+        </div>
+      </div>
+      <div class="plans-rail" id="plans-rail" tabindex="0" aria-label="過ごし方の提案">
+        <article class="plan">
+          <p class="eyebrow">Nail</p>
+          <h3>手元を整える午後</h3>
+          <p>好きな色を選び、指先から気分を変える60分。</p>
+          <a href="#booking" data-book="nail">ネイルの予約へ</a>
+        </article>
+        <article class="plan">
+          <p class="eyebrow">Face</p>
+          <h3>肌をいたわる時間</h3>
+          <p>日々のお手入れをひと休みして、保湿を中心にケア。</p>
+          <a href="#booking" data-book="face">フェイシャルの予約へ</a>
+        </article>
+        <article class="plan">
+          <p class="eyebrow">Body</p>
+          <h3>肩の力を抜く夕方</h3>
+          <p>一日の終わりに、首や肩をゆっくりほぐすひととき。</p>
+          <a href="#booking" data-book="body">ボディの予約へ</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq section-pad" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-items">
+        <details><summary>初めてでも予約できますか？</summary><p>予約デモでは、施術を選び、日本時間で希望の日時を確認できます。</p></details>
+        <details><summary>表示価格は税込ですか？</summary><p>施術一覧には税込の参考価格を表示しています。</p></details>
+        <details><summary>予約内容は送信されますか？</summary><p>このサイトはコンセプトデモです。入力内容は画面上での確認にのみ使います。</p></details>
+      </div>
+    </section>
+  </main>
