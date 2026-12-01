@@ -26,3 +26,5 @@ node inventory-motion.mjs https://example.com/ 393 730
 ```sh
 npx playwright test --config=motion.config.mjs
 ```
+
+WebKit で実行する場合は `npx playwright install webkit` を実行して `MOTION_BROWSER=webkit` を指定する。結果はブラウザ別に `test-results/` に入る。
