@@ -18,18 +18,53 @@ document.addEventListener('keydown', event => {
 
 const filters = [...document.querySelectorAll('[data-filter]')];
 const cards = [...document.querySelectorAll('[data-category]')];
+const mediaTrack = document.querySelector('.treatment-media-track');
 const filterStatus = document.querySelector('#filter-status');
+
+function showTreatments(button) {
+  const category = button.dataset.filter;
+  for (const filter of filters) filter.setAttribute('aria-pressed', String(filter === button));
+  let matches = 0;
+  for (const card of cards) {
+    card.hidden = category !== 'all' && category !== card.dataset.category;
+    if (!card.hidden) matches += 1;
+  }
+  filterStatus.textContent = `${matches}件の施術を表示`;
+
+  const media = category === 'all' ? 'face' : category;
+  for (const [index, slide] of [...mediaTrack.children].entries()) {
+    const active = slide.dataset.media === media;
+    slide.inert = !active;
+    slide.setAttribute('aria-hidden', String(!active));
+    if (active) mediaTrack.style.setProperty('--media-offset', `${-100 * index}%`);
+    else slide.querySelector('video')?.pause();
+  }
+}
 for (const button of filters) {
-  button.addEventListener('click', () => {
-    const category = button.dataset.filter;
-    for (const filter of filters) filter.setAttribute('aria-pressed', String(filter === button));
-    let matches = 0;
-    for (const card of cards) {
-      card.hidden = category !== 'all' && category !== card.dataset.category;
-      if (!card.hidden) matches += 1;
-    }
-    filterStatus.textContent = `${matches}件の施術を表示`;
+  button.addEventListener('click', () => showTreatments(button));
+}
+
+const locationMarquee = document.querySelector('[data-marquee]');
+if (locationMarquee) {
+  const track = locationMarquee.querySelector('.marquee-track');
+  const initialSet = track.firstElementChild;
+  const control = locationMarquee.querySelector('.marquee-toggle');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  track.append(initialSet.cloneNode(true));
+
+  function refreshMarquee() {
+    // The approved reference travels 300 CSS pixels per five seconds.
+    track.style.setProperty('--marquee-duration', `${initialSet.getBoundingClientRect().width / 60}s`);
+    locationMarquee.toggleAttribute('data-animated', !motion.matches);
+    control.hidden = motion.matches;
+  }
+  new ResizeObserver(refreshMarquee).observe(initialSet);
+  motion.addEventListener('change', refreshMarquee);
+  control.addEventListener('click', () => {
+    const paused = locationMarquee.toggleAttribute('data-paused');
+    control.textContent = paused ? '再開' : '停止';
   });
+  refreshMarquee();
 }
 
 const dialog = document.querySelector('#booking');

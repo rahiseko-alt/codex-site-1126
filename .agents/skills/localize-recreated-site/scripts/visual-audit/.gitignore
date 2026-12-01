@@ -1,2 +1,5 @@
 /node_modules/
 /audit-output/
+
+/test-results/
+/playwright-report/

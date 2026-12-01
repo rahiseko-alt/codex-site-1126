@@ -52,3 +52,5 @@ Chillhouse Soho の保存版のトップと施術一覧を実画面と HTML で�
 Chromium と WebKit で既定の12条件を確認した。施術への遷移、絞り込み、詳細の開閉、日時確認、FAQ を各条件で操作した。追加で、予約ショートカット、カードの前後移動、施術動画の再生、文字のコントラストを確認した。
 
 [PC の比較](qa/rebuilt-desktop.webp) · [スマホの比較](qa/rebuilt-mobile.webp)。各画像の左は承認済みの Chillhouse Soho 保存版、右はうつろいの作り直し後。上段はトップ、下段は施術ページ。
+
+[演出の検証記録と時間差画像](motion-qa.md)も参照。

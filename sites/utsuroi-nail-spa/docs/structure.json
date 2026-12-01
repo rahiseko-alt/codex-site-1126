@@ -19,6 +19,8 @@
         ".header",
         ".hero",
         ".booking-shortcuts",
+        ".location-marquee",
+        ".studio-photo-row",
         "#studio",
         ".plans",
         "#faq",
@@ -59,6 +61,16 @@
             "first": ".hero [data-book]",
             "second": ".hero",
             "position": "center-x"
+          },
+          {
+            "first": ".booking-shortcuts",
+            "second": ".location-marquee",
+            "position": "above"
+          },
+          {
+            "first": ".location-marquee",
+            "second": ".studio-photo-row",
+            "position": "above"
           }
         ],
         "mobile": [
@@ -81,6 +93,16 @@
             "first": ".hero [data-book]",
             "second": ".hero",
             "position": "center-x"
+          },
+          {
+            "first": ".booking-shortcuts",
+            "second": ".location-marquee",
+            "position": "above"
+          },
+          {
+            "first": ".location-marquee",
+            "second": ".studio-photo-row",
+            "position": "above"
           }
         ]
       }
