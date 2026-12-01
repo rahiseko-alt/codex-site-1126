@@ -28,18 +28,32 @@
         <p class="eyebrow hero-location">東京・代々木上原</p>
         <h1 id="hero-heading"><span>指先から、</span><span>ひと息。</span></h1>
         <p class="hero-description">ネイルとスパ。日々の間に、<br>自分のための時間を。</p>
-        <a class="button button-light" href="#treatments">施術を選ぶ</a>
+        <a class="button button-light" href="#booking" data-book>予約する</a>
       </div>
       <div class="hero-photo">
         <img src="assets/studio.webp" alt="西日が差すスタジオの、深いワイン色のチェア" width="1440" height="960" fetchpriority="high">
       </div>
-      <div class="hero-caption"><span>NAILS · FACE · BODY</span><span>ネイルとスパ</span></div>
+    </section>
+
+    <section class="booking-shortcuts" aria-labelledby="shortcuts-title">
+      <h2 id="shortcuts-title">ご予約</h2>
+      <div class="booking-shortcuts-links">
+        <a href="#booking" data-book="nail">ネイル</a>
+        <a href="#booking" data-book="face">フェイシャル</a>
+        <a href="#booking" data-book="body">ボディ</a>
+      </div>
     </section>
 
     <section class="treatments section-pad" id="treatments" aria-labelledby="treatments-heading">
-      <header class="section-heading" data-reveal>
-        <div><p class="eyebrow">Treatments</p><h2 id="treatments-heading">施術を選ぶ</h2></div>
-        <p>手元から全身まで。<br class="desktop-break">今日の気分に合うケアを。</p>
+      <header class="treatments-intro" data-reveal>
+        <div class="treatments-intro-copy">
+          <p class="eyebrow">Treatments</p>
+          <h2 id="treatments-heading">施術を選ぶ</h2>
+          <p>手元から全身まで。今日の気分に合うケアを。</p>
+        </div>
+        <div class="treatments-video">
+          <video controls muted playsinline preload="none" poster="assets/facial.webp" aria-label="フェイシャルを受ける女性の横顔の短い映像"><source src="assets/facial-study.mp4" type="video/mp4">フェイシャルの施術風景</video>
+        </div>
       </header>
       <div class="filters" aria-label="施術の絞り込み" data-reveal>
         <button type="button" data-filter="all" aria-pressed="true">すべて</button>
@@ -53,18 +67,21 @@
           <div class="treatment-media"><img src="assets/nails.webp" alt="ワイン色と透け感のあるヌードカラーを使ったネイル" width="512" height="1024" loading="lazy"></div>
           <div class="treatment-meta"><h3>ネイルケア＆カラー</h3><span>60分</span></div>
           <p>爪の形と甘皮を整え、手元になじむ色を一緒に選びます。</p>
+          <details class="treatment-details"><summary>施術の流れ</summary><p>爪の形を整え、甘皮をケアしてからカラーを塗ります。色の濃さや仕上げは当日の相談を想定しています。</p></details>
           <div class="treatment-end"><span>¥7,700</span><a href="#booking" data-book="nail">この施術を予約</a></div>
         </article>
         <article class="treatment" data-category="face" data-reveal>
-          <div class="treatment-media"><video controls muted playsinline preload="none" poster="assets/facial.webp" aria-label="フェイシャルを受ける女性の横顔の短い映像"><source src="assets/facial-study.mp4" type="video/mp4">フェイシャルの施術風景</video></div>
+          <div class="treatment-media"><img src="assets/facial.webp" alt="フェイシャルを受ける女性の横顔" width="512" height="1024" loading="lazy"></div>
           <div class="treatment-meta"><h3>うるおいフェイシャル</h3><span>50分</span></div>
           <p>やさしいクレンジングと保湿ケアで、肌をいたわるひととき。</p>
+          <details class="treatment-details"><summary>施術の流れ</summary><p>クレンジング、保湿マスク、仕上げの保湿を含むコースです。</p></details>
           <div class="treatment-end"><span>¥9,900</span><a href="#booking" data-book="face">この施術を予約</a></div>
         </article>
         <article class="treatment" data-category="body" data-reveal>
           <div class="treatment-media"><img src="assets/body.webp" alt="リネンの上で肩のオイルケアを受けている様子" width="512" height="1024" loading="lazy"></div>
           <div class="treatment-meta"><h3>オイルボディケア</h3><span>75分</span></div>
           <p>首と肩を中心に、呼吸のペースに合わせてゆっくりほぐします。</p>
+          <details class="treatment-details"><summary>施術の流れ</summary><p>首・肩から背中にかけてのオイルケアです。力の強さはお好みに合わせる想定です。</p></details>
           <div class="treatment-end"><span>¥13,200</span><a href="#booking" data-book="body">この施術を予約</a></div>
         </article>
       </div>
@@ -81,6 +98,36 @@
           <p>手元を整える午後も、肩の力を抜く夕方も。東京・代々木上原の街を舞台にしたコンセプトスタジオです。</p>
           <a href="#booking" class="button button-light" data-book>予約デモを開く</a>
         </div>
+      </div>
+    </section>
+
+    <section class="plans section-pad" aria-labelledby="plans-heading" data-reveal>
+      <div class="plans-heading">
+        <div><p class="eyebrow">Care pairings</p><h2 id="plans-heading">過ごし方を選ぶ</h2></div>
+        <div class="plans-controls">
+          <button type="button" data-plan-step="-1" aria-controls="plans-rail" aria-label="前の提案">前へ</button>
+          <button type="button" data-plan-step="1" aria-controls="plans-rail" aria-label="次の提案">次へ</button>
+        </div>
+      </div>
+      <div class="plans-rail" id="plans-rail" tabindex="0" aria-label="過ごし方の提案">
+        <article class="plan">
+          <p class="eyebrow">Nail</p>
+          <h3>手元を整える午後</h3>
+          <p>好きな色を選び、指先から気分を変える60分。</p>
+          <a href="#booking" data-book="nail">ネイルの予約へ</a>
+        </article>
+        <article class="plan">
+          <p class="eyebrow">Face</p>
+          <h3>肌をいたわる時間</h3>
+          <p>日々のお手入れをひと休みして、保湿を中心にケア。</p>
+          <a href="#booking" data-book="face">フェイシャルの予約へ</a>
+        </article>
+        <article class="plan">
+          <p class="eyebrow">Body</p>
+          <h3>肩の力を抜く夕方</h3>
+          <p>一日の終わりに、首や肩をゆっくりほぐすひととき。</p>
+          <a href="#booking" data-book="body">ボディの予約へ</a>
+        </article>
       </div>
     </section>
 
