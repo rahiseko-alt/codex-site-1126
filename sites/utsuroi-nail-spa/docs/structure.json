@@ -71,6 +71,16 @@
             "first": ".location-marquee",
             "second": ".studio-photo-row",
             "position": "above"
+          },
+          {
+            "first": ".studio-photo-row img:nth-child(1)",
+            "second": ".studio-photo-row img:nth-child(2)",
+            "position": "left"
+          },
+          {
+            "first": ".studio-photo-row img:nth-child(2)",
+            "second": ".studio-photo-row img:nth-child(3)",
+            "position": "left"
           }
         ],
         "mobile": [
@@ -103,6 +113,16 @@
             "first": ".location-marquee",
             "second": ".studio-photo-row",
             "position": "above"
+          },
+          {
+            "first": ".studio-photo-row img:nth-child(1)",
+            "second": ".studio-photo-row img:nth-child(2)",
+            "position": "above"
+          },
+          {
+            "first": ".studio-photo-row img:nth-child(2)",
+            "second": ".studio-photo-row img:nth-child(3)",
+            "position": "above"
           }
         ]
       }
@@ -115,6 +135,8 @@
         ".treatments-intro-copy",
         ".filters",
         ".treatment-list",
+        ".treatment-options",
+        "#detail-face",
         ".treatment-details",
         ".footer"
       ],
@@ -135,6 +157,11 @@
             "first": ".treatments-intro",
             "second": ".treatment-list",
             "position": "above"
+          },
+          {
+            "first": ".treatment-options",
+            "second": "#detail-face",
+            "position": "left"
           }
         ],
         "mobile": [
@@ -146,6 +173,11 @@
           {
             "first": ".treatments-intro",
             "second": ".treatment-list",
+            "position": "above"
+          },
+          {
+            "first": ".treatment-options",
+            "second": "#detail-face",
             "position": "above"
           }
         ]

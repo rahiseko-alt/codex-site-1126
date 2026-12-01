@@ -22,24 +22,39 @@
       </div>
       <p class="sr-only" id="filter-status" aria-live="polite"></p>
       <h2 class="service-list-title">施術メニュー</h2>
-      <div class="treatment-list">
-        <article class="treatment" data-category="nail" data-reveal>
-          <div class="treatment-meta"><h3>ネイルケア＆カラー</h3><span>60分</span></div>
-          <p>爪の形と甘皮を整え、手元になじむ色を一緒に選びます。</p>
-          <details class="treatment-details"><summary>施術の流れ</summary><p>爪の形を整え、甘皮をケアしてからカラーを塗ります。色の濃さや仕上げは当日の相談を想定しています。</p></details>
-          <div class="treatment-end"><span>¥7,700</span><a href="#booking" data-book="nail">この施術を予約</a></div>
+      <div class="treatment-list" data-reveal>
+        <ul class="treatment-options" aria-label="施術を選択">
+          <li><button type="button" data-service="nail" aria-controls="detail-nail" aria-pressed="false">ネイルケア＆カラー</button></li>
+          <li><button type="button" data-service="face" aria-controls="detail-face" aria-pressed="true">うるおいフェイシャル</button></li>
+          <li><button type="button" data-service="body" aria-controls="detail-body" aria-pressed="false">オイルボディケア</button></li>
+        </ul>
+        <p class="sr-only" id="treatment-status" aria-live="polite"></p>
+        <article class="treatment" id="detail-nail" data-category="nail" aria-labelledby="title-nail" hidden>
+          <img class="treatment-image" src="/assets/nails.webp" alt="ワイン色とヌードカラーのネイル" width="512" height="1024" loading="lazy">
+          <div class="treatment-copy">
+            <div class="treatment-meta"><h3 id="title-nail">ネイルケア＆カラー</h3><span>60分</span></div>
+            <p>爪の形と甘皮を整え、手元になじむ色を一緒に選びます。</p>
+            <details class="treatment-details"><summary>施術の流れ</summary><p>爪の形を整え、甘皮をケアしてからカラーを塗ります。色の濃さや仕上げは当日の相談を想定しています。</p></details>
+            <div class="treatment-end"><span>¥7,700</span><a href="#booking" data-book="nail">この施術を予約</a></div>
+          </div>
         </article>
-        <article class="treatment" data-category="face" data-reveal>
-          <div class="treatment-meta"><h3>うるおいフェイシャル</h3><span>50分</span></div>
-          <p>やさしいクレンジングと保湿ケアで、肌をいたわるひととき。</p>
-          <details class="treatment-details"><summary>施術の流れ</summary><p>クレンジング、保湿マスク、仕上げの保湿を含むコースです。</p></details>
-          <div class="treatment-end"><span>¥9,900</span><a href="#booking" data-book="face">この施術を予約</a></div>
+        <article class="treatment" id="detail-face" data-category="face" aria-labelledby="title-face">
+          <img class="treatment-image" src="/assets/facial.webp" alt="フェイシャルを受ける女性の横顔" width="512" height="1024" loading="lazy">
+          <div class="treatment-copy">
+            <div class="treatment-meta"><h3 id="title-face">うるおいフェイシャル</h3><span>50分</span></div>
+            <p>やさしいクレンジングと保湿ケアで、肌をいたわるひととき。</p>
+            <details class="treatment-details"><summary>施術の流れ</summary><p>クレンジング、保湿マスク、仕上げの保湿を含むコースです。</p></details>
+            <div class="treatment-end"><span>¥9,900</span><a href="#booking" data-book="face">この施術を予約</a></div>
+          </div>
         </article>
-        <article class="treatment" data-category="body" data-reveal>
-          <div class="treatment-meta"><h3>オイルボディケア</h3><span>75分</span></div>
-          <p>首と肩を中心に、呼吸のペースに合わせてゆっくりほぐします。</p>
-          <details class="treatment-details"><summary>施術の流れ</summary><p>首・肩から背中にかけてのオイルケアです。力の強さはお好みに合わせる想定です。</p></details>
-          <div class="treatment-end"><span>¥13,200</span><a href="#booking" data-book="body">この施術を予約</a></div>
+        <article class="treatment" id="detail-body" data-category="body" aria-labelledby="title-body" hidden>
+          <img class="treatment-image" src="/assets/body.webp" alt="肩のオイルケアをする施術者の手" width="512" height="1024" loading="lazy">
+          <div class="treatment-copy">
+            <div class="treatment-meta"><h3 id="title-body">オイルボディケア</h3><span>75分</span></div>
+            <p>首と肩を中心に、呼吸のペースに合わせてゆっくりほぐします。</p>
+            <details class="treatment-details"><summary>施術の流れ</summary><p>首・肩から背中にかけてのオイルケアです。力の強さはお好みに合わせる想定です。</p></details>
+            <div class="treatment-end"><span>¥13,200</span><a href="#booking" data-book="body">この施術を予約</a></div>
+          </div>
         </article>
       </div>
       <p class="price-note">価格は税込のデモ表示です。</p>

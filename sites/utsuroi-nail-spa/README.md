@@ -1,6 +1,6 @@
 # うつろい Nail & Spa
 
-[公開版](https://utsuroi-nail-spa.kkoheikosehira.chatgpt.site/) · [検証記録](docs/design-qa.md) · [ページの対応と合格条件](docs/structure.md) · [参考にした Chillhouse Soho の保存版](../chillhouse-soho/README.md) · [ページ別の文章仕様](docs/current-page-specification.md)
+[公開版](https://utsuroi-nail-spa.kkoheikosehira.chatgpt.site/) · [検証記録](docs/design-qa.md) · [ページの対応と合格条件](docs/structure.md) · [参考にした Chillhouse Soho の保存版](../chillhouse-soho/README.md) · [ページ別の文章仕様](docs/current-page-specification.md) · [原版・再現版・アレンジ版の比較](https://utsuroi-nail-spa.kkoheikosehira.chatgpt.site/comparison/)
 
 東京・代々木上原を舞台にしたネイル＆スパのコンセプトサイト。施術の絞り込みから、日本時間の予約内容確認まで試せる。
 
@@ -14,6 +14,10 @@ python3 -m http.server 4224 --directory dist
 ```
 
 `http://127.0.0.1:4224/` を開く。トップと `/services/` のテンプレートは `templates/` にあり、共通のヘッダー、フッター、予約は `templates/shell.html` にある。写真・動画は `site/assets/` に収録した。配色と文字組みは `site/style.css`、施術の絞り込みと予約デモは `site/site.js` にある。
+
+## 比較資料
+
+`/comparison/` で原版・保存された再現版・アレンジ版を3列で確認できる。更新するときは [比較データ](site/comparison/data.json) の対象セルを編集する。`referenceToArchive` は原版から再現版、`status` は再現版からアレンジ版の変化。各セルの `evidence` と `note` に確認できた範囲を残す。未確認は `unverified`、対応が特定できない箇所は `ambiguous`、事実からの推測は `inferred` を使う。
 
 ## 再公開
 

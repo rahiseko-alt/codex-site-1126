@@ -102,11 +102,25 @@ test('the mobile menu and service detail open and close by their controls', asyn
   await menu.click();
   await page.getByRole('navigation').getByRole('link', { name: '施術', exact: true }).click();
   await expect(page).toHaveURL(/\/services\/$/);
-  const accordion = page.locator('.treatment-details').first();
+  const accordion = page.locator('.treatment:visible .treatment-details');
   await accordion.locator('summary').click();
   await expect(accordion).toHaveJSProperty('open', true);
   await accordion.locator('summary').click();
   await expect(accordion).toHaveJSProperty('open', false);
+});
+
+test('the service selector replaces one detail and passes the selected service to booking', async ({ page }) => {
+  await page.goto('/services/');
+  const options = page.locator('.treatment-options button');
+  const detail = page.locator('.treatment:visible');
+  await expect(options).toHaveCount(3);
+  await expect(detail.locator('h3')).toHaveText('うるおいフェイシャル');
+  await options.filter({ hasText: 'オイルボディケア' }).click();
+  await expect(detail).toHaveCount(1);
+  await expect(detail.locator('h3')).toHaveText('オイルボディケア');
+  await expect(detail).toContainText('¥13,200');
+  await detail.getByRole('link', { name: 'この施術を予約' }).click();
+  await expect(page.locator('#booking select[name="treatment"]')).toHaveValue('body');
 });
 
 test('recommendation cards travel in both directions', async ({ page }) => {

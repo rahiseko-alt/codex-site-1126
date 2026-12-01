@@ -17,31 +17,40 @@ document.addEventListener('keydown', event => {
 });
 
 const filters = [...document.querySelectorAll('[data-filter]')];
-const cards = [...document.querySelectorAll('[data-category]')];
+const treatmentOptions = [...document.querySelectorAll('[data-service]')];
+const treatmentDetails = [...document.querySelectorAll('.treatment[data-category]')];
 const mediaTrack = document.querySelector('.treatment-media-track');
 const filterStatus = document.querySelector('#filter-status');
+const treatmentStatus = document.querySelector('#treatment-status');
 
-function showTreatments(button) {
-  const category = button.dataset.filter;
-  for (const filter of filters) filter.setAttribute('aria-pressed', String(filter === button));
-  let matches = 0;
-  for (const card of cards) {
-    card.hidden = category !== 'all' && category !== card.dataset.category;
-    if (!card.hidden) matches += 1;
+function selectTreatment(option) {
+  const category = option.dataset.service;
+  for (const candidate of treatmentOptions) {
+    candidate.setAttribute('aria-pressed', String(candidate === option));
   }
-  filterStatus.textContent = `${matches}件の施術を表示`;
-
-  const media = category === 'all' ? 'face' : category;
+  for (const detail of treatmentDetails) detail.hidden = detail.dataset.category !== category;
+  treatmentStatus.textContent = `${option.textContent}の詳細を表示`;
   for (const [index, slide] of [...mediaTrack.children].entries()) {
-    const active = slide.dataset.media === media;
+    const active = slide.dataset.media === category;
     slide.inert = !active;
     slide.setAttribute('aria-hidden', String(!active));
     if (active) mediaTrack.style.setProperty('--media-offset', `${-100 * index}%`);
     else slide.querySelector('video')?.pause();
   }
 }
+
 for (const button of filters) {
-  button.addEventListener('click', () => showTreatments(button));
+  button.addEventListener('click', () => {
+    const category = button.dataset.filter;
+    for (const filter of filters) filter.setAttribute('aria-pressed', String(filter === button));
+    const matches = treatmentOptions.filter(option => category === 'all' || option.dataset.service === category);
+    for (const option of treatmentOptions) option.parentElement.hidden = !matches.includes(option);
+    filterStatus.textContent = `${matches.length}件の施術候補`;
+    selectTreatment(matches.find(option => option.getAttribute('aria-pressed') === 'true') ?? matches[0]);
+  });
+}
+for (const option of treatmentOptions) {
+  option.addEventListener('click', () => selectTreatment(option));
 }
 
 const locationMarquee = document.querySelector('[data-marquee]');

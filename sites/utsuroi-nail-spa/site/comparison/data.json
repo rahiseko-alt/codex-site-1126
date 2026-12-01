@@ -1,0 +1,1065 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Tokyo",
+  "phases": [
+    {
+      "title": "原版",
+      "brand": "Chillhouse Soho 公式",
+      "baseUrl": "https://chillhousesoho.com"
+    },
+    {
+      "title": "保存された再現版",
+      "brand": "Chillhouse Soho 保存版",
+      "baseUrl": "https://chillhouse-soho-site-recreation.kkoheikosehira.chatgpt.site"
+    },
+    {
+      "title": "アレンジ版",
+      "brand": "うつろい Nail & Spa",
+      "baseUrl": ""
+    }
+  ],
+  "statuses": {
+    "keep": "維持",
+    "change": "変更",
+    "merge": "統合",
+    "remove": "削除",
+    "add": "追加"
+  },
+  "evidenceLabels": {
+    "source": "コード確認",
+    "tested": "画面・操作確認",
+    "unverified": "未確認",
+    "ambiguous": "曖昧",
+    "inferred": "推測"
+  },
+  "groups": [
+    {
+      "id": "page-changes",
+      "heading": "ページ一覧",
+      "description": "元の17ページを一覧化。別ページを残したもの、他ページにまとめたもの、掲載しなかったものを表示します。",
+      "rows": [
+        {
+          "subject": "トップ",
+          "status": "change",
+          "cells": [
+            {
+              "route": "/",
+              "text": "写真ヒーロー、施術別予約、住所帯、紹介カード、会員、おすすめ、営業時間、パック、レビュー。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/",
+              "text": "主要12区画と見出し順を確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": "/",
+              "text": "同じ冒頭の流れを採用。日本語、写真、予約先を変更。下部はスタジオ、施術、提案、FAQ。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "施術一覧",
+          "status": "change",
+          "cells": [
+            {
+              "route": "/pages/spa-services",
+              "text": "4カテゴリ。33件から選び、1件の詳細と予約先を表示。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/spa-services",
+              "text": "3区画の順序と33件の見出しを確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": "/services/",
+              "text": "3カテゴリ・3件。候補と1件の詳細、メディア連動を採用。国内向けの時間・税込表示に変更。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "フェイシャル",
+          "status": "merge",
+          "cells": [
+            {
+              "route": "/pages/service-face",
+              "text": "専用URL。9候補とフェイシャルの追加施術。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/service-face",
+              "text": "専用URLと見出しを確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": "/services/",
+              "text": "施術一覧のフェイシャルに統合。1コースを案内。追加施術の区画を削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "赤外線サウナ",
+          "status": "remove",
+          "cells": [
+            {
+              "route": "/pages/service-heat",
+              "text": "専用URL。60分・75分の2候補。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/service-heat",
+              "text": "専用URLと見出しを確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "専用ページとHeatの施術を削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "ボディ・マッサージ",
+          "status": "merge",
+          "cells": [
+            {
+              "route": "/pages/service-body",
+              "text": "専用URL。9候補とボディの追加施術。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/service-body",
+              "text": "専用URLと見出しを確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": "/services/",
+              "text": "施術一覧のボディに統合。1コースを案内。追加施術の区画を削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "ネイル",
+          "status": "merge",
+          "cells": [
+            {
+              "route": "/pages/service-nail",
+              "text": "専用URL。ポリッシュ、ジェル、Gel-X、ペディキュアなど13候補。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/service-nail",
+              "text": "専用URLと見出しを確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": "/services/",
+              "text": "施術一覧のネイルに統合。ネイルケア＆カラー1コースを案内。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "会員",
+          "status": "remove",
+          "cells": [
+            {
+              "route": "/pages/join-club-chill",
+              "text": "入会、月額プラン、特典、会員FAQ。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/join-club-chill",
+              "text": "専用URLと8区画を確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "会員ページ、トップの会員バナー、入会導線を削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "カフェ",
+          "status": "remove",
+          "cells": [
+            {
+              "route": "/pages/services-cafe",
+              "text": "カフェ紹介、営業時間、メニュー画像。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/services-cafe",
+              "text": "専用URLと4区画を確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "カフェページとナビ項目を削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "ネイルのルックブック",
+          "status": "remove",
+          "cells": [
+            {
+              "route": "/pages/lookbook",
+              "text": "デザイン16点、価格帯、ネイル予約。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/lookbook",
+              "text": "専用URLと2区画を確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "デザインギャラリー、価格帯による選択、ギャラリーへのリンクを削除。施術写真はトップに掲載。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "イベント",
+          "status": "remove",
+          "cells": [
+            {
+              "route": "/pages/soho-chill-events",
+              "text": "イベントの写真と、職場・出張・店内向けの案内。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/soho-chill-events",
+              "text": "専用URLと2区画を確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "専用ページとイベント問い合わせを削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "レビュー",
+          "status": "remove",
+          "cells": [
+            {
+              "route": "/pages/reviews",
+              "text": "専用ページと外部レビューの表示枠。",
+              "evidence": "unverified",
+              "note": "枠のHTMLは確認済み。個々のレビューの内容・送り操作は未確認。"
+            },
+            {
+              "route": "/pages/reviews",
+              "text": "専用URL、見出し、表示枠を確認。外部レビューの描画は確認範囲外。",
+              "evidence": "unverified",
+              "note": "枠のHTMLは確認済み。外部アプリの描画・送り操作は未確認。"
+            },
+            {
+              "route": null,
+              "text": "専用ページ、ホームのレビュー区画、レビュー埋め込みを削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "よくある質問",
+          "status": "merge",
+          "cells": [
+            {
+              "route": "/pages/faq",
+              "text": "予約・会員・ギフト・施術別のFAQ。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/faq",
+              "text": "専用URLと質問の見出しを確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": "/#faq",
+              "text": "ホーム末尾に統合。予約デモ、税込価格、送信の3問に変更。",
+              "evidence": "inferred",
+              "note": "役割が対応するため統合と分類。元のFAQ本文は移されていない。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "問い合わせ",
+          "status": "remove",
+          "cells": [
+            {
+              "route": "/pages/contact",
+              "text": "窓口案内と連絡先の入力フォーム。",
+              "evidence": "unverified",
+              "note": "フォームのHTMLは確認済み。実際の送信・到達は未確認。"
+            },
+            {
+              "route": "/pages/contact",
+              "text": "入力欄と送信先の指定を確認。外部サービスの送信は未実施。",
+              "evidence": "unverified",
+              "note": "フォームのHTMLは確認済み。実際の送信・到達は未確認。"
+            },
+            {
+              "route": null,
+              "text": "問い合わせページと送信フォームを削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "店舗のプライバシー・モバイル規約",
+          "status": "remove",
+          "cells": [
+            {
+              "route": "/pages/privacy-policy",
+              "text": "店舗の情報とメッセージ配信条件。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/privacy-policy",
+              "text": "同じ専用URLと本文の章立てを確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "元ブランドの店舗規約ページを引き継いでいない。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "ブランドと店舗の紹介",
+          "status": "merge",
+          "cells": [
+            {
+              "route": "/pages/about-us",
+              "text": "ブランドの歴史、考え方、Soho店舗と施術の説明。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/about-us",
+              "text": "同じ専用URLと章立てを確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": "/#studio",
+              "text": "ホームのスタジオ紹介に統合。代々木上原を舞台にした案内へ変更。",
+              "evidence": "inferred",
+              "note": "扱う話題が対応するため統合と分類。元ページから移したという制作経緯は未確認。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "採用",
+          "status": "remove",
+          "cells": [
+            {
+              "route": "/pages/careers",
+              "text": "3職種の募集と社外の応募案内。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/pages/careers",
+              "text": "同じ専用URLと職種の見出しを確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "採用ページと応募導線を削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "Shopifyのプライバシーポリシー",
+          "status": "remove",
+          "cells": [
+            {
+              "route": "/policies/privacy-policy",
+              "text": "オンラインサービスのデータの扱いと利用者の権利。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": "/policies/privacy-policy",
+              "text": "同じ専用URLと本文の章立てを確認。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "元ブランドのShopify運用ページを引き継いでいない。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        }
+      ]
+    },
+    {
+      "id": "home-changes",
+      "heading": "トップの中身",
+      "description": "原版の順序で並べています。うつろい側で区画を移した箇所は、移動先を記載しています。",
+      "rows": [
+        {
+          "subject": "告知・ナビゲーション",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "店舗・商品・予約の導線を上部に表示。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "共通ヘッダーとナビの枠を収録。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "施術・スタジオ・FAQ・予約デモに変更。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "写真ヒーロー",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "店内写真、中央に店舗名・紹介・予約ボタン。PCは画面高、スマホは600px。",
+              "evidence": "tested",
+              "note": "公開HTMLと1152pxで撮ったスクリーンショットの中央部分を確認。"
+            },
+            {
+              "route": null,
+              "text": "写真の表示枠、中央の見出し、予約リンクの構造を維持。",
+              "evidence": "tested",
+              "note": "公開HTMLと1152pxで撮ったスクリーンショットの中央部分を確認。"
+            },
+            {
+              "route": null,
+              "text": "日本向けの写真と文言。中央配置を維持し、写真の拡大解除と文字の登場を追加。高さのルールを変更。",
+              "evidence": "tested",
+              "note": "変更後の画面を1152pxで撮影。演出の時間はソースの指定値。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "施術別の予約",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "ネイル・フェイス・ボディ・サウナ。個別の施術ページへ。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "4件の名前とリンクを維持。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "ネイル・フェイシャル・ボディ。選択済みの予約デモを開く。サウナを削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "横に流れる住所帯",
+          "status": "keep",
+          "cells": [
+            {
+              "route": null,
+              "text": "予約の直後、写真の直前。住所が左へ毎秒60pxでループ。",
+              "evidence": "source",
+              "note": "公開HTMLと保存CSS・JavaScriptの位置・速度指定。原版での速度実測は未実施。"
+            },
+            {
+              "route": null,
+              "text": "位置、左方向、毎秒60pxの指定を維持。",
+              "evidence": "source",
+              "note": "保存版のHTML・CSS・JavaScriptの位置・速度指定。"
+            },
+            {
+              "route": null,
+              "text": "配置と速度を維持。日本語の地名と英字の屋号に差し替え、停止・再開を追加。",
+              "evidence": "tested",
+              "note": "Chromiumで時間差の変位、左へのループ、停止・再開を確認。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "住所帯直後の写真3枚",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "写真付きの施術・ネイルデザイン・イベントの3カード。PC横3列、スマホは縦。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "写真枠、各カードの説明とリンク、縦横の切り替えを維持。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "室内、ネイル、ボディの写真。PC横、768px以下は縦を維持。説明とリンクは写真列から外し、施術へのリンクを後続区画へ。",
+              "evidence": "tested",
+              "note": "320〜1920pxの12条件で配置を確認。幅393・768・1440pxを撮影。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "会員バナー",
+          "status": "remove",
+          "cells": [
+            {
+              "route": null,
+              "text": "会員案内、画面幅別の画像、入会案内へのリンク。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "会員バナーと専用ページへのリンクを維持。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "バナーと会員へのリンクを削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "おすすめ施術",
+          "status": "remove",
+          "cells": [
+            {
+              "route": null,
+              "text": "独立した見出しの下におすすめ3件の写真・説明・予約。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "見出しと3カードを収録。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "おすすめの独立区画を削除。施術の案内は施術一覧と提案へ。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "店舗情報・営業時間",
+          "status": "merge",
+          "cells": [
+            {
+              "route": null,
+              "text": "店舗写真、営業時間を曜日別に3組表示。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "営業時間と画像の区画を維持。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "スタジオ紹介に変更。日本の架空店舗の営業時間は掲載していない。",
+              "evidence": "inferred",
+              "note": "店舗を案内する役割で対応づけた。区画を直接引き継いだという記録は未確認。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "パッケージの横送り",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "3パック。PCは3枚表示、スマホは次が見える横送り。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "3カードとSwiperの設定を収録。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "3件の過ごし方提案へ変更。横送りを保ち、前・次ボタン、端での無効化を追加。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "レビュー",
+          "status": "remove",
+          "cells": [
+            {
+              "route": null,
+              "text": "レビューの見出しとShopify外部アプリの表示枠。",
+              "evidence": "unverified",
+              "note": "枠のHTMLは確認済み。個々のレビューの内容・送り操作は未確認。"
+            },
+            {
+              "route": null,
+              "text": "見出しと枠を収録。外部アプリの描画は未確認。",
+              "evidence": "unverified",
+              "note": "枠のHTMLは確認済み。外部アプリの描画・送り操作は未確認。"
+            },
+            {
+              "route": null,
+              "text": "レビュー区画を削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "スタジオ紹介と施術への入口",
+          "status": "add",
+          "cells": [
+            {
+              "route": null,
+              "text": "店舗案内や施術への導線が複数区画に分かれる。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "区画の分かれ方を維持。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "スタジオ説明と「施術一覧へ」の独立した区画を追加。スクロール表示を付けた。",
+              "evidence": "ambiguous",
+              "note": "独立した案内とリンクの設置は確認済み。どの原版区画からの派生かは特定できない。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "ホーム内FAQ",
+          "status": "add",
+          "cells": [
+            {
+              "route": null,
+              "text": "FAQは専用ページにある。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "専用ページとして収録。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "ホームの末尾に3問を追加。元のFAQページはここに統合。",
+              "evidence": "inferred",
+              "note": "ホーム上の3問は確認済み。元FAQとの統合は機能上の分類。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        }
+      ]
+    },
+    {
+      "id": "service-changes",
+      "heading": "施術一覧の中身",
+      "description": "写真・動画と説明の並び、絞り込み、候補を選んだ後に見えるものを比較します。",
+      "rows": [
+        {
+          "subject": "ページの位置づけ",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "施術一覧のほか、フェイス・ネイル・ボディ・サウナに個別URL。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "一覧と各個別URLを収録。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "施術一覧を独立URLで維持。ネイル・フェイシャル・ボディを集約。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "メディアと見出し",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "導入の左が画像、右が本文。スマホでは画像が先。写真がカテゴリと連動。",
+              "evidence": "source",
+              "note": "公開HTML・保存ソースの指定を確認。全カテゴリの操作は未確認。"
+            },
+            {
+              "route": null,
+              "text": "画像切り替えの構造を収録。URLでHeatを指定した際に写真が初期位置のままのケースを確認。",
+              "evidence": "tested",
+              "note": "保存版をローカル配信し、HeatをURL指定して写真と明細を観測。"
+            },
+            {
+              "route": null,
+              "text": "左右・上下の順を維持。動画1件と写真2件。カテゴリ・候補に連動、映像を非表示にすると停止。",
+              "evidence": "tested",
+              "note": "絞り込み、候補選択、写真・動画切り替え、非表示時の動画停止を操作確認。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "絞り込み",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "Face、Nail、Body、Heat。初期はFace。カテゴリ付きURLから開ける。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "4カテゴリとクエリ付きURLを収録。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "すべて、ネイル、フェイシャル、ボディ。初期の明細はフェイシャル。切り替えはページ内。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "候補と1件の詳細の位置",
+          "status": "keep",
+          "cells": [
+            {
+              "route": null,
+              "text": "PCは左に候補、右に選択中1件。スマホは候補の下に1件。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "左右・上下の切り替えと明細の切り替えを収録。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "左右・上下の関係と1件表示を維持。旧アレンジの全件詳細表示を修正。",
+              "evidence": "tested",
+              "note": "320〜1920pxの12条件で配置を確認。候補を操作し詳細1件を確認。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "施術の写真・時間・料金",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "選択中の明細に写真、名称、時間・料金、説明、外部予約。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "個別明細の構造を収録。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "元と同じ項目を日本向けの写真・内容・税込円で表示。「施術の流れ」を開ける。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "追加施術",
+          "status": "remove",
+          "cells": [
+            {
+              "route": null,
+              "text": "Face・Bodyには写真と追加施術の開閉。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "カテゴリによって表示・非表示になる区画を収録。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "追加施術の独立区画を削除。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "予約の動作",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "個別のBoulevard予約リンク。",
+              "evidence": "unverified",
+              "note": "リンク先は確認済み。外部での予約確定や決済は未確認。"
+            },
+            {
+              "route": null,
+              "text": "外部予約先へのリンクを維持。送信・決済は未確認。",
+              "evidence": "unverified",
+              "note": "リンク先は確認済み。外部での予約確定や決済は未確認。"
+            },
+            {
+              "route": null,
+              "text": "選んだ施術を予約デモに引き継ぐ。希望日・時刻を日本時間で確認。実予約・決済なし。",
+              "evidence": "tested",
+              "note": "施術の引き継ぎ、必須入力、日本時間での内容確認をブラウザで操作。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        }
+      ]
+    },
+    {
+      "id": "delivery-changes",
+      "heading": "公開先と外部機能",
+      "description": "画面の構成が同じでも、利用できるバックエンドや送信先には違いがあります。",
+      "rows": [
+        {
+          "subject": "公開先・配信",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "Chillhouse Soho公式ドメイン。ショップ基盤と外部サービスに接続。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "別の公開URLから17ページの保存HTML・CSS・JavaScriptを配信。一部の外部参照は元のサービスを利用。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "うつろいの別URLで日本向けの2ページと比較資料を公開。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "change"
+        },
+        {
+          "subject": "問い合わせの送信",
+          "status": "remove",
+          "cells": [
+            {
+              "route": null,
+              "text": "ShopifyのPOST先をフォームに指定。",
+              "evidence": "unverified",
+              "note": "フォームのHTMLは確認済み。送信は未実施。"
+            },
+            {
+              "route": null,
+              "text": "同じ入力欄と相対パスの指定。保存版で受付は未検証。",
+              "evidence": "unverified",
+              "note": "フォームのHTMLは確認済み。送信は未実施。"
+            },
+            {
+              "route": null,
+              "text": "問い合わせフォームは掲載せず、予約内容の確認はブラウザ内。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "外部の予約・決済",
+          "status": "change",
+          "cells": [
+            {
+              "route": null,
+              "text": "Boulevardやショップへの導線。",
+              "evidence": "unverified",
+              "note": "外部導線の存在を確認。決済は未実施。"
+            },
+            {
+              "route": null,
+              "text": "リンクは収録。運用中の外部処理や決済は検証していない。",
+              "evidence": "unverified",
+              "note": "外部リンクの存在を確認。外部運用と決済は未確認。"
+            },
+            {
+              "route": null,
+              "text": "予約画面をデモに変更。商品販売・決済は掲載していない。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "keep"
+        },
+        {
+          "subject": "比較資料",
+          "status": "add",
+          "cells": [
+            {
+              "route": null,
+              "text": "該当なし。",
+              "evidence": "source",
+              "note": "原版の公開HTMLで、掲載要素・順序・リンクを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "保存版の仕様書をリポジトリに収録。",
+              "evidence": "source",
+              "note": "再現版の公開HTMLと保存ソースで、区画と見出しを確認した範囲。"
+            },
+            {
+              "route": null,
+              "text": "この3列の比較ページを追加。店舗サイト本文とは別のURL。",
+              "evidence": "source",
+              "note": "うつろいのテンプレート・スタイル・操作コードを確認した範囲。"
+            }
+          ],
+          "referenceToArchive": "change"
+        }
+      ]
+    }
+  ]
+}
