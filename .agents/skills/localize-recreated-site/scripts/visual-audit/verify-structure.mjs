@@ -49,9 +49,13 @@ try {
                 error.push(`Missing visible layout elements: ${first}, ${second}`);
                 continue;
               }
-              const ordered = position === 'left' ? a.right <= b.left + 1 :
-                position === 'above' && a.bottom <= b.top + 1;
-              if (!ordered) error.push(`${first} must be ${position} of ${second}`);
+              const positions = {
+                left: a.right <= b.left + 1,
+                above: a.bottom <= b.top + 1,
+                'center-x': Math.abs((a.left + a.right) - (b.left + b.right)) <= 2,
+                'same-width': Math.abs(a.left - b.left) <= 1 && Math.abs(a.right - b.right) <= 1,
+              };
+              if (!positions[position]) error.push(`${position}: ${first} and ${second}`);
             }
             return error;
           }, { route, viewportName: viewport.name });
