@@ -1,0 +1,7 @@
+{
+  "name": "utsuroi-nail-spa",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

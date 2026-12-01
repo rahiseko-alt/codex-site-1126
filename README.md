@@ -22,6 +22,7 @@
 | EVER | [sites/ever](sites/ever/README.md) |
 | aoi beauty atelier EVER の日本向け版 | [sites/aoi-beauty-atelier](sites/aoi-beauty-atelier/README.md) |
 | Chillhouse Soho | [sites/chillhouse-soho](sites/chillhouse-soho/README.md) |
+| うつろい Nail & Spa 日本向けコンセプト | [sites/utsuroi-nail-spa](sites/utsuroi-nail-spa/README.md) |
 | Tenoverten | [sites/tenoverten](sites/tenoverten/README.md) |
 | A Twosome Place の取得状況 | [sites/twosome](sites/twosome/README.md) |
 | Herzel Dental Practice 英語版 | [sites/herzel-zahnarzt](sites/herzel-zahnarzt/README.md) |
