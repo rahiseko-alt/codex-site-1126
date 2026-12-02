@@ -1,0 +1,32 @@
+.info-page { max-width: 85rem; margin-inline: auto; padding: clamp(1.25rem,4vw,4rem) var(--space) clamp(4rem,8vw,8rem); }
+.info-layout { display: grid; grid-template-columns: minmax(12rem, .55fr) minmax(0,1.45fr); gap: clamp(1rem,4vw,4rem); }
+.info-layout article, .info-policy article { background: var(--light); padding: clamp(1.1rem,4vw,4rem); }
+.info-layout nav { display: grid; gap: .1rem; position: sticky; top: 4.2rem; border-block-start: 1px solid var(--line); }
+.info-layout nav a { padding: .6rem .5rem; border-block-end: 1px solid var(--line); text-decoration: none; }
+.info-layout nav a[aria-current=page] { color: var(--light); background: var(--wine); padding-inline-start: .8rem; }
+.info-page h1 { font: 500 clamp(2.25rem,5.8vw,4.4rem)/1.16 var(--serif); letter-spacing: -.058em; margin-block-end: 1.2rem; }
+.info-page h2 { font: 500 clamp(1.45rem,3vw,2.35rem)/1.35 var(--serif); margin-block: 2rem .55rem; }
+.info-page h3 { font-size: 1.25rem; margin-block: 1.4rem .5rem; }
+.info-page p { margin-block: .65rem; }
+.info-page a:hover, .info-layout nav a:hover:not([aria-current]) { color: var(--wine); text-decoration: underline; }
+.info-layout details { border-block-end: 1px solid var(--line); padding: .45rem 0; }
+.info-layout details p { padding-inline-start: 1.2em; }
+.info-layout summary { cursor: pointer; padding-block: .25rem; }
+.info-filters { display: flex; flex-wrap: wrap; gap: .4rem; }
+.info-filters button { color: var(--wine); background: var(--light); border: 1px solid var(--line); padding: .4rem .75rem; }
+.info-filters button[aria-pressed=true] { color: var(--light); background: var(--wine); }
+.info-contacts { margin-block: 1.45rem 2.4rem; }
+.info-contacts > div { border-block-end: 1px solid var(--line); display: flex; flex-wrap: wrap; padding: .5rem 0; }
+.info-contacts dt { flex-basis: 10rem; font-weight: 650; }
+.info-contacts dd { margin: 0; }
+.info-contact-form { display: grid; gap: .35rem; }
+.info-contact-form label { margin-block-start: .45rem; }
+.info-contact-form :is(input,textarea) { display: block; width: 100%; padding: .48rem .75rem; font: inherit; color: var(--ink); border: 1px solid var(--line); border-radius: 0; background: var(--paper); }
+.info-contact-form button { justify-self: start; background: var(--wine); color: var(--light); padding: .5rem .8rem; border: 1px solid var(--wine); margin-block-start: .65rem; }
+.info-contact-form output { font-size: .85rem; }
+.info-policy { max-width: 52rem; margin-inline: auto; }
+.info-policy-date { color: #6e5556; }
+@media (max-width: 767px) {
+  .info-layout { grid-template-columns: 1fr; }
+  .info-layout > aside { display: none; }
+}

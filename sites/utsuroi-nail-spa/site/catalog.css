@@ -1,0 +1,31 @@
+.catalog { padding: clamp(1rem, 4vw, 4rem) var(--space); }
+.catalog-intro, .catalog-options, .catalog-extras { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: clamp(1rem, 3vw, 2.6rem); }
+.catalog-intro { background: var(--rose); gap: 0; }
+.catalog-window { aspect-ratio: 1.56; overflow: hidden; background: var(--wine); }
+.catalog-track { display: flex; width: 100%; height: 100%; transform: translateX(calc(var(--catalog-slide, 0) * -100%)); transition: transform .42s cubic-bezier(.23,.68,.29,1); }
+.catalog-slide { flex: 0 0 100%; min-width: 0; }
+.catalog-slide img, .catalog-detail img, .catalog-extras > img { object-position: center 43%; }
+.catalog-copy { align-self: center; padding: clamp(1rem, 3vw, 3rem); }
+.catalog h1 { font: 550 clamp(1.9rem, 4vw, 3.65rem)/1.18 var(--serif); margin-block: .25rem .8rem; }
+.catalog h2 { font-size: clamp(1.4rem, 2.5vw, 2.2rem); }
+.catalog h3 { font: 600 clamp(1.2rem, 2vw, 1.68rem)/1.4 var(--serif); }
+.catalog-breadcrumb { margin-bottom: .8rem; font-size: .82rem; }
+.catalog-filters { display: flex; gap: .42rem; flex-wrap: wrap; margin-top: 1.15rem; }
+.catalog-filters .button { padding-inline: .75rem; }
+.catalog-filters [aria-current] { background: var(--wine); color: var(--light); }
+.catalog-options, .catalog-extras { margin-top: clamp(1.4rem, 4vw, 3.5rem); }
+.catalog-options ul { padding: 0; margin: .65rem 0 0; list-style: none; border-top: 1px solid var(--line); }
+.catalog-options li button { width: 100%; text-align: start; padding: .6rem 1rem; min-height: 46px; background: transparent; border: none; border-bottom: 1px solid var(--line); }
+.catalog-options li button:hover { background: var(--rose); }
+.catalog-options li button[aria-pressed="true"] { background: var(--wine); color: var(--light); }
+.catalog-detail { background: var(--light); border: 1px solid var(--line); }
+.catalog-detail > img, .catalog-extras > img { aspect-ratio: 1.6; height: auto; }
+.catalog-detail > div, .catalog-extras > div { padding: clamp(1rem, 2.6vw, 2.5rem); }
+.catalog-detail p, .catalog-extras details { margin-block: .45rem .8rem; }
+.catalog-duration { font-weight: 650; }
+.catalog-extras { background: var(--rose); gap: 0; }
+.catalog-extras details { border-bottom: 1px solid var(--line); padding-block: .55rem; }
+.catalog-extras summary { cursor: pointer; }
+@media(max-width: 768px) {
+  .catalog-intro, .catalog-options, .catalog-extras { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,103 +1,62 @@
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="hero-copy">
-        <p class="eyebrow hero-location">東京・代々木上原</p>
-        <h1 id="hero-heading"><span>指先から、</span><span>ひと息。</span></h1>
-        <p class="hero-description">ネイルとスパ。日々の間に、<br>自分のための時間を。</p>
-        <a class="button button-light" href="#booking" data-book>予約する</a>
-      </div>
-      <div class="hero-photo">
-        <img src="/assets/studio.webp" alt="西日が差すスタジオの、深いワイン色のチェア" width="1440" height="960" fetchpriority="high">
-      </div>
-    </section>
-
-    <section class="booking-shortcuts" aria-labelledby="shortcuts-title">
-      <h2 id="shortcuts-title">ご予約</h2>
-      <div class="booking-shortcuts-links">
-        <a href="#booking" data-book="nail">ネイル</a>
-        <a href="#booking" data-book="face">フェイシャル</a>
-        <a href="#booking" data-book="body">ボディ</a>
-      </div>
-    </section>
-
-    <div class="location-marquee" data-marquee>
-      <p class="sr-only">東京・代々木上原のうつろい Nail &amp; Spa</p>
-      <div class="marquee-window" id="location-track">
-        <div class="marquee-track" aria-hidden="true">
-          <div class="marquee-set">
-            <span>東京・代々木上原</span><span>UTSUROI NAIL &amp; SPA</span>
-            <span>東京・代々木上原</span><span>UTSUROI NAIL &amp; SPA</span>
-          </div>
-        </div>
-      </div>
-      <button class="marquee-toggle" type="button" aria-controls="location-track" hidden>停止</button>
+<main id="main" class="home">
+  <link rel="stylesheet" href="/home.css">
+  <section class="hero" data-section="hero" aria-labelledby="hero-heading">
+    <div class="hero-copy">
+      <p class="eyebrow hero-location">東京・代々木上原</p>
+      <h1 id="hero-heading"><span>指先から、</span><span>ひと息。</span></h1>
+      <p class="hero-description">ネイルとスパ。日々の間に、自分のための時間を。</p>
+      <a class="button button-light" href="/#book-now">施術を予約</a>
     </div>
+    <div class="hero-photo"><img src="/assets/studio.webp" alt="西日が差すスタジオのワイン色のチェア" fetchpriority="high" width="1440" height="960"></div>
+  </section>
 
-    <div class="studio-photo-row">
-      <img src="/assets/studio.webp" alt="夕方の光が入るスタジオ" width="1440" height="960" loading="lazy">
-      <img src="/assets/nails.webp" alt="ワイン色のネイルと手元" width="512" height="1024" loading="lazy">
-      <img src="/assets/body.webp" alt="肩のオイルケアをする施術者の手" width="512" height="1024" loading="lazy">
+  <section class="booking-shortcuts" id="book-now" data-section="booking-shortcuts" aria-labelledby="shortcuts-title">
+    <h2 id="shortcuts-title">ご予約</h2>
+    <div class="booking-shortcuts-links">
+      <a href="/pages/service-nail/">ネイル</a><a href="/pages/service-face/">フェイシャル</a><a href="/pages/service-body/">ボディ</a><a href="/pages/service-heat/">温浴</a>
     </div>
+  </section>
 
-    <section class="studio section-pad" id="studio" aria-labelledby="studio-heading">
-      <div class="studio-inner" data-reveal>
-        <div>
-          <p class="eyebrow">The Studio</p>
-          <h2 id="studio-heading"><span>静かに過ごせる、</span><span>街の小さなスパ。</span></h2>
-        </div>
-        <div class="studio-note">
-          <p>手元を整える午後も、肩の力を抜く夕方も。東京・代々木上原の街を舞台にしたコンセプトスタジオです。</p>
-          <a href="#booking" class="button button-light" data-book>予約デモを開く</a>
-        </div>
-      </div>
-    </section>
+  <div class="location-marquee" data-section="address-marquee" data-marquee>
+    <p class="sr-only">東京・代々木上原のうつろい Nail &amp; Spa</p>
+    <div class="marquee-window"><div class="marquee-track" aria-hidden="true"><div class="marquee-set">
+      <span>東京・代々木上原</span><span>UTSUROI NAIL &amp; SPA</span><span>東京・代々木上原</span><span>UTSUROI NAIL &amp; SPA</span>
+      <span>東京・代々木上原</span><span>UTSUROI NAIL &amp; SPA</span>
+    </div></div></div>
+  </div>
 
-    <section class="treatment-preview section-pad" id="treatments" aria-labelledby="preview-heading" data-reveal>
-      <div>
-        <p class="eyebrow">Treatments</p>
-        <h2 id="preview-heading">施術を選ぶ</h2>
-        <p>ネイル、フェイシャル、ボディ。ケアの流れと所要時間をご案内します。</p>
-        <a class="button button-outline" href="/services/">施術一覧へ</a>
-      </div>
-      <img src="/assets/nails.webp" alt="ワイン色とヌードカラーのネイル" width="512" height="1024" loading="lazy">
-    </section>
+  <section class="home-cards studio-photo-row" data-section="introductions" aria-label="うつろいの過ごし方">
+    <article><img src="/assets/studio.webp" alt="窓から柔らかな光が入るスタジオ" width="1440" height="960" loading="lazy"><div><h2>心ほどける時間</h2><p>指先のケアから全身の温浴まで。今日の気分で選ぶ、静かなひととき。</p><a href="/pages/spa-services/">施術を見る</a></div></article>
+    <article><img src="/assets/nails.webp" alt="深い赤と自然なベージュのネイル" width="512" height="1024" loading="lazy"><div><h2>指先のルックブック</h2><p>肌になじむ色、季節の小さな模様。次に試したいデザインを探してください。</p><a href="/pages/lookbook/">デザインを見る</a></div></article>
+    <article><img src="/assets/studio.webp" alt="プライベートなひとときを過ごすサロンの一角" width="1440" height="960" loading="lazy"><div><h2>大切な人と過ごす日</h2><p>お祝い、チームの集まり、少人数の貸し切りにも。</p><a href="/pages/soho-chill-events/">イベントの案内へ</a></div></article>
+  </section>
 
-    <section class="plans section-pad" aria-labelledby="plans-heading" data-reveal>
-      <div class="plans-heading">
-        <div><p class="eyebrow">Care pairings</p><h2 id="plans-heading">過ごし方を選ぶ</h2></div>
-        <div class="plans-controls">
-          <button type="button" data-plan-step="-1" aria-controls="plans-rail" aria-label="前の提案">前へ</button>
-          <button type="button" data-plan-step="1" aria-controls="plans-rail" aria-label="次の提案">次へ</button>
-        </div>
-      </div>
-      <div class="plans-rail" id="plans-rail" tabindex="0" aria-label="過ごし方の提案">
-        <article class="plan">
-          <p class="eyebrow">Nail</p>
-          <h3>手元を整える午後</h3>
-          <p>好きな色を選び、指先から気分を変える60分。</p>
-          <a href="#booking" data-book="nail">ネイルの予約へ</a>
-        </article>
-        <article class="plan">
-          <p class="eyebrow">Face</p>
-          <h3>肌をいたわる時間</h3>
-          <p>日々のお手入れをひと休みして、保湿を中心にケア。</p>
-          <a href="#booking" data-book="face">フェイシャルの予約へ</a>
-        </article>
-        <article class="plan">
-          <p class="eyebrow">Body</p>
-          <h3>肩の力を抜く夕方</h3>
-          <p>一日の終わりに、首や肩をゆっくりほぐすひととき。</p>
-          <a href="#booking" data-book="body">ボディの予約へ</a>
-        </article>
-      </div>
-    </section>
+  <section class="home-membership" data-section="membership">
+    <picture><source media="(max-width: 768px)" srcset="/assets/body.webp"><img src="/assets/studio.webp" alt="" width="1440" height="960" loading="lazy"></picture>
+    <div><p class="eyebrow">Utsuroi Membership</p><h2>自分をいたわる習慣を。</h2><p>月ごとに、自分のための時間を取るという選択。</p><a class="button button-light" href="/pages/join-club-chill/">会員プランを見る</a></div>
+  </section>
 
-    <section class="faq section-pad" id="faq" aria-labelledby="faq-heading">
-      <h2 id="faq-heading">よくある質問</h2>
-      <div class="faq-items">
-        <details><summary>初めてでも予約できますか？</summary><p>予約デモでは、施術を選び、日本時間で希望の日時を確認できます。</p></details>
-        <details><summary>表示価格は税込ですか？</summary><p>施術一覧には税込の参考価格を表示しています。</p></details>
-        <details><summary>予約内容は送信されますか？</summary><p>このサイトはコンセプトデモです。入力内容は画面上での確認にのみ使います。</p></details>
-      </div>
-    </section>
-  </main>
+  <div class="home-heading" data-section="specials-heading"><h2>季節のおすすめ</h2></div>
+  <section class="home-cards recommendations" data-section="specials" aria-label="季節のおすすめ施術">
+    <article><img src="/assets/facial.webp" alt="横顔をいたわるフェイシャルケア" width="512" height="1024" loading="lazy"><div><h3>フェイスラインケア</h3><p>表情をやわらげる、顔と首まわりのやさしいケア。</p><a href="#booking" data-book="face" data-treatment-label="フェイスラインケア">予約内容を確認</a></div></article>
+    <article><img src="/assets/facial.webp" alt="保湿を中心にしたフェイシャルケア" width="512" height="1024" loading="lazy"><div><h3>80分のフェイシャル</h3><p>クレンジングから保湿まで、ゆっくりと肌のお手入れを。</p><a href="#booking" data-book="face" data-treatment-label="80分のフェイシャル">予約内容を確認</a></div></article>
+    <article><img src="/assets/body.webp" alt="肩と背中のオイルトリートメント" width="512" height="1024" loading="lazy"><div><h3>80分のボディケア</h3><p>肩や背中を中心に、呼吸のペースに合わせてほぐします。</p><a href="#booking" data-book="body" data-treatment-label="80分のボディケア">予約内容を確認</a></div></article>
+  </section>
+
+  <section class="home-visit" data-section="visit">
+    <div><p class="eyebrow">Visit Utsuroi</p><h2>お越しになる前に</h2><dl><dt>月〜金</dt><dd>10:00–20:00</dd><dt>土曜日</dt><dd>10:00–20:00</dd><dt>日曜日</dt><dd>10:00–18:00</dd></dl><small>代々木上原を舞台にしたコンセプトサイトです。営業時間は表示例です。</small></div>
+    <picture><source media="(max-width: 768px)" srcset="/assets/studio.webp"><img src="/assets/studio.webp" alt="うつろいのスタジオの内観" width="1440" height="960" loading="lazy"></picture>
+  </section>
+
+  <div class="home-heading" data-section="packages-heading"><p class="eyebrow">Care pairings</p><h2>施術の組み合わせ</h2></div>
+  <section class="plans home-cards" data-section="packages" aria-label="施術のセット">
+    <div class="plans-rail" tabindex="0" aria-label="横に続く施術のセット">
+      <article><img src="/assets/nails.webp" alt="赤みを帯びたネイルカラー" width="512" height="1024" loading="lazy"><div><h3>指先と肩のひと息</h3><p>ネイルと短い肩のケアを組み合わせたセット。</p><a href="#booking" data-book="nail" data-treatment-label="指先と肩のひと息">予約内容を確認</a></div></article>
+      <article><img src="/assets/body.webp" alt="肩まわりをほぐす手元" width="512" height="1024" loading="lazy"><div><h3>肌と全身のしずく</h3><p>ボディのオイルケアと保湿フェイシャル。</p><a href="#booking" data-book="body" data-treatment-label="肌と全身のしずく">予約内容を確認</a></div></article>
+      <article><img src="/assets/nails.webp" alt="透け感のあるネイルカラー" width="512" height="1024" loading="lazy"><div><h3>爪を彩る午後</h3><p>手元のお手入れと、選べるニュアンスネイル。</p><a href="#booking" data-book="nail" data-treatment-label="爪を彩る午後">予約内容を確認</a></div></article>
+    </div>
+  </section>
+
+  <div class="home-heading" data-section="reviews-heading"><h2>お客さまの声</h2><a href="/#book-now">施術の予約へ</a></div>
+  <section class="home-review-space" data-section="reviews" aria-label="お客さまの声"><p>体験談の掲載は準備中です。</p><a href="/pages/reviews/">レビューのページへ</a></section>
+</main>

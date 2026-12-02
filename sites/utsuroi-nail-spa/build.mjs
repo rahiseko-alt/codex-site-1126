@@ -1,5 +1,8 @@
 import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { catalogPages } from './templates/catalog.mjs';
+import { programPages } from './templates/programs.mjs';
+import { infoPages } from './templates/info.mjs';
 
 const output = new URL('./dist/', import.meta.url);
 await rm(output, { recursive: true, force: true });
@@ -14,16 +17,24 @@ for (const asset of ['style.css', 'site.js']) {
   shell = shell.replace(`"/${asset}"`, `"/${publishedName}"`);
 }
 const pages = [
-  { title: '東京・代々木上原のネイル＆スパ', template: 'home', directory: './' },
-  { title: '施術一覧', template: 'services', directory: './services/' },
+  { title: '東京・代々木上原のネイル＆スパ', path: '/', content: await readFile(new URL('./templates/home.html', import.meta.url), 'utf8') },
+  ...catalogPages,
+  ...programPages,
+  ...infoPages,
 ];
+const routePaths = pages.map(page => page.path);
+if (new Set(routePaths).size !== pages.length) throw new Error('Duplicate build route');
 for (const page of pages) {
-  const content = await readFile(new URL(`./templates/${page.template}.html`, import.meta.url), 'utf8');
-  const directory = new URL(page.directory, output);
+  if (!/^\/(?:[a-z-]+(?:\/[a-z-]+)*)?$/.test(page.path)) throw new Error(`Invalid build route: ${page.path}`);
+  const directory = new URL(`./${page.path.slice(1)}${page.path === '/' ? '' : '/'}`, output);
   await mkdir(directory, { recursive: true });
-  const html = shell.replace('<!-- page-title -->', page.title).replace('<!-- page-content -->', content);
+  const html = shell.replace('<!-- page-title -->', htmlText(page.title)).replace('<!-- page-content -->', () => page.content);
   await writeFile(new URL('index.html', directory), html);
 }
+await writeFile(new URL('site-routes.json', output), JSON.stringify(routePaths.sort(), null, 2) + '\n');
+const formerServices = new URL('./services/', output);
+await mkdir(formerServices, { recursive: true });
+await writeFile(new URL('index.html', formerServices), '<!doctype html><html lang="ja"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/pages/spa-services/"><title>施術一覧</title><a href="/pages/spa-services/">施術一覧へ</a></html>');
 
 function htmlText(value) {
   return String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;')

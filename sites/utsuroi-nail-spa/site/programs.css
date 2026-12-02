@@ -1,0 +1,122 @@
+.program-page {
+  width: min(100% - 2 * var(--space), 85rem);
+  margin-inline: auto;
+  padding-block: clamp(1.5rem, 4vw, 3.5rem) clamp(4rem, 8vw, 8rem);
+  display: grid;
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+}
+.program-page h1 { font: 500 clamp(2.25rem, 6vw, 5rem)/1.1 var(--serif); letter-spacing: -.06em; }
+.program-page h1 > span { white-space: nowrap; }
+.program-page h2 { font: 500 clamp(1.55rem, 3vw, 2.65rem)/1.2 var(--serif); letter-spacing: -.04em; }
+.program-page h3 { font: 500 1.35rem/1.35 var(--serif); }
+.program-page p { margin-block: .6rem; }
+.program-link {
+  display: inline-block;
+  margin-block: .7rem .2rem;
+  text-decoration: none;
+  padding: .55rem .85rem;
+  color: var(--light);
+  background: var(--wine);
+  border: 1px solid currentColor;
+  font-size: .86rem;
+}
+.program-link:hover { color: var(--wine); background: var(--light); }
+.program-centered { text-align: center; padding: clamp(1rem, 4vw, 3rem); }
+.program-centered > p { max-width: 36rem; margin-inline: auto; }
+.program-banner {
+  min-height: 320px;
+  display: grid;
+  align-content: center;
+  text-align: center;
+  justify-items: center;
+  padding: 1rem;
+  color: var(--light);
+  background: radial-gradient(ellipse at 10% 5%, #a15e68, transparent 55%), var(--wine);
+  border-block: 1px solid var(--rose);
+}
+.program-banner p { font-size: .75rem; letter-spacing: .23em; }
+.program-intro { padding-block: .6rem; }
+.program-plan, .program-split { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; align-items: stretch; }
+.program-plan-intro, .program-split > div:not(.program-scene) { padding: clamp(1rem, 4vw, 3.75rem); }
+.program-plan-intro { background: var(--rose); }
+.program-plan-rail {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  gap: .8rem;
+  overflow: auto;
+  scroll-snap-type: x mandatory;
+}
+.program-plan-rail:has(article:nth-child(2)) { grid-auto-columns: 82%; }
+.program-plan-rail article { scroll-snap-align: start; background: var(--light); display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1fr); }
+.program-plan-rail article img { min-height: 14rem; }
+.program-plan-rail article > div { padding: 1rem; align-self: center; }
+.program-price { font-weight: 700; }
+.program-three { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
+.program-dark { color: var(--light); background: var(--wine); padding: clamp(1rem, 4vw, 3rem); }
+.program-dark article { border-block-start: 1px solid var(--rose); padding-block: .65rem; }
+.program-questions { background: var(--light); }
+.program-questions > img { min-height: 20rem; }
+.program-questions details { border-bottom: 1px solid var(--line); padding: .7rem 0; }
+.program-questions summary { cursor: pointer; }
+.program-scene {
+  background-image: url('/assets/programs/pictures.webp');
+  background-size: 200% 200%;
+  background-position: var(--scene-x) var(--scene-y);
+  aspect-ratio: 2/1;
+  align-self: center;
+}
+.cafe-intro { background: var(--rose); }
+.cafe-hours { background: var(--light); }
+.cafe-hours > div:not(.program-scene) { align-self: center; }
+.cafe-hours dl div { display: grid; grid-template-columns: minmax(4em,1fr) auto; gap: .5rem; border-block-end: 1px solid var(--line); padding: .4rem 0; }
+.cafe-hours dd { margin: 0; font: italic clamp(1.4rem, 3vw, 2.4rem)/1.05 var(--serif); }
+.program-menu { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem; }
+.program-menu article { background: var(--light); border: 1px solid var(--line); padding: clamp(1.2rem, 5vw, 4rem); text-align: center; }
+.program-menu ul { padding: 0; list-style: none; }
+.program-menu li { padding: .3rem; border-block-end: 1px dotted var(--line); }
+.lookbook-intro { background: var(--light); }
+.lookbook-intro img { max-height: 27rem; object-position: 50% 40%; }
+.lookbook-filters { display: flex; flex-wrap: wrap; gap: .4rem; position: sticky; top: 70px; z-index: 1; padding: .7rem; background: var(--paper); }
+.lookbook-filters :is(button,a) { background: var(--light); color: var(--wine); border: 1px solid var(--line); padding: .35rem .7rem; font: inherit; text-decoration: none; }
+.lookbook-filters [aria-pressed=true], .lookbook-filters [aria-current=true] { background: var(--wine); color: var(--light); }
+.lookbook-grid { display: grid; gap: .85rem; grid-template-columns: 1fr; }
+.lookbook-grid article { background: var(--light); }
+.lookbook-grid article > div:not(.lookbook-image) { padding: .6rem .8rem; }
+.lookbook-grid h2 { font-size: 1.2rem; }
+.lookbook-image { background: url('/assets/programs/nail-grid.webp') var(--nail-x) var(--nail-y)/400% 400%; aspect-ratio: 1247/1261; }
+.program-hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 102px);
+  padding: 1rem;
+  isolation: isolate;
+  color: var(--light);
+  background: var(--wine);
+  text-align: center;
+  overflow: hidden;
+}
+.program-hero > :is(img,.program-scene) { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; aspect-ratio: auto; object-position: 50% 45%; }
+.program-hero > .program-scene { background-size: max(200%, calc((100vh - 102px) * 4)) 200%; }
+.program-hero::after { content: ""; position: absolute; inset: 0; background: #20121755; z-index: -1; }
+.program-hero > div:not(.program-scene) { padding: 1.5rem; max-width: 39rem; background: #321b20a6; }
+.program-hero p { max-width: 27rem; margin-inline: auto; }
+.events-cards article { background: var(--light); padding: .7rem; }
+.events-cards img { height: 15rem; object-position: 50% 36%; }
+.events-cards h2 { font-size: 1.5rem; padding-block-start: .7rem; }
+.review-empty { border: 1px solid var(--line); background: var(--light); }
+@media (min-width: 640px) { .lookbook-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (min-width: 940px) { .lookbook-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (min-width: 1280px) { .lookbook-grid { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+@media (max-width: 767px) {
+  .program-page h1 { font-size: clamp(1.75rem, 7.7vw, 2.4rem); }
+  .program-plan, .program-split, .program-three, .program-menu { grid-template-columns: 1fr; }
+  .program-plan-rail article { grid-template-columns: 1fr; }
+  .program-plan-rail article img { height: 13rem; min-height: 0; object-position: 50% 38%; }
+  .program-questions > img { height: 14rem; min-height: 0; }
+  .cafe-hours > .program-scene { order: 1; }
+  .lookbook-intro img { display: none; }
+  .program-hero { min-height: 600px; }
+  .program-hero > .program-scene { background-size: 2400px 200%; background-position-x: 32%; }
+}

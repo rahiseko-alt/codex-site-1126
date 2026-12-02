@@ -45,13 +45,6 @@ for (const [width, height] of [[393, 730], [768, 1024], [1440, 900]]) {
     await testInfo.attach('scroll-before', { body: start, contentType: 'image/png' });
     await testInfo.attach('scroll-after', { body: later, contentType: 'image/png' });
 
-    await marquee.getByRole('button', { name: '停止' }).click();
-    const paused = await position(track);
-    await page.waitForTimeout(240);
-    expect(await position(track)).toBeCloseTo(paused);
-    await marquee.getByRole('button', { name: '再開' }).click();
-    await expect.poll(async () => Math.abs(await position(track) - paused)).toBeGreaterThan(5);
-
     const seek = offset => track.evaluate((element, offset) => {
       const animation = element.getAnimations()[0];
       animation.pause();
@@ -71,27 +64,26 @@ test('reduced motion keeps the location text static', async ({ page }) => {
   const track = page.locator('.marquee-track');
   await expect(track).toBeVisible();
   await expect(track).toHaveCSS('animation-name', 'none');
-  await expect(page.locator('.marquee-toggle')).toBeHidden();
 });
 
-test('service filtering switches the displayed media and pauses hidden video', async ({ page }) => {
-  await page.goto('/services/');
-  const media = page.locator('.treatment-media-track');
-  const video = media.locator('video');
-  await video.evaluate(element => element.play());
-  await expect.poll(() => video.evaluate(element => element.currentTime)).toBeGreaterThan(0.1);
-  await page.getByRole('button', { name: 'ネイル', exact: true }).click();
+test('service filtering updates the media, counts, extras, and history', async ({ page }) => {
+  await page.goto('/pages/spa-services/');
+  const media = page.locator('.catalog-track');
+  const options = page.locator('[data-item]:visible');
+  await expect(options).toHaveCount(9);
+  await expect(page.locator('.catalog-extras')).toBeVisible();
+  await page.getByRole('link', { name: 'ネイル', exact: true }).click();
+  await expect(page).toHaveURL(/category=nail$/);
   await expect(media.locator('[data-media="nail"]')).toHaveAttribute('aria-hidden', 'false');
   await expect.poll(() => position(media)).toBeLessThan(-90);
-  expect(await video.evaluate(element => element.paused)).toBe(true);
-  await expect(page.locator('.treatment:visible')).toHaveCount(1);
-  await expect(page.locator('.treatment:visible h3')).toHaveText('ネイルケア＆カラー');
-  await page.getByRole('button', { name: 'フェイシャル', exact: true }).click();
-  await expect(media.locator('[data-media="face"]')).toHaveAttribute('aria-hidden', 'false');
-  await expect.poll(() => position(media)).toBeCloseTo(0);
+  await expect(options).toHaveCount(13);
+  await expect(page.locator('.catalog-extras')).toBeHidden();
+  await page.goBack();
+  await expect(options).toHaveCount(9);
+  await expect(page.locator('.catalog-extras')).toBeVisible();
 });
 
-test('the mobile menu and service detail open and close by their controls', async ({ page }) => {
+test('the mobile menu and service extras open and close by their controls', async ({ page }) => {
   await page.setViewportSize({ width: 393, height: 730 });
   await page.goto('/');
   const menu = page.getByRole('button', { name: 'メニュー', exact: true });
@@ -101,8 +93,8 @@ test('the mobile menu and service detail open and close by their controls', asyn
   await expect(menu).toHaveAttribute('aria-expanded', 'false');
   await menu.click();
   await page.getByRole('navigation').getByRole('link', { name: '施術', exact: true }).click();
-  await expect(page).toHaveURL(/\/services\/$/);
-  const accordion = page.locator('.treatment:visible .treatment-details');
+  await expect(page).toHaveURL(/\/pages\/spa-services\/$/);
+  const accordion = page.locator('.catalog-extras details:visible').first();
   await accordion.locator('summary').click();
   await expect(accordion).toHaveJSProperty('open', true);
   await accordion.locator('summary').click();
@@ -110,25 +102,26 @@ test('the mobile menu and service detail open and close by their controls', asyn
 });
 
 test('the service selector replaces one detail and passes the selected service to booking', async ({ page }) => {
-  await page.goto('/services/');
-  const options = page.locator('.treatment-options button');
-  const detail = page.locator('.treatment:visible');
-  await expect(options).toHaveCount(3);
-  await expect(detail.locator('h3')).toHaveText('うるおいフェイシャル');
-  await options.filter({ hasText: 'オイルボディケア' }).click();
+  await page.goto('/pages/service-body/');
+  const options = page.locator('[data-item]:visible');
+  const detail = page.locator('.catalog-detail:visible');
+  await expect(options).toHaveCount(9);
+  await expect(detail.locator('h3')).toHaveText('全身のオイルケア');
+  await options.filter({ hasText: '足裏のケア' }).click();
   await expect(detail).toHaveCount(1);
-  await expect(detail.locator('h3')).toHaveText('オイルボディケア');
-  await expect(detail).toContainText('¥13,200');
+  await expect(detail.locator('h3')).toHaveText('足裏のケア');
   await detail.getByRole('link', { name: 'この施術を予約' }).click();
-  await expect(page.locator('#booking select[name="treatment"]')).toHaveValue('body');
+  await expect(page.locator('#booking select[name="treatment"] option:checked')).toHaveText('足裏のケア');
 });
 
-test('recommendation cards travel in both directions', async ({ page }) => {
+test('package cards can be browsed horizontally on narrow screens', async ({ page }) => {
   await page.setViewportSize({ width: 393, height: 730 });
   await page.goto('/');
-  const rail = page.locator('.plans-rail');
-  await page.getByRole('button', { name: '次の提案' }).click();
-  await expect.poll(() => rail.evaluate(element => element.scrollLeft)).toBeGreaterThan(50);
-  await page.getByRole('button', { name: '前の提案' }).click();
+  const rail = page.locator('.home .plans-rail');
+  await rail.scrollIntoViewIfNeeded();
+  await expect(rail.locator('article')).toHaveCount(3);
+  await rail.evaluate(element => element.scrollTo({left: element.scrollWidth, behavior: 'instant'}));
+  await expect.poll(() => rail.evaluate(element => element.scrollLeft)).toBeGreaterThan(100);
+  await rail.evaluate(element => element.scrollTo({left: 0, behavior: 'instant'}));
   await expect.poll(() => rail.evaluate(element => element.scrollLeft)).toBeLessThan(2);
 });

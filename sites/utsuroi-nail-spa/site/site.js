@@ -16,43 +16,6 @@ document.addEventListener('keydown', event => {
   }
 });
 
-const filters = [...document.querySelectorAll('[data-filter]')];
-const treatmentOptions = [...document.querySelectorAll('[data-service]')];
-const treatmentDetails = [...document.querySelectorAll('.treatment[data-category]')];
-const mediaTrack = document.querySelector('.treatment-media-track');
-const filterStatus = document.querySelector('#filter-status');
-const treatmentStatus = document.querySelector('#treatment-status');
-
-function selectTreatment(option) {
-  const category = option.dataset.service;
-  for (const candidate of treatmentOptions) {
-    candidate.setAttribute('aria-pressed', String(candidate === option));
-  }
-  for (const detail of treatmentDetails) detail.hidden = detail.dataset.category !== category;
-  treatmentStatus.textContent = `${option.textContent}の詳細を表示`;
-  for (const [index, slide] of [...mediaTrack.children].entries()) {
-    const active = slide.dataset.media === category;
-    slide.inert = !active;
-    slide.setAttribute('aria-hidden', String(!active));
-    if (active) mediaTrack.style.setProperty('--media-offset', `${-100 * index}%`);
-    else slide.querySelector('video')?.pause();
-  }
-}
-
-for (const button of filters) {
-  button.addEventListener('click', () => {
-    const category = button.dataset.filter;
-    for (const filter of filters) filter.setAttribute('aria-pressed', String(filter === button));
-    const matches = treatmentOptions.filter(option => category === 'all' || option.dataset.service === category);
-    for (const option of treatmentOptions) option.parentElement.hidden = !matches.includes(option);
-    filterStatus.textContent = `${matches.length}件の施術候補`;
-    selectTreatment(matches.find(option => option.getAttribute('aria-pressed') === 'true') ?? matches[0]);
-  });
-}
-for (const option of treatmentOptions) {
-  option.addEventListener('click', () => selectTreatment(option));
-}
-
 const locationMarquee = document.querySelector('[data-marquee]');
 if (locationMarquee) {
   const track = locationMarquee.querySelector('.marquee-track');
@@ -65,11 +28,11 @@ if (locationMarquee) {
     // The approved reference travels 300 CSS pixels per five seconds.
     track.style.setProperty('--marquee-duration', `${initialSet.getBoundingClientRect().width / 60}s`);
     locationMarquee.toggleAttribute('data-animated', !motion.matches);
-    control.hidden = motion.matches;
+    if (control) control.hidden = motion.matches;
   }
   new ResizeObserver(refreshMarquee).observe(initialSet);
   motion.addEventListener('change', refreshMarquee);
-  control.addEventListener('click', () => {
+  control?.addEventListener('click', () => {
     const paused = locationMarquee.toggleAttribute('data-paused');
     control.textContent = paused ? '再開' : '停止';
   });
@@ -85,7 +48,16 @@ for (const link of document.querySelectorAll('[data-book]')) {
   link.addEventListener('click', event => {
     event.preventDefault();
     output.textContent = '';
-    if (link.dataset.book) form.elements.treatment.value = link.dataset.book;
+    const treatment = form.elements.treatment;
+    treatment.querySelector('[data-specific-treatment]')?.remove();
+    if (link.dataset.treatmentLabel) {
+      const specific = new Option(link.dataset.treatmentLabel, 'specific');
+      specific.dataset.specificTreatment = '';
+      treatment.add(specific);
+      treatment.value = specific.value;
+    } else {
+      treatment.value = link.dataset.book || '';
+    }
     dialog.showModal();
   });
 }
@@ -117,6 +89,7 @@ if (plans) {
   const planButtons = [...document.querySelectorAll('[data-plan-step]')];
   function updatePlanControls() {
     const limit = plans.scrollWidth - plans.clientWidth;
+    if (!planButtons.length) return;
     planButtons[0].disabled = plans.scrollLeft <= 1;
     planButtons[1].disabled = plans.scrollLeft >= limit - 1;
   }

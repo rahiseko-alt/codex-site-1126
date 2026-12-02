@@ -1,0 +1,35 @@
+.home { --home-gutter: clamp(1rem, 3vw, 3rem); }
+.home .hero { min-height: 100svh; }
+.home .hero-photo img, .home .hero-copy { animation: none; }
+.home .booking-shortcuts { scroll-margin-block: 6rem; }
+.home .location-marquee { grid-template-columns: minmax(0, 1fr); }
+.home-cards { display: grid; gap: clamp(.55rem, 1.6vw, 1.3rem); grid-template-columns: repeat(3, minmax(0, 1fr)); padding-inline: var(--home-gutter); }
+.home-cards article { background: var(--light); min-width: 0; }
+.home-cards article > div { min-height: 11rem; padding: clamp(1rem, 2.25vw, 2.25rem); }
+.home-cards h2, .home-cards h3 { font: 540 clamp(1.25rem, 2vw, 1.7rem)/1.35 var(--serif); }
+.home-cards p { margin-block: .55rem .75rem; }
+.home-cards img { height: auto; aspect-ratio: 1.06; }
+.home-cards article:last-child img { object-position: 40% 67%; }
+.home-membership { display: grid; align-items: center; min-height: 26rem; margin: clamp(1.5rem,4vw,4rem) var(--home-gutter) 0; color: var(--light); isolation: isolate; position: relative; }
+.home-membership picture { position: absolute; inset: 0; z-index: -2; }
+.home-membership::before { position:absolute; inset:0; content:''; background:linear-gradient(90deg,#371c2ae8,#371c2a38); z-index:-1; }
+.home-membership div { padding:clamp(1.5rem,6vw,6rem); max-width:50rem; }
+.home-membership p { margin-block:.4rem .8rem; }
+.home-heading { text-align:center; padding:clamp(2.5rem,5vw,5.25rem) var(--home-gutter) 1.35rem; }
+.home-heading a { display:inline-block; margin-top:.7rem; }
+.home-visit { display:grid; grid-template-columns:1fr 1fr; margin:3.5rem var(--home-gutter) 0; background:var(--wine); color:var(--light); }
+.home-visit > div { padding:clamp(1.25rem,5vw,4rem); align-self:center; }
+.home-visit dl { display:grid; grid-template-columns:auto 1fr; gap:.25rem 1.5rem; width:max-content; max-width:100%; margin-block:1rem; }
+.home-visit dd { margin:0; }
+.home-visit picture { aspect-ratio:1.45; }
+.home .plans { display:block; padding-block:0; }
+.home .plans-rail { display:grid; grid-auto-flow:column; grid-auto-columns:calc((100% - 1.5rem) / 3); gap:.75rem; overflow-x:auto; padding-block:.25rem; scroll-snap-type:x proximity; }
+.home .plans-rail article { scroll-snap-align:start; }
+.home-review-space { padding:.6rem var(--home-gutter) 3rem; text-align:center; }
+@media (max-width: 768px) {
+  .home .hero { min-height:600px; }
+  .home-cards { grid-template-columns:1fr; }
+  .home-cards article > div { min-height:0; }
+  .home-visit { grid-template-columns:1fr; }
+  .home .plans-rail { grid-auto-columns:calc((100% - .75rem) / 1.2); }
+}

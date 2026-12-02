@@ -366,3 +366,11 @@ output:not(:empty) { display: block; border-inline-start: 3px solid var(--wine);
 @media (max-width: 768px) {
   .studio-photo-row, .treatment-list { grid-template-columns: minmax(0, 1fr); }
 }
+
+.header { grid-template-columns: auto minmax(0, 1fr) auto; }
+.navigation { flex-wrap: wrap; justify-content: center; gap: .4rem clamp(.6rem, 1.45vw, 1.75rem); }
+.navigation a { white-space: nowrap; }
+.footer { gap: 1.1rem; flex-wrap: wrap; }
+.footer-links { display: flex; gap: .5rem 1.2rem; flex-wrap: wrap; }
+.footer-links a { font-size: .88rem; text-underline-offset: .22em; }
+@media (max-width: 850px) { .header { grid-template-columns: 1fr auto auto; } }

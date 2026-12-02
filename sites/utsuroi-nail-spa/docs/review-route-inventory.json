@@ -1,0 +1,208 @@
+{
+  "/": {
+    "baseline": [
+      "shopify-section-template--18775984013396__content_slider_DqJzHD",
+      "shopify-section-template--18775984013396__content_kf8rkH",
+      "shopify-section-template--18775984013396__marquee_Kr33qe",
+      "shopify-section-template--18775984013396__content_grid_hhPDni",
+      "shopify-section-template--18775984013396__content_grid_MB8MMG",
+      "shopify-section-template--18775984013396__content_xbcWxB",
+      "shopify-section-template--18775984013396__content_grid_Nci7Kp",
+      "shopify-section-template--18775984013396__content_grid_3XRTqm",
+      "shopify-section-template--18775984013396__content_BXfzkq",
+      "shopify-section-template--18775984013396__content_slider_PPcNKi",
+      "shopify-section-template--18775984013396__content_CYdVqR",
+      "shopify-section-template--18775984013396__177217503045a6fcc5"
+    ],
+    "adapted": [
+      "hero",
+      "booking-shortcuts",
+      "address-marquee",
+      "introductions",
+      "membership",
+      "specials-heading",
+      "specials",
+      "visit",
+      "packages-heading",
+      "packages",
+      "reviews-heading",
+      "reviews"
+    ]
+  },
+  "/pages/spa-services": {
+    "baseline": [
+      "shopify-section-template--18775984767060__content_grid_xrFzdd",
+      "shopify-section-template--18775984767060__content_grid_ThKDty",
+      "shopify-section-template--18775984767060__content_grid_64z9iG"
+    ],
+    "adapted": [
+      "catalog-intro",
+      "catalog-options",
+      "catalog-extras"
+    ]
+  },
+  "/pages/join-club-chill": {
+    "baseline": [
+      "shopify-section-template--18775984177236__content_grid_eWG8Pi",
+      "shopify-section-template--18775984177236__content_grid_fpRPjd",
+      "shopify-section-template--18775984177236__content_grid_KpWPBn",
+      "shopify-section-template--18775984177236__content_grid_4yLmt9",
+      "shopify-section-template--18775984177236__content_grid_6jVYRw",
+      "shopify-section-template--18775984177236__content_grid_pcUcAd",
+      "shopify-section-template--18775984177236__content_grid_iVjU4x",
+      "shopify-section-template--18775984177236__content_grid_FbUieV"
+    ],
+    "adapted": [
+      "membership-banner",
+      "membership-intro",
+      "membership-spa",
+      "membership-benefits",
+      "membership-nail",
+      "membership-all",
+      "membership-faq",
+      "membership-support"
+    ]
+  },
+  "/pages/service-face": {
+    "baseline": [
+      "shopify-section-template--18781027401812__content_grid_xrFzdd",
+      "shopify-section-template--18781027401812__content_grid_ThKDty",
+      "shopify-section-template--18781027401812__content_grid_64z9iG"
+    ],
+    "adapted": [
+      "catalog-intro",
+      "catalog-options",
+      "catalog-extras"
+    ]
+  },
+  "/pages/service-heat": {
+    "baseline": [
+      "shopify-section-template--18781027336276__content_grid_xrFzdd",
+      "shopify-section-template--18781027336276__content_grid_ThKDty",
+      "shopify-section-template--18781027336276__content_grid_64z9iG"
+    ],
+    "adapted": [
+      "catalog-intro",
+      "catalog-options",
+      "catalog-extras"
+    ]
+  },
+  "/pages/service-body": {
+    "baseline": [
+      "shopify-section-template--18781010231380__content_grid_xrFzdd",
+      "shopify-section-template--18781010231380__content_grid_ThKDty",
+      "shopify-section-template--18781010231380__content_grid_64z9iG"
+    ],
+    "adapted": [
+      "catalog-intro",
+      "catalog-options",
+      "catalog-extras"
+    ]
+  },
+  "/pages/service-nail": {
+    "baseline": [
+      "shopify-section-template--18781501489236__content_grid_xrFzdd",
+      "shopify-section-template--18781501489236__content_grid_ThKDty",
+      "shopify-section-template--18781501489236__content_grid_64z9iG"
+    ],
+    "adapted": [
+      "catalog-intro",
+      "catalog-options",
+      "catalog-extras"
+    ]
+  },
+  "/pages/services-cafe": {
+    "baseline": [
+      "shopify-section-template--18775984668756__content_grid_JCXyy4",
+      "shopify-section-template--18775984668756__content_grid_ftFAbK",
+      "shopify-section-template--18775984668756__content_grid_MB8MMG",
+      "shopify-section-template--18775984668756__content_grid_3XRTqm"
+    ],
+    "adapted": [
+      "cafe-intro",
+      "cafe-hours",
+      "cafe-menu-intro",
+      "cafe-menu"
+    ]
+  },
+  "/pages/lookbook": {
+    "baseline": [
+      "shopify-section-template--18775984472148__content_grid_xrFzdd",
+      "shopify-section-template--18775984472148__lookbook_Rdq4wV"
+    ],
+    "adapted": [
+      "lookbook-intro",
+      "lookbook-gallery"
+    ]
+  },
+  "/pages/soho-chill-events": {
+    "baseline": [
+      "shopify-section-template--18775984341076__content_grid_EKyhJi",
+      "shopify-section-template--18775984341076__content_grid_gE6CUr"
+    ],
+    "adapted": [
+      "events-hero",
+      "events-cards"
+    ]
+  },
+  "/pages/reviews": {
+    "baseline": [
+      "shopify-section-template--18775984603220__content_grid_EKyhJi",
+      "shopify-section-template--18775984603220__content_6NeRUm",
+      "shopify-section-template--18775984603220__1772175088514a5e3f"
+    ],
+    "adapted": [
+      "reviews-hero",
+      "reviews-intro",
+      "reviews-feed"
+    ]
+  },
+  "/pages/faq": {
+    "baseline": [
+      "shopify-section-template--18775984373844__content_grid_TxJD3F"
+    ],
+    "adapted": [
+      "faq-layout"
+    ]
+  },
+  "/pages/contact": {
+    "baseline": [
+      "shopify-section-template--18775984210004__content_grid_TxJD3F"
+    ],
+    "adapted": [
+      "contact-layout"
+    ]
+  },
+  "/pages/privacy-policy": {
+    "baseline": [
+      "shopify-section-template--18775984537684__content_grid_TxJD3F"
+    ],
+    "adapted": [
+      "shop-privacy-layout"
+    ]
+  },
+  "/pages/about-us": {
+    "baseline": [
+      "shopify-section-template--18775984078932__content_grid_TxJD3F"
+    ],
+    "adapted": [
+      "about-layout"
+    ]
+  },
+  "/pages/careers": {
+    "baseline": [
+      "shopify-section-template--18775984111700__content_grid_TxJD3F"
+    ],
+    "adapted": [
+      "careers-layout"
+    ]
+  },
+  "/policies/privacy-policy": {
+    "baseline": [
+      ".shopify-policy__container"
+    ],
+    "adapted": [
+      "online-privacy"
+    ]
+  }
+}
