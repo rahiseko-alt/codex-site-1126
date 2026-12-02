@@ -3,6 +3,7 @@ import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { catalogPages } from './templates/catalog.mjs';
 import { programPages } from './templates/programs.mjs';
 import { infoPages } from './templates/info.mjs';
+import { renderReviewSamples } from './templates/reviews.mjs';
 
 const output = new URL('./dist/', import.meta.url);
 await rm(output, { recursive: true, force: true });
@@ -17,7 +18,7 @@ for (const asset of ['style.css', 'site.js']) {
   shell = shell.replace(`"/${asset}"`, `"/${publishedName}"`);
 }
 const pages = [
-  { title: '東京・代々木上原のネイル＆スパ', path: '/', content: await readFile(new URL('./templates/home.html', import.meta.url), 'utf8') },
+  { title: '東京・代々木上原のネイル＆スパ', path: '/', content: (await readFile(new URL('./templates/home.html', import.meta.url), 'utf8')).replace('<!-- home-review-samples -->', () => renderReviewSamples(3)) },
   ...catalogPages,
   ...programPages,
   ...infoPages,

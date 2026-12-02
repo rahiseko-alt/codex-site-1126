@@ -1,3 +1,5 @@
+import { renderReviewSamples } from './reviews.mjs';
+
 const media = {
   studio: ['studio.webp', '午後の光が差し込むうつろいのスタジオ'],
   nail: ['nails.webp', 'ワイン色とヌードカラーのネイル'],
@@ -93,9 +95,9 @@ const events = page('/pages/soho-chill-events', 'うつろいのイベント', [
   ].map(([title, copy, image]) => `<article>${photo(image)}<h2>${title}</h2><p>${copy}</p>${link('/pages/contact/?topic=event', '問い合わせ')}</article>`).join(''), 'program-three events-cards'),
 ].join(''));
 const reviews = page('/pages/reviews', 'ご利用者の声', [
-  hero('reviews-hero', 'ご利用者の声', '施術を選ぶときの参考になるよう、ご利用後の感想を掲載するためのページです。', link('/#book-now', '施術予約へ'), 'face'),
-  section('reviews-intro', '<h2>スタジオに寄せられた感想</h2>', 'program-centered'),
-  section('reviews-feed', '<p>現在、レビューの外部連携はありません。</p>', 'program-centered review-empty'),
+  hero('reviews-hero', 'ご利用者の声', '施術ごとの感想の掲載例をご覧いただけます。', link('/#book-now', '施術予約へ'), 'face'),
+  section('reviews-intro', '<h2>施術ごとの感想</h2>', 'program-centered'),
+  section('reviews-feed', renderReviewSamples(), 'program-centered'),
 ].join(''));
 
 export const programPages = [club, cafe, lookbook, events, reviews];

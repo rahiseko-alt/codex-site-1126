@@ -1,0 +1,48 @@
+.review-sample-notice {
+  color: var(--wine);
+  font-size: .86rem;
+  font-weight: 650;
+}
+
+.review-sample-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 70rem;
+  margin: 1.25rem auto 1.75rem;
+  padding: 0;
+  list-style: none;
+  text-align: start;
+}
+
+.review-sample {
+  display: flex;
+  flex-direction: column;
+  gap: .55rem;
+  padding: clamp(1.1rem, 2.6vw, 2rem);
+  border: 1px solid var(--line);
+  background: var(--light);
+}
+
+.review-sample-category {
+  color: var(--wine);
+  font-size: .78rem;
+  font-weight: 650;
+}
+
+.review-sample-stars {
+  color: var(--wine);
+  letter-spacing: .12em;
+}
+
+.review-sample h3 {
+  font: 600 clamp(1.02rem, 1.45vw, 1.23rem)/1.45 var(--serif);
+  overflow-wrap: anywhere;
+}
+
+.review-sample blockquote { margin: 0; }
+.review-sample blockquote p { max-width: none; }
+
+@media (max-width: 768px) {
+  .review-sample-grid { grid-template-columns: minmax(0, 1fr); }
+}
