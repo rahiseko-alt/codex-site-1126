@@ -24,6 +24,7 @@
 | Chillhouse Soho | [sites/chillhouse-soho](sites/chillhouse-soho/README.md) |
 | うつろい Nail & Spa 日本向けコンセプト | [sites/utsuroi-nail-spa](sites/utsuroi-nail-spa/README.md) |
 | Tenoverten | [sites/tenoverten](sites/tenoverten/README.md) |
+| 爪日和 Tenoverten のトップを参考にした日本向け版 | [sites/tsumebiyori](sites/tsumebiyori/README.md) |
 | A Twosome Place の取得状況 | [sites/twosome](sites/twosome/README.md) |
 | Herzel Dental Practice 英語版 | [sites/herzel-zahnarzt](sites/herzel-zahnarzt/README.md) |
 | ARK SKIN CLINIC | [sites/arkskinclinic](sites/arkskinclinic/README.md) |

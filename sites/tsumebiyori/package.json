@@ -1,0 +1,6 @@
+{
+  "name": "tsumebiyori-homepage",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": { "build": "node build.mjs" }
+}
