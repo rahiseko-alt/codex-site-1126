@@ -9,3 +9,9 @@ Node.js 20 以上でこのフォルダから `npm run build` を実行し、`pyt
 エリアやタイプの絞り込み、物件詳細、ブラウザ内のお気に入りを実装。問い合わせや申込の送信は行わない。メイン写真は生成画像、物件欄の一部は Unsplash の参考写真。
 
 [公開確認版](https://keitei-real-estate.kkoheikosehira.chatgpt.site/)
+
+## 確認
+
+Chromium で 320・393・430・768・1024・1440 px を確認。全幅で横はみ出しがないこと、写真の読み込み、物件詳細、保存・保存一覧、エリア別の絞り込みを確認した。
+
+[スマホのキャプチャ](docs/mobile.webp) · [PCのキャプチャ](docs/desktop.webp)
