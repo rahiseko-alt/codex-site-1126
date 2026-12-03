@@ -1,0 +1,32 @@
+{
+  "pages": [{
+    "file": "index.html",
+    "targets": [
+      {"selector": "#cart-panel p", "groups": ["商品の確認・購入は、", "Tenovertenの公式サイトへ。"], "open": "button[data-panel=\"cart-panel\"]"},
+      {"selector": ".lead .feature-copy p", "groups": ["水仕事のあと、", "家を出る前、", "眠る前。", null, "一日の小さな区切りに、", "手をいたわる時間を。"]},
+      {"selector": "[data-section=\"bestsellers\"] li:nth-child(1) h3", "groups": ["ローズ ", "ネイルオイル"]},
+      {"selector": "[data-section=\"bestsellers\"] li:nth-child(2) h3", "groups": ["夜のケア ", "ギフトセット"]},
+      {"selector": "[data-section=\"bestsellers\"] li:nth-child(3) h3", "groups": ["色を選べる", "ネイル3本"]},
+      {"selector": ".gift .feature-copy p", "groups": ["装いになじむ色を選んで、", "箱に詰めました。", null, "贈る相手の手元を", "思い浮かべながら。"]},
+      {"selector": ".brand-quote blockquote", "groups": ["朝、爪の形を整える。", "夜、手を保湿する。", null, "飾らない手入れが、", "日々の手元をつくる。"]},
+      {"selector": ".principle-cards article:nth-child(1) p", "groups": ["爪の形を整え、", "気が向いたら色をのせる。", "必要なことから、", "一つずつ。"]},
+      {"selector": ".principle-cards article:nth-child(2) p", "groups": ["毎日の手入れと、", "ときどき受ける施術。", "暮らしに合うほうを選ぶ。"]},
+      {"selector": ".principle-cards article:nth-child(3) p", "groups": ["気兼ねなく手に取れて、", "置いてある姿もいい。", "毎日使いたい道具です。"]},
+      {"selector": ".editorial-cards article:nth-child(1) h3", "groups": ["色を落とす、", "そのひと手間。"]},
+      {"selector": ".editorial-cards article:nth-child(1) p", "groups": ["次の色を迎える", "準備に。"]},
+      {"selector": ".editorial-cards article:nth-child(2) h3", "groups": ["手入れを揃えた", "小さなセット。"]},
+      {"selector": ".editorial-cards article:nth-child(2) p", "groups": ["用途に合わせて", "そばに置く道具。"]},
+      {"selector": ".site-footer p", "groups": ["日本向けのデザイン確認版です。", "商品・購入のリンクは ", "Tenoverten の公式サイトに移動します。"]}
+    ]
+  }],
+  "viewports": [
+    {"name": "mobile-small", "width": 320, "height": 568, "isMobile": true, "hasTouch": true},
+    {"name": "mobile-standard", "width": 393, "height": 730, "isMobile": true, "hasTouch": true},
+    {"name": "mobile-large", "width": 430, "height": 860, "isMobile": true, "hasTouch": true},
+    {"name": "mobile-landscape", "width": 767, "height": 430, "isMobile": true, "hasTouch": true},
+    {"name": "breakpoint", "width": 768, "height": 1024},
+    {"name": "tablet-landscape", "width": 1024, "height": 768},
+    {"name": "desktop", "width": 1440, "height": 900},
+    {"name": "desktop-wide", "width": 1920, "height": 1080}
+  ]
+}

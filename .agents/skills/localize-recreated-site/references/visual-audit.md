@@ -42,6 +42,22 @@ Chromium をインストール済みなら、実行時に `CHROMIUM_PATH=/実行
 
 各場面の PNG と JSON が保存される。`measured` の `platformFonts` は要素全体で使った書体とグリフ数、`lines` は横書きの実測行、`segments` は改行候補。文字演出の最中やルビ混じりの箇所はスクリーンショットと合わせて読む。`contrast.violations` を修正候補にし、`contrast.manual` の項目は目視する。
 
+## 日本語の折り返しを作る3工程
+
+ページごとに差し替えた見出し、商品名、ボタン、短い説明のうち、折り返し位置を制御する箇所を列挙する。サイト別の設定には配信する HTML の相対パス、要素を一つに絞るセレクター、画面サイズを記録する。[爪日和の設定例](../../../../sites/tsumebiyori/linebreaks.json)
+
+1. **候補を出す。** `suggest` が HTML の対象文言を読み、BudouX の候補を出す。商品名や意味を一緒に読ませたい語句を保つよう、採用する区切りを設定の `groups` に保存する。候補と採用結果は別々の値で記録される。
+2. **ビルドで反映する。** `apply` が設定した語句を改行しない要素で包み、その間に `<wbr>` を入れる。既存の強制改行 `<br>` は `groups` の `null` で対応させる。語句の間に元から半角スペースがある場合は `separator: " "` を指定できる。元の文言や強制改行の位置と設定が食い違う場合はビルドに反映せず、該当箇所を報告する。リンクや装飾タグを含む文は、変更してよいテキストだけを含む既存の子要素を対象にする。
+3. **実際の行と収まりを測る。** `check-build` はビルド出力を読み、`check` は配信中の URL を読む。Chromium で各幅を描画し、対象ごとの実際の行、語句が一行に収まったか、はみ出し、スクリーンショットを保存する。操作後しか見えない要素は `open` に開くボタンのセレクターを設定する。語句自体が狭い枠に収まらなければ、文意を保った短い日本語か区切りを選び直して再実行する。実測は横書きを対象とし、実機や別ブラウザでの確認とは分けて記録する。
+
+```sh
+node linebreaks.mjs suggest /path/to/linebreaks.json /path/to/site-source /tmp/linebreak-candidates.json
+node linebreaks.mjs apply /path/to/linebreaks.json /path/to/site-source /path/to/dist
+node linebreaks.mjs check-build /path/to/linebreaks.json /path/to/dist /tmp/linebreak-rendered
+```
+
+コマンドは `scripts/visual-audit` で実行する。`apply` はビルド済みの別フォルダを対象とする。ビルドスクリプトから反映する場合は同じ `linebreak-render.mjs` を呼ぶ。爪日和は `npm run linebreak:review` で、候補生成、通常ビルド、実測を順に実行できる。
+
 ## ページ構成を自動で照合する
 
 サイトに合わせて、URL、順序、リンク、配置を設定する。[うつろいの実例](../../../../sites/utsuroi-nail-spa/docs/structure.json)では、トップと施術ページを別々に確認し、PC は動画が説明の左、スマホは上に来ることを確認する。設定の `sections` は上から見た順、`links` は対象セレクターと `href`、`layout` は画面サイズ別の左右・上下や横中央・横幅の条件。画面値は CSS ピクセル。

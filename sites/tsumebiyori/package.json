@@ -1,6 +1,11 @@
 {
   "name": "tsumebiyori-homepage",
   "private": true,
-  "engines": { "node": ">=20" },
-  "scripts": { "build": "node build.mjs" }
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "build": "node build.mjs",
+    "linebreak:suggest": "node ../../.agents/skills/localize-recreated-site/scripts/visual-audit/linebreaks.mjs suggest linebreaks.json site",
+    "linebreak:check": "node ../../.agents/skills/localize-recreated-site/scripts/visual-audit/linebreaks.mjs check linebreaks.json",
+    "linebreak:review": "npm run linebreak:suggest -- .linebreak-audit/candidates.json && npm run build && node ../../.agents/skills/localize-recreated-site/scripts/visual-audit/linebreaks.mjs check-build linebreaks.json dist .linebreak-audit"
+  }
 }
