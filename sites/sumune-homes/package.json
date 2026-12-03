@@ -1,0 +1,7 @@
+{
+  "name": "sumune-homes",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

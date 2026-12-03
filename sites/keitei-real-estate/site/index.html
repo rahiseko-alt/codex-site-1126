@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="景色と暮らす邸宅"><title>景邸 | 景色と暮らす邸宅</title><link rel="stylesheet" href="style.css"><script src="site.js" defer></script></head>
+<body class="theme-0">
+<a class="skip" href="#main">本文へ</a>
+<header class="header"><div class="page-width"><a class="logo" href="./">景邸<small>KEITEI</small></a><nav aria-label="主なメニュー"><a href="#listings">邸宅を探す</a><a href="#perspective">景邸の視点</a></nav></div></header>
+<main id="main">
+        <section class="hero"><img class="hero-img" src="assets/hero.webp" alt="夕暮れの箱根。水盤に灯りが映る邸宅" fetchpriority="high">
+          <div class="hero-content"><p class="eyebrow">邸宅と景観</p><h1><span class="phrase">景色に、</span><span class="phrase">棲む。</span></h1><p>静かな水面、山の稜線、暮れゆく街。<br>窓の向こうから、住まいを選ぶ。</p><a class="cta" href="#listings">邸宅を見る</a></div>
+          <button type="button" class="hero-caption" data-detail="0"><span>箱根 湖畔の邸</span><small>邸宅の詳細を見る</small></button>
+        </section>
+        <section class="listings page-width" id="listings"><div class="section-head"><div><h2>邸宅コレクション</h2><p>東京・湘南・箱根から、景観で選んだ住まい。</p></div><button class="text-button" type="button" id="saved" aria-pressed="false">保存した物件 <span id="saved-count">0</span></button></div><div class="filter-pills" aria-label="物件の絞り込み"><button type="button" data-filter="all" aria-pressed="true">すべて</button><button type="button" data-filter="東京" aria-pressed="false">東京</button><button type="button" data-filter="湘南" aria-pressed="false">湘南</button><button type="button" data-filter="箱根" aria-pressed="false">箱根</button></div><p class="results" id="results" aria-live="polite"></p><div id="cards" class="cards"></div></section>
+        <section class="essay" id="perspective"><img src="assets/garden.jpg" alt="自然素材を使った明るい邸宅の室内" loading="lazy"><div><h2><span class="phrase">窓の先まで、</span><span class="phrase">住まいの一部。</span></h2><p>同じ部屋でも、朝の光と夕方の光で居心地は変わります。建物だけでなく、季節や時間がどう入り込むか。私たちはそこに目を向けて、邸宅を紹介します。</p><a href="#listings">邸宅を探す</a></div></section>
+        </main>
+<footer class="footer"><div class="page-width"><a class="logo" href="./">景邸</a><p>架空の不動産サイトです。掲載物件・価格はサンプルです。</p></div></footer>
+<dialog id="detail" aria-labelledby="detail-title">
+ <form method="dialog"><button class="dialog-close" aria-label="詳細を閉じる">×</button></form>
+ <img id="detail-image" alt=""><div class="detail-copy"><p id="detail-area"></p><h2 id="detail-title"></h2><p id="detail-meta"></p><p id="detail-description"></p><p class="demo-note">掲載情報はサンプルです。</p><button type="button" class="cta" id="detail-save"></button></div>
+</dialog>
+<script type="application/json" id="properties">[{"title": "箱根 湖畔の邸", "area": "箱根", "kind": "売買", "price": 25800, "size": 228, "layout": "3LDK", "image": "hero.webp", "desc": "水盤と大きな窓を通して、季節の気配が室内に届く山の住まい。奥の書斎からは、雨に濡れた木々も眺められます。", "label": "湖と森"}, {"title": "青山 空の邸", "area": "東京", "kind": "売買", "price": 19800, "size": 121, "layout": "2LDK", "image": "city.jpg", "desc": "窓辺を広く取った最上階。街を見下ろす食卓から、日が暮れていく時間が楽しめます。", "label": "都市の眺望"}, {"title": "鎌倉 庭の邸", "area": "湘南", "kind": "売買", "price": 14800, "size": 164, "layout": "3LDK", "image": "garden.jpg", "desc": "庭へゆるやかに続くリビング。玄関と台所の間にある土間は、花を生けたり散歩の支度をしたりする場所に。", "label": "庭と土間"}]</script>
+</body></html>
