@@ -1,0 +1,37 @@
+{
+  "submaps": [
+    "https://tenoverten.com/sitemap_agentic_discovery.xml",
+    "https://tenoverten.com/sitemap_products_1.xml?from=6599319879749&to=10259210993949",
+    "https://tenoverten.com/sitemap_pages_1.xml?from=4140859428&to=166480576797",
+    "https://tenoverten.com/sitemap_collections_1.xml?from=42975789092&to=666434011421",
+    "https://tenoverten.com/sitemap_blogs_1.xml",
+    "https://tenoverten.com/sitemap_articles_1.xml",
+    "https://tenoverten.com/en-ca/sitemap_products_1.xml?from=6599319879749&to=10259210993949",
+    "https://tenoverten.com/en-ca/sitemap_pages_1.xml?from=4140859428&to=166480576797",
+    "https://tenoverten.com/en-ca/sitemap_collections_1.xml?from=42975789092&to=666434011421",
+    "https://tenoverten.com/en-ca/sitemap_blogs_1.xml",
+    "https://tenoverten.com/en-ca/sitemap_articles_1.xml"
+  ],
+  "errors": [],
+  "total": 619,
+  "capturedMatches": 37,
+  "outsideSnapshot": 582,
+  "outsideSnapshotByType": {
+    "en-ca": 309,
+    "pages": 27,
+    "products": 69,
+    "collections": 124,
+    "blogs": 52,
+    "agents.md": 1
+  },
+  "examples": [
+    "/agents.md",
+    "/blogs/news",
+    "/blogs/notes",
+    "/blogs/notes/3-step-cuticle-care-routine",
+    "/blogs/notes/5-ways-were-putting-the-planet-first",
+    "/blogs/notes/an-interview-with-erika-bloom",
+    "/blogs/notes/barbiestyle-x-tenoverten",
+    "/blogs/notes/behind-the-scenes"
+  ]
+}

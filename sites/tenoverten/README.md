@@ -1,6 +1,6 @@
 # Tenoverten
 
-[元サイト](https://tenoverten.com/) · [公開デモ](https://tenoverten-site-recreation.kkoheikosehira.chatgpt.site/) · [検証記録](docs/design-qa.md)
+[元サイト](https://tenoverten.com/) · [公開デモ](https://tenoverten-site-recreation.kkoheikosehira.chatgpt.site/) · [初回の検証](docs/design-qa.md) · [収録範囲の再検証](docs/review-2026-12-02.md) · [トップの承認用比較](docs/top-review-2026-12-03.md)
 
 ## 起動
 
