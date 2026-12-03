@@ -13,10 +13,11 @@
 **決めたこと**
 
 - `localize-recreated-site` に、BudouXの候補出し、採用語句のビルド時反映、Chromiumの実測と画像保存を組み込んだ。爪日和で `npm run linebreak:review` を使い、15箇所を8画面サイズで確認した。 [検証記録](../../sites/tsumebiyori/docs/review.md)
+- 修正版のソースは `0226fcf`。公開版は Sites のバージョン2、配信用ソースは `9437fd6c12506224405e6fbb164c49ce2b5ad687`。トップ、改行のCSS、比較表の配信内容がビルドと一致することを未ログインで確認した。 [公開確認版](https://tsumebiyori-nail-preview.kkoheikosehira.chatgpt.site/)
 
 **次にやること**
 
-- 爪日和の修正版の公開は保留。現在の公開確認URLは初回版を配信している。修正版の公開が指示されたら、ビルドと実測を再実行して反映する。
+- 爪日和の修正版への明示承認、または修正指示を受ける。
 
 ## 2026-12-03 Tenoverten のトップを爪日和として差し替え
 
