@@ -8,6 +8,18 @@
 
 ---
 
+## 2026-12-04 Belgrade Arbor・Stellar Managementと追加7件
+
+**決めたこと**
+
+- 最初の2件と追加7件について、ユーザーが `verify-site-motion` の発動を承諾した。
+- 最初の2件は元サイトの確認後、Canopy Quarter と Northline Living を別フォルダで実装。原版と異なる映像や挙動、実機などの未確認箇所は各検証記録に残す。 [Belgrade Arbor](../../sites/belgrade-arbor/README.md) [Stellar Management](../../sites/stellar-management/README.md)
+- 追加の原版は [ミンクラ](https://min-kura.com/)、[東京R不動産](https://www.realtokyoestate.co.jp/)、[R-STORE](https://www.r-store.jp/)、[ENJOYWORKS](https://enjoyworks.jp/)、[A-CRAFTS](https://www.a-crafts.co.jp/)、[CRASCO](https://www.crasco.jp/)、[EIGHT DESIGN](https://eightdesign.jp/)。
+
+**次にやること**
+
+- 最初の2件の実行・公開確認を完了し、その版の承認を受ける。追加7件は別々に原版の構成と動きを調査する。
+
 ## 2026-12-03 爪日和を承認済みとして保存
 
 **決めたこと**

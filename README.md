@@ -31,5 +31,7 @@
 | EmCell 英語版 | [sites/emcell](sites/emcell/README.md) |
 | PP Neue Montreal | [sites/neue-montreal](sites/neue-montreal/README.md) |
 | Signal Lab · Rive 技術デモ | [sites/rive-field-studies](sites/rive-field-studies/README.md) |
+| Canopy Quarter Belgrade Arbor 英語版の確認版 | [sites/belgrade-arbor](sites/belgrade-arbor/README.md) |
+| Northline Living Stellar Management の確認版 | [sites/stellar-management](sites/stellar-management/README.md) |
 
 [サイト追加のルール](docs/site-layout.md) · [開発テンプレートの資料](docs/development-template.md)
