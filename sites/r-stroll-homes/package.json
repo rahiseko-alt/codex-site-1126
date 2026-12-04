@@ -1,7 +1,0 @@
-{
-  "name": "r-stroll-homes",
-  "private": true,
-  "scripts": {
-    "build": "node build.mjs"
-  }
-}

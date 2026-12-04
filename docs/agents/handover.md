@@ -8,28 +8,6 @@
 
 ---
 
-## 2026-12-04 不動産デモ3件を実在の元サイトと照合
-
-**決めたこと**
-
-- ユーザーが KEN・SUUMO・R-STORE を元サイトとして `verify-site-motion` の発動を承諾。配信コード、PC・スマホの画像、主要導線と動作を既存の公開デモと照合した。
-- KENは貸借・売買の入口と物件ライブラリー、SUUMOは全国→地域→物件とスマホ専用トップ、R-STOREはバナー自動送り、条件検索、個別物件URL、PCでの間取り図切り替えに大きな差がある。 [KEN 比較](../../sites/keitei-real-estate/docs/source-comparison.md) [SUUMO 比較](../../sites/sumune-homes/docs/source-comparison.md) [R-STORE 比較](../../sites/r-stroll-homes/docs/source-comparison.md)
-
-**次にやること**
-
-- 今回保存したのは比較記録。3件とも承認済みの再現版は未作成。下層の全件・ログイン後・実機など、確認できていない箇所は各記録の該当欄に明記。
-
-## 2026-12-03 日本の不動産デモ3サイトを公開
-
-**決めたこと**
-
-- 実在サイト名をもじった架空の3ブランドを独立フォルダで作った。景邸はKENをもとに高級邸宅、スムーネはSUUMOをもとに大手検索型、R-STROLLはR-STOREをもとに個性派賃貸をテーマにした。全件がサンプル物件。
-- ソースは `review/japan-real-estate-concepts` の `afeeb86`。3サイトすべてで6画面幅の描画、絞り込み、詳細と保存を確認した。運用設定、公開URL、スマホとPCの画像は各 README から参照できる。 [景邸](../../sites/keitei-real-estate/README.md) [スムーネ](../../sites/sumune-homes/README.md) [R-STROLL](../../sites/r-stroll-homes/README.md)
-
-**次にやること**
-
-- Herzel の演出検証は、スキルの発動確認待ち。
-
 ## 2026-12-03 爪日和を承認済みとして保存
 
 **決めたこと**

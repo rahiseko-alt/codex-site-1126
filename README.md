@@ -31,8 +31,5 @@
 | EmCell 英語版 | [sites/emcell](sites/emcell/README.md) |
 | PP Neue Montreal | [sites/neue-montreal](sites/neue-montreal/README.md) |
 | Signal Lab · Rive 技術デモ | [sites/rive-field-studies](sites/rive-field-studies/README.md) |
-| 景邸 KEITEI 建築と景観で選ぶ高級不動産 | [sites/keitei-real-estate](sites/keitei-real-estate/README.md) |
-| スムーネ SUMUNE 住まい検索ポータル | [sites/sumune-homes](sites/sumune-homes/README.md) |
-| R-STROLL 個性派賃貸 | [sites/r-stroll-homes](sites/r-stroll-homes/README.md) |
 
 [サイト追加のルール](docs/site-layout.md) · [開発テンプレートの資料](docs/development-template.md)

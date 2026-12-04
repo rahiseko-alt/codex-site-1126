@@ -1,7 +1,0 @@
-{
-  "name": "keitei-real-estate",
-  "private": true,
-  "scripts": {
-    "build": "node build.mjs"
-  }
-}
