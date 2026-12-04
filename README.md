@@ -31,14 +31,5 @@
 | EmCell 英語版 | [sites/emcell](sites/emcell/README.md) |
 | PP Neue Montreal | [sites/neue-montreal](sites/neue-montreal/README.md) |
 | Signal Lab · Rive 技術デモ | [sites/rive-field-studies](sites/rive-field-studies/README.md) |
-| Canopy Quarter Belgrade Arbor 英語版の確認版 | [sites/belgrade-arbor](sites/belgrade-arbor/README.md) |
-| Northline Living Stellar Management の確認版 | [sites/stellar-management](sites/stellar-management/README.md) |
-| みんなの暮らし方不動産 原版調査 | [sites/min-kura](sites/min-kura/README.md) |
-| 東京R不動産 原版調査 | [sites/tokyo-r-estate](sites/tokyo-r-estate/README.md) |
-| R-STORE 原版調査 | [sites/r-store](sites/r-store/README.md) |
-| ENJOYWORKS 原版調査 | [sites/enjoyworks](sites/enjoyworks/README.md) |
-| アートアンドクラフト 原版調査 | [sites/a-crafts](sites/a-crafts/README.md) |
-| CRASCO 原版調査 | [sites/crasco](sites/crasco/README.md) |
-| EIGHT DESIGN 原版調査 | [sites/eightdesign](sites/eightdesign/README.md) |
 
 [サイト追加のルール](docs/site-layout.md) · [開発テンプレートの資料](docs/development-template.md)
