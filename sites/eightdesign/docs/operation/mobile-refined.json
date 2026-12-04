@@ -1,0 +1,9 @@
+{
+  "viewport": {
+    "width": 393,
+    "height": 730
+  },
+  "url": "https://eightdesign.jp/",
+  "status": 200,
+  "unconfirmed": "locator.evaluate: Timeout 4500ms exceeded."
+}

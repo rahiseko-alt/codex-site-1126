@@ -1,0 +1,11 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "url": "https://www.r-store.jp/",
+  "status": 200,
+  "initial": "/images/slide-rent.jpg",
+  "auto": "/images/slide-buy.jpg",
+  "manual": "/images/slide-friends.jpg"
+}

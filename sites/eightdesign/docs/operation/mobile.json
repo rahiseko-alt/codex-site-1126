@@ -1,0 +1,7 @@
+{
+  "width": 393,
+  "height": 730,
+  "status": 200,
+  "url": "https://eightdesign.jp/",
+  "blocker": "locator.scrollIntoViewIfNeeded: Timeout 3800ms exceeded."
+}

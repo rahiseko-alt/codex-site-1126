@@ -1,0 +1,34 @@
+{
+  "width": 393,
+  "height": 730,
+  "status": 200,
+  "url": "https://www.a-crafts.co.jp/",
+  "before": {
+    "x": 744.75,
+    "y": 16.203125,
+    "width": 21.59375,
+    "height": 21.59375,
+    "opacity": "1",
+    "transform": "none",
+    "aria": null
+  },
+  "intermediate": {
+    "x": 744.75,
+    "y": 16.203125,
+    "width": 21.59375,
+    "height": 21.59375,
+    "opacity": "1",
+    "transform": "none",
+    "aria": null
+  },
+  "after": {
+    "x": 351.75,
+    "y": 16.203125,
+    "width": 21.59375,
+    "height": 21.59375,
+    "opacity": "1",
+    "transform": "none",
+    "aria": null
+  },
+  "afterUrl": "https://www.a-crafts.co.jp/"
+}

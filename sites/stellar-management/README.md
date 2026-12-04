@@ -4,6 +4,7 @@
 
 - [原版との差分と検証記録](docs/source-review.md)
 - [取得した原版URLと結果](docs/source-routes.json)
+- [公開確認版](https://northline-living-review.kkoheikosehira.chatgpt.site/)
 
 ## 起動
 

@@ -1,0 +1,10 @@
+{
+  "viewport": {
+    "width": 393,
+    "height": 730
+  },
+  "url": "https://www.r-store.jp/",
+  "status": 200,
+  "initial": "/images/slide-rent.jpg",
+  "unconfirmed": "page.waitForFunction: Timeout 7000ms exceeded."
+}

@@ -1,0 +1,72 @@
+{
+  "width": 1440,
+  "height": 900,
+  "status": 200,
+  "url": "https://www.r-store.jp/",
+  "banners": [
+    [
+      [
+        "/images/slide-rent.jpg",
+        "1"
+      ],
+      [
+        "/images/slide-buy.jpg",
+        "1"
+      ],
+      [
+        "/images/slide-town.jpg",
+        "0"
+      ],
+      [
+        "/images/slide-friends.jpg",
+        "0"
+      ]
+    ],
+    [
+      [
+        "/images/slide-rent.jpg",
+        "1"
+      ],
+      [
+        "/images/slide-buy.jpg",
+        "1"
+      ],
+      [
+        "/images/slide-town.jpg",
+        "0"
+      ],
+      [
+        "/images/slide-friends.jpg",
+        "0"
+      ]
+    ]
+  ],
+  "before": {
+    "x": 243.390625,
+    "y": 143,
+    "width": 174,
+    "height": 72,
+    "opacity": "1",
+    "transform": "none",
+    "aria": null
+  },
+  "intermediate": {
+    "x": 243.390625,
+    "y": 143,
+    "width": 174,
+    "height": 72,
+    "opacity": "1",
+    "transform": "none",
+    "aria": null
+  },
+  "after": {
+    "x": 243.390625,
+    "y": 143,
+    "width": 174,
+    "height": 72,
+    "opacity": "1",
+    "transform": "none",
+    "aria": null
+  },
+  "afterUrl": "https://www.r-store.jp/"
+}

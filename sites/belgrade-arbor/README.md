@@ -4,6 +4,7 @@
 
 - [原版との差分と検証記録](docs/source-review.md)
 - [生成した英語版ルート](docs/routes.txt)
+- [公開確認版](https://canopy-quarter-review.kkoheikosehira.chatgpt.site/en/)
 
 ## 起動
 
