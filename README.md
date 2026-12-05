@@ -4,6 +4,7 @@
 
 | サイト | 再現ガイド |
 | --- | --- |
+| Stellar Management 英語版 | [sites/stellar-management-study](sites/stellar-management-study/README.md) |
 | Carter Ogunsola ポートフォリオ | [sites/carter-ogunsola](sites/carter-ogunsola/README.md) |
 | Christen Dijoux ポートフォリオ | [sites/christen-dijoux](sites/christen-dijoux/README.md) |
 | Slate マーケティングサイト | [sites/slate-teams](sites/slate-teams/README.md) |
