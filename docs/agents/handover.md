@@ -8,6 +8,18 @@
 
 ---
 
+## 2026-12-05 Belgrade Arbor 英語版の確認用実装を公開
+
+**決めたこと**
+
+- ユーザーの指示により一度に1サイト。先頭は Belgrade Arbor の英語版。先に確認版を保存・提示し、版の承認を待つ。
+- 原版の英語ルート266件とビルド成果物のURL集合が一致。独自の画面・建築表現を使う確認版として、元の区画と導線、固定スクロール、選択、上空移動を実装。元の素材や未確認の挙動を同一とは扱わない。[照合記録](../../sites/belgrade-arbor-study/docs/comparison.md)
+- ソースは review/property-sites-source-restart の a1db6be。確認版 version 1 を公開。[公開確認版](https://urban-forms-arbor-review.kkoheikosehira.chatgpt.site/en)
+
+**次にやること**
+
+- Belgrade Arbor の版承認を受ける。承認まではアレンジと次のサイトを開始しない。差分指示があれば同じ版で修正・再検査する。
+
 ## 2026-12-03 爪日和を承認済みとして保存
 
 **決めたこと**

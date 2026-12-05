@@ -1,6 +1,7 @@
 # Belgrade Arbor 英語版の確認用実装
 
 - 原版 [Belgrade Arbor](https://belgradearbor.rs/en)
+- 公開確認版 [Urban Forms](https://urban-forms-arbor-review.kkoheikosehira.chatgpt.site/en)
 - 実装名 Urban Forms
 - 状態 再現工程の確認版。ユーザー承認前。アレンジ未着手。
 - 言語 原版の英語ルートのみ。セルビア語は公式ページへ遷移。
