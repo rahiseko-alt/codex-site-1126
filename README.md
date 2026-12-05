@@ -4,7 +4,6 @@
 
 | サイト | 再現ガイド |
 | --- | --- |
-| Belgrade Arbor 英語版 | [sites/belgrade-arbor-study](sites/belgrade-arbor-study/README.md) |
 | Carter Ogunsola ポートフォリオ | [sites/carter-ogunsola](sites/carter-ogunsola/README.md) |
 | Christen Dijoux ポートフォリオ | [sites/christen-dijoux](sites/christen-dijoux/README.md) |
 | Slate マーケティングサイト | [sites/slate-teams](sites/slate-teams/README.md) |
