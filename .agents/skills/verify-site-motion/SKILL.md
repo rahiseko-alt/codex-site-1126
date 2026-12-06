@@ -53,3 +53,18 @@ npx playwright test --config=motion.config.mjs
 ```
 
 WebKit で実行する場合は `npx playwright install webkit` を実行して `MOTION_BROWSER=webkit` を指定する。結果はブラウザ別に `test-results/` に入る。
+
+## 設計図JSONから演出を実行する
+
+[設計図の例](examples/motion-plan.json) は、原版の行IDを実装の要素とイベント発火元に対応づける。時間・距離・発火条件・依存関係は [観測表の例](examples/motion-observations.json) の値を [実行処理](scripts/run-motion-plan.mjs) が直接読む。例には架空の観測値を使っている。
+
+- 対象範囲をルート・画面幅・区画・状態で指定する。その範囲にある全演出行を束縛する。設計図へ時間、移動量、順序を転記しない。
+- 発火条件は観測表に `event:click:next` や `finish:old-description` と記録する。後者は前の演出が複数要素にかかる場合も、最後の要素の完了を待つ。数値、開始と終了の時刻、対象数、要素間の遅延、再発火時の処理をコードと実画面で確認してから定義する。
+- 未確認の行、対応先の欠落、未対応の演出、対象数の不一致、補間値のブラウザ非対応で停止する。実行処理が扱うのは、イベントを起点とした1回の移動・透明度と完了依存。スクロール進行に連動する補間やループは未対応。別の処理で補う場合も原版で確認した値を入力とする。
+- ブラウザでは `mountMotionPlan(observations, plan)` で登録する。戻り値でイベント登録と動作を解除する。実ブラウザで見え方、配置、操作順も照合する。
+
+```sh
+CHROMIUM_PATH=/usr/bin/chromium node --test tests/motion-plan.test.mjs tests/site-comparison.test.mjs
+```
+
+ブラウザ用依存関係が未導入の場合は、上の「元版を調べる」にある visual-audit の `npm ci` を先に行う。

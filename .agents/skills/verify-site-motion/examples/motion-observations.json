@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "site": "motion-fixture",
+  "routes": [
+    "/"
+  ],
+  "viewports": [
+    {
+      "id": "desktop",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "rows": [
+    {
+      "id": "old-description",
+      "kind": "motion",
+      "route": "/",
+      "viewport": "desktop",
+      "section": "fixture",
+      "target": "old-lines",
+      "state": "next",
+      "status": "確認済み",
+      "value": {
+        "trigger": "event:click:next",
+        "onRetrigger": "ignore-while-running",
+        "property": "translateYPercent",
+        "delayMs": 0,
+        "durationMs": 400,
+        "easing": "linear",
+        "direction": "up",
+        "iterations": 1,
+        "targetCount": 2,
+        "staggerMs": 50,
+        "keyframes": [
+          {
+            "atMs": 0,
+            "value": 0
+          },
+          {
+            "atMs": 400,
+            "value": -110
+          }
+        ]
+      },
+      "evidence": {
+        "code": [
+          "synthetic browser fixture in tests/motion-plan.test.mjs"
+        ],
+        "screenshots": [
+          "fixture:before",
+          "fixture:after"
+        ]
+      }
+    },
+    {
+      "id": "new-description",
+      "kind": "motion",
+      "route": "/",
+      "viewport": "desktop",
+      "section": "fixture",
+      "target": "new-line",
+      "state": "next",
+      "status": "確認済み",
+      "value": {
+        "trigger": "finish:old-description",
+        "property": "translateYPercent",
+        "delayMs": 0,
+        "durationMs": 500,
+        "easing": "linear",
+        "direction": "up",
+        "iterations": 1,
+        "targetCount": 1,
+        "staggerMs": 0,
+        "keyframes": [
+          {
+            "atMs": 0,
+            "value": 110
+          },
+          {
+            "atMs": 500,
+            "value": 0
+          }
+        ]
+      },
+      "evidence": {
+        "code": [
+          "synthetic browser fixture in tests/motion-plan.test.mjs"
+        ],
+        "screenshots": [
+          "fixture:before",
+          "fixture:after"
+        ]
+      }
+    },
+    {
+      "id": "fixture-structure",
+      "kind": "structure",
+      "route": "/",
+      "viewport": "desktop",
+      "section": "fixture",
+      "target": "fixture",
+      "state": "next",
+      "status": "確認済み",
+      "value": {
+        "children": [
+          "old-lines",
+          "new-line"
+        ]
+      },
+      "evidence": {
+        "code": [
+          "synthetic browser fixture in tests/motion-plan.test.mjs"
+        ],
+        "screenshots": [
+          "fixture:before",
+          "fixture:after"
+        ]
+      }
+    },
+    {
+      "id": "fixture-layout",
+      "kind": "layout",
+      "route": "/",
+      "viewport": "desktop",
+      "section": "fixture",
+      "target": "fixture",
+      "state": "next",
+      "status": "確認済み",
+      "value": {
+        "rectPx": [
+          8,
+          8,
+          1424,
+          80
+        ],
+        "position": "static",
+        "visible": true,
+        "layer": 0
+      },
+      "evidence": {
+        "code": [
+          "synthetic browser fixture in tests/motion-plan.test.mjs"
+        ],
+        "screenshots": [
+          "fixture:before",
+          "fixture:after"
+        ]
+      }
+    }
+  ]
+}

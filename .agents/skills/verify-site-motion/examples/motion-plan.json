@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "site": "motion-fixture",
+  "scope": { "route": "/", "viewport": "desktop", "section": "fixture", "state": "next" },
+  "bindings": {
+    "old-description": ".old-line",
+    "new-description": ".new-line"
+  },
+  "eventTargets": { "next": "#next" }
+}
