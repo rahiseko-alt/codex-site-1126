@@ -1,0 +1,454 @@
+[
+  {
+    "name": "settled",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/contact",
+    "scrollY": 0,
+    "headings": [
+      "Let’s get in touch"
+    ],
+    "sections": [
+      {
+        "class": "contact",
+        "box": [
+          0,
+          50.38,
+          393,
+          1133.03
+        ],
+        "count": 3,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "44 W 28th St, 6th Floor NY, 10001",
+        "class": "desc-m link-grey-dark",
+        "href": "https://maps.app.goo.gl/g7SyhaTez6vyCkgZA",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://maps.app.goo.gl/g7SyhaTez6vyCkgZA\" class=\"desc-m link-grey-dark\" target=\"_blank\" rel=\"noopener\"> <span>44 W 28th St, 6th Floor NY, 10001</span> </a>"
+      },
+      {
+        "text": "+1 212-406-0030",
+        "class": "desc-m link-grey-dark",
+        "href": "tel: +1 212-406-0030",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"tel: +1 212-406-0030\" class=\"desc-m link-grey-dark\"> <span>+1 212-406-0030</span> </a>"
+      },
+      {
+        "text": "Select service",
+        "class": "field select-placeholder",
+        "href": null,
+        "visible": true,
+        "box": [
+          35.23,
+          645.78,
+          322.53,
+          24
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button type=\"button\" class=\"field select-placeholder\" data-v-ad46dd00=\"\">Select service <svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m select-field-icon\" data-v-ad46dd00=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>"
+      },
+      {
+        "text": "Send formSend form",
+        "class": "app-button size-m color-blue contact-form-fullWidth",
+        "href": null,
+        "visible": true,
+        "box": [
+          18.13,
+          922.69,
+          356.75,
+          45.16
+        ],
+        "expanded": null,
+        "role": "submit",
+        "outerHTML": "<button type=\"submit\" class=\"app-button size-m color-blue contact-form-fullWidth\" role=\"submit\" data-v-dff31f0f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Send form\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">S</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">e</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">n</div><div class=\""
+      },
+      {
+        "text": "44 W 28th St, 6th Floor NY, 10001",
+        "class": "desc-m link-grey-dark",
+        "href": "https://maps.app.goo.gl/g7SyhaTez6vyCkgZA",
+        "visible": true,
+        "box": [
+          18.13,
+          1137.08,
+          209.48,
+          21.16
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://maps.app.goo.gl/g7SyhaTez6vyCkgZA\" class=\"desc-m link-grey-dark\" target=\"_blank\" rel=\"noopener\"> <span>44 W 28th St, 6th Floor NY, 10001</span> </a>"
+      },
+      {
+        "text": "+1 212-406-0030",
+        "class": "desc-m link-grey-dark",
+        "href": "tel: +1 212-406-0030",
+        "visible": true,
+        "box": [
+          18.13,
+          1162.25,
+          104.94,
+          21.16
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"tel: +1 212-406-0030\" class=\"desc-m link-grey-dark\"> <span>+1 212-406-0030</span> </a>"
+      }
+    ]
+  },
+  {
+    "name": "before-service",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/contact",
+    "scrollY": 0,
+    "headings": [
+      "Let’s get in touch"
+    ],
+    "sections": [
+      {
+        "class": "contact",
+        "box": [
+          0,
+          50.38,
+          393,
+          1133.03
+        ],
+        "count": 3,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "44 W 28th St, 6th Floor NY, 10001",
+        "class": "desc-m link-grey-dark",
+        "href": "https://maps.app.goo.gl/g7SyhaTez6vyCkgZA",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://maps.app.goo.gl/g7SyhaTez6vyCkgZA\" class=\"desc-m link-grey-dark\" target=\"_blank\" rel=\"noopener\"> <span>44 W 28th St, 6th Floor NY, 10001</span> </a>"
+      },
+      {
+        "text": "+1 212-406-0030",
+        "class": "desc-m link-grey-dark",
+        "href": "tel: +1 212-406-0030",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"tel: +1 212-406-0030\" class=\"desc-m link-grey-dark\"> <span>+1 212-406-0030</span> </a>"
+      },
+      {
+        "text": "Select service",
+        "class": "field select-placeholder",
+        "href": null,
+        "visible": true,
+        "box": [
+          35.23,
+          645.78,
+          322.53,
+          24
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button type=\"button\" class=\"field select-placeholder\" data-v-ad46dd00=\"\">Select service <svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m select-field-icon\" data-v-ad46dd00=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>"
+      },
+      {
+        "text": "Send formSend form",
+        "class": "app-button size-m color-blue contact-form-fullWidth",
+        "href": null,
+        "visible": true,
+        "box": [
+          18.13,
+          922.69,
+          356.75,
+          45.16
+        ],
+        "expanded": null,
+        "role": "submit",
+        "outerHTML": "<button type=\"submit\" class=\"app-button size-m color-blue contact-form-fullWidth\" role=\"submit\" data-v-dff31f0f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Send form\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">S</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">e</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">n</div><div class=\""
+      },
+      {
+        "text": "44 W 28th St, 6th Floor NY, 10001",
+        "class": "desc-m link-grey-dark",
+        "href": "https://maps.app.goo.gl/g7SyhaTez6vyCkgZA",
+        "visible": false,
+        "box": [
+          18.13,
+          1137.08,
+          209.48,
+          21.16
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://maps.app.goo.gl/g7SyhaTez6vyCkgZA\" class=\"desc-m link-grey-dark\" target=\"_blank\" rel=\"noopener\"> <span>44 W 28th St, 6th Floor NY, 10001</span> </a>"
+      },
+      {
+        "text": "+1 212-406-0030",
+        "class": "desc-m link-grey-dark",
+        "href": "tel: +1 212-406-0030",
+        "visible": false,
+        "box": [
+          18.13,
+          1162.25,
+          104.94,
+          21.16
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"tel: +1 212-406-0030\" class=\"desc-m link-grey-dark\"> <span>+1 212-406-0030</span> </a>"
+      }
+    ]
+  },
+  {
+    "name": "service-open",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/contact",
+    "scrollY": 0,
+    "headings": [
+      "Let’s get in touch"
+    ],
+    "sections": [
+      {
+        "class": "contact",
+        "box": [
+          0,
+          50.38,
+          393,
+          1133.03
+        ],
+        "count": 3,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "44 W 28th St, 6th Floor NY, 10001",
+        "class": "desc-m link-grey-dark",
+        "href": "https://maps.app.goo.gl/g7SyhaTez6vyCkgZA",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://maps.app.goo.gl/g7SyhaTez6vyCkgZA\" class=\"desc-m link-grey-dark\" target=\"_blank\" rel=\"noopener\"> <span>44 W 28th St, 6th Floor NY, 10001</span> </a>"
+      },
+      {
+        "text": "+1 212-406-0030",
+        "class": "desc-m link-grey-dark",
+        "href": "tel: +1 212-406-0030",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"tel: +1 212-406-0030\" class=\"desc-m link-grey-dark\"> <span>+1 212-406-0030</span> </a>"
+      },
+      {
+        "text": "Select service",
+        "class": "field select-placeholder",
+        "href": null,
+        "visible": true,
+        "box": [
+          35.23,
+          645.78,
+          322.53,
+          24
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button type=\"button\" class=\"field select-placeholder\" data-v-ad46dd00=\"\">Select service <svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m select-field-icon\" data-v-ad46dd00=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>"
+      },
+      {
+        "text": "Send formSend form",
+        "class": "app-button size-m color-blue contact-form-fullWidth",
+        "href": null,
+        "visible": true,
+        "box": [
+          18.13,
+          922.69,
+          356.75,
+          45.16
+        ],
+        "expanded": null,
+        "role": "submit",
+        "outerHTML": "<button type=\"submit\" class=\"app-button size-m color-blue contact-form-fullWidth\" role=\"submit\" data-v-dff31f0f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Send form\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">S</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">e</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">n</div><div class=\""
+      },
+      {
+        "text": "44 W 28th St, 6th Floor NY, 10001",
+        "class": "desc-m link-grey-dark",
+        "href": "https://maps.app.goo.gl/g7SyhaTez6vyCkgZA",
+        "visible": false,
+        "box": [
+          18.13,
+          1137.08,
+          209.48,
+          21.16
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://maps.app.goo.gl/g7SyhaTez6vyCkgZA\" class=\"desc-m link-grey-dark\" target=\"_blank\" rel=\"noopener\"> <span>44 W 28th St, 6th Floor NY, 10001</span> </a>"
+      },
+      {
+        "text": "+1 212-406-0030",
+        "class": "desc-m link-grey-dark",
+        "href": "tel: +1 212-406-0030",
+        "visible": false,
+        "box": [
+          18.13,
+          1162.25,
+          104.94,
+          21.16
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"tel: +1 212-406-0030\" class=\"desc-m link-grey-dark\"> <span>+1 212-406-0030</span> </a>"
+      }
+    ]
+  },
+  {
+    "name": "service-picked",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/contact",
+    "scrollY": 537,
+    "headings": [
+      "Let’s get in touch"
+    ],
+    "sections": [
+      {
+        "class": "contact",
+        "box": [
+          0,
+          -486.62,
+          393,
+          1133.03
+        ],
+        "count": 3,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "44 W 28th St, 6th Floor NY, 10001",
+        "class": "desc-m link-grey-dark",
+        "href": "https://maps.app.goo.gl/g7SyhaTez6vyCkgZA",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://maps.app.goo.gl/g7SyhaTez6vyCkgZA\" class=\"desc-m link-grey-dark\" target=\"_blank\" rel=\"noopener\"> <span>44 W 28th St, 6th Floor NY, 10001</span> </a>"
+      },
+      {
+        "text": "+1 212-406-0030",
+        "class": "desc-m link-grey-dark",
+        "href": "tel: +1 212-406-0030",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"tel: +1 212-406-0030\" class=\"desc-m link-grey-dark\"> <span>+1 212-406-0030</span> </a>"
+      },
+      {
+        "text": "Press Inquiries",
+        "class": "field",
+        "href": null,
+        "visible": true,
+        "box": [
+          35.23,
+          108.78,
+          322.53,
+          24
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button type=\"button\" class=\"field\" data-v-ad46dd00=\"\">Press Inquiries <svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m select-field-icon\" data-v-ad46dd00=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>"
+      },
+      {
+        "text": "Send formSend form",
+        "class": "app-button size-m color-blue contact-form-fullWidth",
+        "href": null,
+        "visible": true,
+        "box": [
+          18.13,
+          385.69,
+          356.75,
+          45.16
+        ],
+        "expanded": null,
+        "role": "submit",
+        "outerHTML": "<button type=\"submit\" class=\"app-button size-m color-blue contact-form-fullWidth\" role=\"submit\" data-v-dff31f0f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Send form\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">S</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">e</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">n</div><div class=\""
+      },
+      {
+        "text": "44 W 28th St, 6th Floor NY, 10001",
+        "class": "desc-m link-grey-dark",
+        "href": "https://maps.app.goo.gl/g7SyhaTez6vyCkgZA",
+        "visible": true,
+        "box": [
+          18.13,
+          600.08,
+          209.48,
+          21.16
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://maps.app.goo.gl/g7SyhaTez6vyCkgZA\" class=\"desc-m link-grey-dark\" target=\"_blank\" rel=\"noopener\"> <span>44 W 28th St, 6th Floor NY, 10001</span> </a>"
+      },
+      {
+        "text": "+1 212-406-0030",
+        "class": "desc-m link-grey-dark",
+        "href": "tel: +1 212-406-0030",
+        "visible": true,
+        "box": [
+          18.13,
+          625.25,
+          104.94,
+          21.16
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"tel: +1 212-406-0030\" class=\"desc-m link-grey-dark\"> <span>+1 212-406-0030</span> </a>"
+      }
+    ]
+  }
+]

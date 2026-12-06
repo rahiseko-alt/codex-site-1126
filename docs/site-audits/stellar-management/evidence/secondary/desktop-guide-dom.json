@@ -1,0 +1,622 @@
+[
+  {
+    "name": "settled",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/rental-guide",
+    "scrollY": 0,
+    "headings": [
+      "Rental guide",
+      "Application requirements",
+      "Leasing details",
+      "FAQs",
+      "Who manages the building?",
+      "Are pets allowed in the building?",
+      "What is the application process for renting an apartment?",
+      "What form of payments do you accept?",
+      "How do residents submit maintenance requests?",
+      "How are apartments cleaned and inspected between residents?",
+      "What is the lease signing process for renting an apartment?",
+      "How do I schedule a move-in?",
+      "Ready to find home?"
+    ],
+    "sections": [
+      {
+        "class": "guide-section guide-faq",
+        "box": [
+          0,
+          4872.41,
+          1440,
+          685.75
+        ],
+        "count": 2,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "Who manages the building?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          4873.41,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">Who manages the building?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></butto"
+      },
+      {
+        "text": "Are pets allowed in the building?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          4959,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">Are pets allowed in the building?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg"
+      },
+      {
+        "text": "What is the application process for renting an apartment?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          5044.59,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What is the application process for renting an apartment?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linej"
+      },
+      {
+        "text": "What form of payments do you accept?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          5130.19,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What form of payments do you accept?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></"
+      },
+      {
+        "text": "How do residents submit maintenance requests?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          5215.78,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How do residents submit maintenance requests?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\">"
+      },
+      {
+        "text": "How are apartments cleaned and inspected between residents?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          5301.38,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How are apartments cleaned and inspected between residents?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-lin"
+      },
+      {
+        "text": "What is the lease signing process for renting an apartment?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          5386.97,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What is the lease signing process for renting an apartment?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-lin"
+      },
+      {
+        "text": "How do I schedule a move-in?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          5472.56,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How do I schedule a move-in?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></bu"
+      }
+    ]
+  },
+  {
+    "name": "before-faq",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/rental-guide",
+    "scrollY": 4466,
+    "headings": [
+      "Rental guide",
+      "Application requirements",
+      "Leasing details",
+      "FAQs",
+      "Who manages the building?",
+      "Are pets allowed in the building?",
+      "What is the application process for renting an apartment?",
+      "What form of payments do you accept?",
+      "How do residents submit maintenance requests?",
+      "How are apartments cleaned and inspected between residents?",
+      "What is the lease signing process for renting an apartment?",
+      "How do I schedule a move-in?",
+      "Ready to find home?"
+    ],
+    "sections": [
+      {
+        "class": "guide-section guide-faq",
+        "box": [
+          0,
+          406.41,
+          1440,
+          685.75
+        ],
+        "count": 2,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "Who manages the building?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          407.41,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">Who manages the building?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></butto"
+      },
+      {
+        "text": "Are pets allowed in the building?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          493,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">Are pets allowed in the building?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg"
+      },
+      {
+        "text": "What is the application process for renting an apartment?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          578.59,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What is the application process for renting an apartment?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linej"
+      },
+      {
+        "text": "What form of payments do you accept?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          664.19,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What form of payments do you accept?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></"
+      },
+      {
+        "text": "How do residents submit maintenance requests?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          749.78,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How do residents submit maintenance requests?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\">"
+      },
+      {
+        "text": "How are apartments cleaned and inspected between residents?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          835.38,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How are apartments cleaned and inspected between residents?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-lin"
+      },
+      {
+        "text": "What is the lease signing process for renting an apartment?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          920.97,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What is the lease signing process for renting an apartment?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-lin"
+      },
+      {
+        "text": "How do I schedule a move-in?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          1006.56,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How do I schedule a move-in?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></bu"
+      }
+    ]
+  },
+  {
+    "name": "faq-after-250",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/rental-guide",
+    "scrollY": 4466,
+    "headings": [
+      "Rental guide",
+      "Application requirements",
+      "Leasing details",
+      "FAQs",
+      "Who manages the building?",
+      "Are pets allowed in the building?",
+      "What is the application process for renting an apartment?",
+      "What form of payments do you accept?",
+      "How do residents submit maintenance requests?",
+      "How are apartments cleaned and inspected between residents?",
+      "What is the lease signing process for renting an apartment?",
+      "How do I schedule a move-in?",
+      "Ready to find home?"
+    ],
+    "sections": [
+      {
+        "class": "guide-section guide-faq",
+        "box": [
+          0,
+          406.41,
+          1440,
+          781.11
+        ],
+        "count": 2,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "Who manages the building?",
+        "class": "faq-header active",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          407.41,
+          675,
+          84.59
+        ],
+        "expanded": "true",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header active\" type=\"button\" aria-expanded=\"true\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">Who manages the building?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px) rotate(178.117deg);\"><path d=\"M2.625 5.25L7 9.625L11.375"
+      },
+      {
+        "text": "Are pets allowed in the building?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          588.36,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">Are pets allowed in the building?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"cu"
+      },
+      {
+        "text": "What is the application process for renting an apartment?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          673.95,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What is the application process for renting an apartment?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\"><path d=\"M2.625 5.25L7 9.625"
+      },
+      {
+        "text": "What form of payments do you accept?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          759.55,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What form of payments do you accept?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke="
+      },
+      {
+        "text": "How do residents submit maintenance requests?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          845.14,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How do residents submit maintenance requests?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25"
+      },
+      {
+        "text": "How are apartments cleaned and inspected between residents?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          930.73,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How are apartments cleaned and inspected between residents?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\"><path d=\"M2.625 5.25L7 9.6"
+      },
+      {
+        "text": "What is the lease signing process for renting an apartment?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          1016.33,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What is the lease signing process for renting an apartment?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\"><path d=\"M2.625 5.25L7 9.6"
+      },
+      {
+        "text": "How do I schedule a move-in?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          1101.92,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How do I schedule a move-in?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"current"
+      }
+    ]
+  },
+  {
+    "name": "faq-after-1000",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/rental-guide",
+    "scrollY": 4466,
+    "headings": [
+      "Rental guide",
+      "Application requirements",
+      "Leasing details",
+      "FAQs",
+      "Who manages the building?",
+      "Are pets allowed in the building?",
+      "What is the application process for renting an apartment?",
+      "What form of payments do you accept?",
+      "How do residents submit maintenance requests?",
+      "How are apartments cleaned and inspected between residents?",
+      "What is the lease signing process for renting an apartment?",
+      "How do I schedule a move-in?",
+      "Ready to find home?"
+    ],
+    "sections": [
+      {
+        "class": "guide-section guide-faq",
+        "box": [
+          0,
+          406.41,
+          1440,
+          787.44
+        ],
+        "count": 2,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "Who manages the building?",
+        "class": "faq-header active",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          407.41,
+          675,
+          84.59
+        ],
+        "expanded": "true",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header active\" type=\"button\" aria-expanded=\"true\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">Who manages the building?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: rotate(180deg);\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" st"
+      },
+      {
+        "text": "Are pets allowed in the building?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          594.69,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">Are pets allowed in the building?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentCo"
+      },
+      {
+        "text": "What is the application process for renting an apartment?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          680.28,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What is the application process for renting an apartment?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.375"
+      },
+      {
+        "text": "What form of payments do you accept?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          765.88,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What form of payments do you accept?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"curren"
+      },
+      {
+        "text": "How do residents submit maintenance requests?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          851.47,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How do residents submit maintenance requests?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" strok"
+      },
+      {
+        "text": "How are apartments cleaned and inspected between residents?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          937.06,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How are apartments cleaned and inspected between residents?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.3"
+      },
+      {
+        "text": "What is the lease signing process for renting an apartment?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          1022.66,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">What is the lease signing process for renting an apartment?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.3"
+      },
+      {
+        "text": "How do I schedule a move-in?",
+        "class": "faq-header",
+        "href": null,
+        "visible": true,
+        "box": [
+          729,
+          1108.25,
+          675,
+          84.59
+        ],
+        "expanded": "false",
+        "role": null,
+        "outerHTML": "<button class=\"faq-header\" type=\"button\" aria-expanded=\"false\" data-v-532e5b2a=\"\"><h3 class=\"faq-header-title\" itemprop=\"name\" data-v-532e5b2a=\"\">How do I schedule a move-in?</h3><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl faq-header-icon\" aria-hidden=\"true\" data-v-532e5b2a=\"\" data-v-8b903aee=\"\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px);\"><path d=\"M2.625 5.25L7 9.625L11.375 5.25\" stroke=\"currentColor\" "
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "name": "top-8s",
+    "url": "https://www.stellarmanagement.com/availabilities",
+    "scrollY": 0,
+    "activeAnimations": [],
+    "content": [
+      {
+        "class": "title-2xl autoAlpha",
+        "text": "Find your next home with us",
+        "href": null,
+        "visible": false,
+        "opacity": "1",
+        "outer": "<h1 class=\"title-2xl autoAlpha\" data-v-e0ff53ec=\"\">Find your next <i>home</i> with us</h1>"
+      },
+      {
+        "class": "app-button size-m color-white no-animation first-button-search",
+        "text": "Start search",
+        "href": null,
+        "visible": false,
+        "opacity": "1",
+        "outer": "<button type=\"button\" class=\"app-button size-m color-white no-animation first-button-search\" role=\"button\" data-v-e0ff53ec=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[-->Start search <!--]--></span></span></button>"
+      }
+    ]
+  },
+  {
+    "name": "wheel-550ms",
+    "url": "https://www.stellarmanagement.com/availabilities",
+    "scrollY": 0,
+    "activeAnimations": [],
+    "content": [
+      {
+        "class": "title-2xl autoAlpha",
+        "text": "Find your next home with us",
+        "href": null,
+        "visible": true,
+        "opacity": "1",
+        "outer": "<h1 class=\"title-2xl autoAlpha\" data-v-e0ff53ec=\"\" aria-label=\"Find your next home with us\" style=\"opacity: 1; visibility: inherit;\"><div class=\"textMask\" aria-hidden=\"true\" style=\"position: relative; display: block; text-align: start;\"><div aria-hidden=\"true\" style=\"position: relative; display: block; text-align: start;\"></div><div aria-hidden=\"true\" style=\"position:"
+      },
+      {
+        "class": "app-button size-m color-white no-animation first-button-search",
+        "text": "Start search",
+        "href": null,
+        "visible": true,
+        "opacity": "1",
+        "outer": "<button type=\"button\" class=\"app-button size-m color-white no-animation first-button-search\" role=\"button\" data-v-e0ff53ec=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[-->Start search <!--]--></span></span></button>"
+      }
+    ]
+  }
+]

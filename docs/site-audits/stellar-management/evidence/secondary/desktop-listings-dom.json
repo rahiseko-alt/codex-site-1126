@@ -1,0 +1,777 @@
+[
+  {
+    "name": "settled",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/new-york-city-apartment-listings",
+    "scrollY": 0,
+    "headings": [
+      "Property or address",
+      "22 apartments"
+    ],
+    "sections": [
+      {
+        "class": "search-sidebar",
+        "box": [
+          36,
+          70.19,
+          234,
+          1828.39
+        ],
+        "count": 2,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      },
+      {
+        "class": "search-controls mode-list",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "count": 1,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      }
+    ],
+    "source": [
+      {
+        "text": "View map",
+        "class": "sidebar-map",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+        "visible": true,
+        "box": [
+          36,
+          70.19,
+          234,
+          156
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview\" class=\"sidebar-map\" data-v-0bef2e3f=\"\"><div class=\"sidebar-map-container\" data-v-0bef2e3f=\"\"><img src=\"/img/search-view-map.jpg\" alt=\"Stellar Management - View all available apartments in New York City\" data-v-0bef2e3f=\"\"></div><button type=\"button\" class=\"app-button size-s color-blue no-hover sidebar-map-button\" role=\"button\" data-v-0bef2e3f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><svg pr"
+      },
+      {
+        "text": "View map",
+        "class": "app-button size-s color-blue no-hover sidebar-map-button",
+        "href": null,
+        "visible": true,
+        "box": [
+          103.53,
+          180.89,
+          98.94,
+          30.91
+        ],
+        "expanded": null,
+        "role": "button",
+        "outerHTML": "<button type=\"button\" class=\"app-button size-s color-blue no-hover sidebar-map-button\" role=\"button\" data-v-0bef2e3f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m sidebar-map-icon\" data-v-0bef2e3f=\"\" data-v-8b903aee=\"\"><path d=\"M8.2285 3.23997C8.39043 3.32089 8.56898 3.36302 8.75 3.36302C8.93103 3.36302 9.10957 3.32089 9.2715 3.23997L11.4059 2.17247"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          404.09,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-1\" name=\"moveInDate\" value=\"Any\" checked=\"\" aria-label=\"Any\" data-v-e200333e=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          433.8,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-2\" name=\"moveInDate\" value=\"Available now\" aria-label=\"Available now\" data-v-e200333e=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          463.5,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-3\" name=\"moveInDate\" value=\"Next 30 days\" aria-label=\"Next 30 days\" data-v-e200333e=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          493.2,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-4\" name=\"moveInDate\" value=\"1–3 months\" aria-label=\"1–3 months\" data-v-e200333e=\"\">"
+      },
+      {
+        "text": "Filter",
+        "class": "search-controls-item desc-s",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"search-controls-item desc-s\" data-v-ead9ce92=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-ead9ce92=\"\" data-v-8b903aee=\"\"><path d=\"M5.83052 11.6667C5.83047 11.7751 5.86062 11.8813 5.9176 11.9736C5.97458 12.0658 6.05613 12.1403 6.1531 12.1887L7.31977 12.7721C7.40873 12.8165 7.50757 12.8375 7.60691 12.833C7.70625 12.8285 7.8028 12.7987 7.88737 12.7464C7.97194 12.6941 8.04174 12.621 8.09013 12.5341C8.13852 12.4472 8.1639 "
+      },
+      {
+        "text": "Map",
+        "class": "search-controls-item desc-s",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview\" class=\"search-controls-item desc-s\" data-v-ead9ce92=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-ead9ce92=\"\" data-v-8b903aee=\"\"><path d=\"M8.2285 3.23997C8.39043 3.32089 8.56898 3.36302 8.75 3.36302C8.93103 3.36302 9.10957 3.32089 9.2715 3.23997L11.4059 2.17247C11.4949 2.128 11.5938 2.10703 11.6932 2.11155C11.7926 2.11608 11.8892 2.14595 11.9738 2.19833C12.0584 2."
+      }
+    ]
+  },
+  {
+    "name": "before-map",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/new-york-city-apartment-listings",
+    "scrollY": 0,
+    "headings": [
+      "Property or address",
+      "22 apartments"
+    ],
+    "sections": [
+      {
+        "class": "search-sidebar",
+        "box": [
+          36,
+          70.19,
+          234,
+          1828.39
+        ],
+        "count": 2,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      },
+      {
+        "class": "search-controls mode-list",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "count": 1,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      }
+    ],
+    "source": [
+      {
+        "text": "View map",
+        "class": "sidebar-map",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+        "visible": true,
+        "box": [
+          36,
+          70.19,
+          234,
+          156
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview\" class=\"sidebar-map\" data-v-0bef2e3f=\"\"><div class=\"sidebar-map-container\" data-v-0bef2e3f=\"\"><img src=\"/img/search-view-map.jpg\" alt=\"Stellar Management - View all available apartments in New York City\" data-v-0bef2e3f=\"\"></div><button type=\"button\" class=\"app-button size-s color-blue no-hover sidebar-map-button\" role=\"button\" data-v-0bef2e3f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><svg pr"
+      },
+      {
+        "text": "View map",
+        "class": "app-button size-s color-blue no-hover sidebar-map-button",
+        "href": null,
+        "visible": true,
+        "box": [
+          103.53,
+          180.89,
+          98.94,
+          30.91
+        ],
+        "expanded": null,
+        "role": "button",
+        "outerHTML": "<button type=\"button\" class=\"app-button size-s color-blue no-hover sidebar-map-button\" role=\"button\" data-v-0bef2e3f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m sidebar-map-icon\" data-v-0bef2e3f=\"\" data-v-8b903aee=\"\"><path d=\"M8.2285 3.23997C8.39043 3.32089 8.56898 3.36302 8.75 3.36302C8.93103 3.36302 9.10957 3.32089 9.2715 3.23997L11.4059 2.17247"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          404.09,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-1\" name=\"moveInDate\" value=\"Any\" checked=\"\" aria-label=\"Any\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          433.8,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-2\" name=\"moveInDate\" value=\"Available now\" aria-label=\"Available now\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          463.5,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-3\" name=\"moveInDate\" value=\"Next 30 days\" aria-label=\"Next 30 days\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          493.2,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-4\" name=\"moveInDate\" value=\"1–3 months\" aria-label=\"1–3 months\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "Filter",
+        "class": "search-controls-item desc-s",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"search-controls-item desc-s\" data-v-ead9ce92=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-ead9ce92=\"\" data-v-8b903aee=\"\"><path d=\"M5.83052 11.6667C5.83047 11.7751 5.86062 11.8813 5.9176 11.9736C5.97458 12.0658 6.05613 12.1403 6.1531 12.1887L7.31977 12.7721C7.40873 12.8165 7.50757 12.8375 7.60691 12.833C7.70625 12.8285 7.8028 12.7987 7.88737 12.7464C7.97194 12.6941 8.04174 12.621 8.09013 12.5341C8.13852 12.4472 8.1639 "
+      },
+      {
+        "text": "Map",
+        "class": "search-controls-item desc-s",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview\" class=\"search-controls-item desc-s\" data-v-ead9ce92=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-ead9ce92=\"\" data-v-8b903aee=\"\"><path d=\"M8.2285 3.23997C8.39043 3.32089 8.56898 3.36302 8.75 3.36302C8.93103 3.36302 9.10957 3.32089 9.2715 3.23997L11.4059 2.17247C11.4949 2.128 11.5938 2.10703 11.6932 2.11155C11.7926 2.11608 11.8892 2.14595 11.9738 2.19833C12.0584 2."
+      }
+    ]
+  },
+  {
+    "name": "after-map",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+    "scrollY": 0,
+    "headings": [
+      "Property or address",
+      "22 apartments"
+    ],
+    "sections": [
+      {
+        "class": "search-sidebar",
+        "box": [
+          36,
+          70.19,
+          234,
+          1828.39
+        ],
+        "count": 2,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      },
+      {
+        "class": "search-controls mode-list",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "count": 1,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      }
+    ],
+    "source": [
+      {
+        "text": "View map",
+        "class": "router-link-active router-link-exact-active sidebar-map",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+        "visible": true,
+        "box": [
+          36,
+          70.19,
+          234,
+          156
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview\" class=\"router-link-active router-link-exact-active sidebar-map\" data-v-0bef2e3f=\"\" aria-current=\"page\"><div class=\"sidebar-map-container\" data-v-0bef2e3f=\"\"><img src=\"/img/search-view-map.jpg\" alt=\"Stellar Management - View all available apartments in New York City\" data-v-0bef2e3f=\"\"></div><button type=\"button\" class=\"app-button size-s color-blue no-hover sidebar-map-button\" role=\"button\" data-v-0bef2e3f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a"
+      },
+      {
+        "text": "View map",
+        "class": "app-button size-s color-blue no-hover sidebar-map-button",
+        "href": null,
+        "visible": true,
+        "box": [
+          103.53,
+          180.89,
+          98.94,
+          30.91
+        ],
+        "expanded": null,
+        "role": "button",
+        "outerHTML": "<button type=\"button\" class=\"app-button size-s color-blue no-hover sidebar-map-button\" role=\"button\" data-v-0bef2e3f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m sidebar-map-icon\" data-v-0bef2e3f=\"\" data-v-8b903aee=\"\"><path d=\"M8.2285 3.23997C8.39043 3.32089 8.56898 3.36302 8.75 3.36302C8.93103 3.36302 9.10957 3.32089 9.2715 3.23997L11.4059 2.17247"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          404.09,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-1\" name=\"moveInDate\" value=\"Any\" checked=\"\" aria-label=\"Any\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          433.8,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-2\" name=\"moveInDate\" value=\"Available now\" aria-label=\"Available now\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          463.5,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-3\" name=\"moveInDate\" value=\"Next 30 days\" aria-label=\"Next 30 days\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          493.2,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-4\" name=\"moveInDate\" value=\"1–3 months\" aria-label=\"1–3 months\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "Filter",
+        "class": "search-controls-item desc-s",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"search-controls-item desc-s\" data-v-ead9ce92=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-ead9ce92=\"\" data-v-8b903aee=\"\"><path d=\"M5.83052 11.6667C5.83047 11.7751 5.86062 11.8813 5.9176 11.9736C5.97458 12.0658 6.05613 12.1403 6.1531 12.1887L7.31977 12.7721C7.40873 12.8165 7.50757 12.8375 7.60691 12.833C7.70625 12.8285 7.8028 12.7987 7.88737 12.7464C7.97194 12.6941 8.04174 12.621 8.09013 12.5341C8.13852 12.4472 8.1639 "
+      },
+      {
+        "text": "Map",
+        "class": "router-link-active router-link-exact-active search-controls-item desc-s",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview\" class=\"router-link-active router-link-exact-active search-controls-item desc-s\" data-v-ead9ce92=\"\" aria-current=\"page\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-ead9ce92=\"\" data-v-8b903aee=\"\"><path d=\"M8.2285 3.23997C8.39043 3.32089 8.56898 3.36302 8.75 3.36302C8.93103 3.36302 9.10957 3.32089 9.2715 3.23997L11.4059 2.17247C11.4949 2.128 11.5938 2.10703 11.6932 2."
+      }
+    ]
+  },
+  {
+    "name": "before-sort",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/new-york-city-apartment-listings",
+    "scrollY": 0,
+    "headings": [
+      "Property or address",
+      "22 apartments"
+    ],
+    "sections": [
+      {
+        "class": "search-sidebar",
+        "box": [
+          36,
+          70.19,
+          234,
+          1828.39
+        ],
+        "count": 2,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      },
+      {
+        "class": "search-controls mode-list",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "count": 1,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      }
+    ],
+    "source": [
+      {
+        "text": "View map",
+        "class": "sidebar-map",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+        "visible": true,
+        "box": [
+          36,
+          70.19,
+          234,
+          156
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview\" class=\"sidebar-map\" data-v-0bef2e3f=\"\"><div class=\"sidebar-map-container\" data-v-0bef2e3f=\"\"><img src=\"/img/search-view-map.jpg\" alt=\"Stellar Management - View all available apartments in New York City\" data-v-0bef2e3f=\"\"></div><button type=\"button\" class=\"app-button size-s color-blue no-hover sidebar-map-button\" role=\"button\" data-v-0bef2e3f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><svg pr"
+      },
+      {
+        "text": "View map",
+        "class": "app-button size-s color-blue no-hover sidebar-map-button",
+        "href": null,
+        "visible": true,
+        "box": [
+          103.53,
+          180.89,
+          98.94,
+          30.91
+        ],
+        "expanded": null,
+        "role": "button",
+        "outerHTML": "<button type=\"button\" class=\"app-button size-s color-blue no-hover sidebar-map-button\" role=\"button\" data-v-0bef2e3f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m sidebar-map-icon\" data-v-0bef2e3f=\"\" data-v-8b903aee=\"\"><path d=\"M8.2285 3.23997C8.39043 3.32089 8.56898 3.36302 8.75 3.36302C8.93103 3.36302 9.10957 3.32089 9.2715 3.23997L11.4059 2.17247"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          404.09,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-1\" name=\"moveInDate\" value=\"Any\" checked=\"\" aria-label=\"Any\" data-v-e200333e=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          433.8,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-2\" name=\"moveInDate\" value=\"Available now\" aria-label=\"Available now\" data-v-e200333e=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          463.5,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-3\" name=\"moveInDate\" value=\"Next 30 days\" aria-label=\"Next 30 days\" data-v-e200333e=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          493.2,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-4\" name=\"moveInDate\" value=\"1–3 months\" aria-label=\"1–3 months\" data-v-e200333e=\"\">"
+      },
+      {
+        "text": "Filter",
+        "class": "search-controls-item desc-s",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"search-controls-item desc-s\" data-v-ead9ce92=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-ead9ce92=\"\" data-v-8b903aee=\"\"><path d=\"M5.83052 11.6667C5.83047 11.7751 5.86062 11.8813 5.9176 11.9736C5.97458 12.0658 6.05613 12.1403 6.1531 12.1887L7.31977 12.7721C7.40873 12.8165 7.50757 12.8375 7.60691 12.833C7.70625 12.8285 7.8028 12.7987 7.88737 12.7464C7.97194 12.6941 8.04174 12.621 8.09013 12.5341C8.13852 12.4472 8.1639 "
+      },
+      {
+        "text": "Map",
+        "class": "search-controls-item desc-s",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview\" class=\"search-controls-item desc-s\" data-v-ead9ce92=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-ead9ce92=\"\" data-v-8b903aee=\"\"><path d=\"M8.2285 3.23997C8.39043 3.32089 8.56898 3.36302 8.75 3.36302C8.93103 3.36302 9.10957 3.32089 9.2715 3.23997L11.4059 2.17247C11.4949 2.128 11.5938 2.10703 11.6932 2.11155C11.7926 2.11608 11.8892 2.14595 11.9738 2.19833C12.0584 2."
+      }
+    ]
+  },
+  {
+    "name": "sort-open",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/new-york-city-apartment-listings",
+    "scrollY": 0,
+    "headings": [
+      "Property or address",
+      "22 apartments"
+    ],
+    "sections": [
+      {
+        "class": "search-sidebar",
+        "box": [
+          36,
+          70.19,
+          234,
+          1828.39
+        ],
+        "count": 2,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      },
+      {
+        "class": "search-controls mode-list",
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "count": 1,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      }
+    ],
+    "source": [
+      {
+        "text": "View map",
+        "class": "sidebar-map",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+        "visible": true,
+        "box": [
+          36,
+          70.19,
+          234,
+          156
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview\" class=\"sidebar-map\" data-v-0bef2e3f=\"\"><div class=\"sidebar-map-container\" data-v-0bef2e3f=\"\"><img src=\"/img/search-view-map.jpg\" alt=\"Stellar Management - View all available apartments in New York City\" data-v-0bef2e3f=\"\"></div><button type=\"button\" class=\"app-button size-s color-blue no-hover sidebar-map-button\" role=\"button\" data-v-0bef2e3f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><svg pr"
+      },
+      {
+        "text": "View map",
+        "class": "app-button size-s color-blue no-hover sidebar-map-button",
+        "href": null,
+        "visible": true,
+        "box": [
+          103.53,
+          180.89,
+          98.94,
+          30.91
+        ],
+        "expanded": null,
+        "role": "button",
+        "outerHTML": "<button type=\"button\" class=\"app-button size-s color-blue no-hover sidebar-map-button\" role=\"button\" data-v-0bef2e3f=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m sidebar-map-icon\" data-v-0bef2e3f=\"\" data-v-8b903aee=\"\"><path d=\"M8.2285 3.23997C8.39043 3.32089 8.56898 3.36302 8.75 3.36302C8.93103 3.36302 9.10957 3.32089 9.2715 3.23997L11.4059 2.17247"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          404.09,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-1\" name=\"moveInDate\" value=\"Any\" checked=\"\" aria-label=\"Any\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          433.8,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-2\" name=\"moveInDate\" value=\"Available now\" aria-label=\"Available now\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          463.5,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-3\" name=\"moveInDate\" value=\"Next 30 days\" aria-label=\"Next 30 days\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "",
+        "class": "radio-input",
+        "href": null,
+        "visible": false,
+        "box": [
+          36,
+          493.2,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<input class=\"radio-input\" type=\"radio\" id=\"v-0-0-0-4\" name=\"moveInDate\" value=\"1–3 months\" aria-label=\"1–3 months\" data-v-e200333e=\"\" style=\"\">"
+      },
+      {
+        "text": "Filter",
+        "class": "search-controls-item desc-s",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"search-controls-item desc-s\" data-v-ead9ce92=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-ead9ce92=\"\" data-v-8b903aee=\"\"><path d=\"M5.83052 11.6667C5.83047 11.7751 5.86062 11.8813 5.9176 11.9736C5.97458 12.0658 6.05613 12.1403 6.1531 12.1887L7.31977 12.7721C7.40873 12.8165 7.50757 12.8375 7.60691 12.833C7.70625 12.8285 7.8028 12.7987 7.88737 12.7464C7.97194 12.6941 8.04174 12.621 8.09013 12.5341C8.13852 12.4472 8.1639 "
+      },
+      {
+        "text": "Map",
+        "class": "search-controls-item desc-s",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview",
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings/mapview\" class=\"search-controls-item desc-s\" data-v-ead9ce92=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-ead9ce92=\"\" data-v-8b903aee=\"\"><path d=\"M8.2285 3.23997C8.39043 3.32089 8.56898 3.36302 8.75 3.36302C8.93103 3.36302 9.10957 3.32089 9.2715 3.23997L11.4059 2.17247C11.4949 2.128 11.5938 2.10703 11.6932 2.11155C11.7926 2.11608 11.8892 2.14595 11.9738 2.19833C12.0584 2."
+      }
+    ]
+  }
+]

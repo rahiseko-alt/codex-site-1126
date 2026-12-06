@@ -1,0 +1,402 @@
+[
+  {
+    "name": "settled",
+    "url": "https://www.stellarmanagement.com/availabilities",
+    "scrollY": 0,
+    "headings": [
+      "Find your next home with us",
+      "Featured properties",
+      "Featured apartments",
+      "Explore by neighborhood",
+      "Make your home here",
+      "How to rent with Stellar",
+      "Find your space"
+    ],
+    "sections": [
+      {
+        "class": "first",
+        "box": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "count": 2,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      },
+      {
+        "class": "rent-process rent-process-section",
+        "box": [
+          0,
+          5668.38,
+          1440,
+          514.8
+        ],
+        "count": 2,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "Filters",
+        "class": "filter-header",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<header class=\"filter-header\" data-v-fc10ac61=\"\"><div class=\"title-s\" data-v-fc10ac61=\"\">Filters</div><button type=\"button\" class=\"filter-close\" aria-label=\"Close filter\" data-v-fc10ac61=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl grey-medium\" data-v-fc10ac61=\"\" data-v-8b903aee=\"\"><path d=\"M9.91732 4.08337L4.08398 9.91671M4.08398 4.08337L9.91732 9.91671\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"rou"
+      },
+      {
+        "text": "",
+        "class": "filter-close",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button type=\"button\" class=\"filter-close\" aria-label=\"Close filter\" data-v-fc10ac61=\"\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-xl grey-medium\" data-v-fc10ac61=\"\" data-v-8b903aee=\"\"><path d=\"M9.91732 4.08337L4.08398 9.91671M4.08398 4.08337L9.91732 9.91671\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>"
+      },
+      {
+        "text": "All",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m grey-dark\" data-v-fc10ac61=\"\" data-v-8b903aee=\"\"><path d=\"M1.75 6.41895L12.8333 1.16895L7.58333 12.2523L6.41667 7.58561L1.75 6.41895Z\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> All<!--]--></button>"
+      },
+      {
+        "text": "Manhattan",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Manhattan<!--]--></button>"
+      },
+      {
+        "text": "Upper Manhattan",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Upper Manhattan<!--]--></button>"
+      },
+      {
+        "text": "Upper East Side",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Upper East Side<!--]--></button>"
+      },
+      {
+        "text": "Upper West Side",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Upper West Side<!--]--></button>"
+      },
+      {
+        "text": "Midtown Manhattan",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Midtown Manhattan<!--]--></button>"
+      },
+      {
+        "text": "Lower Manhattan",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Lower Manhattan<!--]--></button>"
+      },
+      {
+        "text": "Bronx",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Bronx<!--]--></button>"
+      },
+      {
+        "text": "Brooklyn",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Brooklyn<!--]--></button>"
+      },
+      {
+        "text": "Queens",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Queens<!--]--></button>"
+      },
+      {
+        "text": "Westchester",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Westchester<!--]--></button>"
+      },
+      {
+        "text": "All",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m grey-dark\" data-v-fc10ac61=\"\" data-v-8b903aee=\"\"><path d=\"M1.75 6.41895L12.8333 1.16895L7.58333 12.2523L6.41667 7.58561L1.75 6.41895Z\" stroke=\"currentColor\" stroke-width=\"1.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> All<!--]--></button>"
+      },
+      {
+        "text": "Studio",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> Studio<!--]--></button>"
+      },
+      {
+        "text": "1 bedroom",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> 1 bedroom<!--]--></button>"
+      },
+      {
+        "text": "2 bedrooms",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> 2 bedrooms<!--]--></button>"
+      },
+      {
+        "text": "3 bedrooms",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> 3 bedrooms<!--]--></button>"
+      },
+      {
+        "text": "4 bedrooms",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> 4 bedrooms<!--]--></button>"
+      },
+      {
+        "text": "5 bedrooms",
+        "class": "filter-button desc-s desc-m-mob",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"filter-button desc-s desc-m-mob\" data-v-fc10ac61=\"\" data-v-f3e39c51=\"\"><!--[--><!----> 5 bedrooms<!--]--></button>"
+      },
+      {
+        "text": "Reset filters",
+        "class": "desc-m filter-reset",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"desc-m filter-reset\" data-v-fc10ac61=\"\">Reset filters</button>"
+      },
+      {
+        "text": "Search",
+        "class": "app-button size-m color-blue no-animation filter-search-button",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": "button",
+        "outerHTML": "<button type=\"button\" class=\"app-button size-m color-blue no-animation filter-search-button\" role=\"button\" style=\"display:none;\" data-v-fc10ac61=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><span data-v-fc10ac61=\"\">Search</span><svg data-v-8b903aee=\"\" data-v-fc10ac61=\"\" preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\"><path d=\"M12.2524 12.249L9.7207 9.71729\" stroke=\"currentColor\" stroke-width=\"1.05\" "
+      },
+      {
+        "text": "Search",
+        "class": "app-button size-m color-blue no-animation filter-search-button",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings",
+        "visible": false,
+        "box": [
+          1278,
+          798.31,
+          126,
+          47.69
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings\" class=\"app-button size-m color-blue no-animation filter-search-button\" data-v-fc10ac61=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><span data-v-fc10ac61=\"\">Search</span><svg data-v-8b903aee=\"\" data-v-fc10ac61=\"\" preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\"><path d=\"M12.2524 12.249L9.7207 9.71729\" stroke=\"currentColor\" stroke-width=\"1"
+      },
+      {
+        "text": "Start search",
+        "class": "app-button size-m color-white no-animation first-button-search",
+        "href": null,
+        "visible": false,
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expanded": null,
+        "role": "button",
+        "outerHTML": "<button type=\"button\" class=\"app-button size-m color-white no-animation first-button-search\" role=\"button\" data-v-e0ff53ec=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[-->Start search <!--]--></span></span></button>"
+      }
+    ]
+  }
+]

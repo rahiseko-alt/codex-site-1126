@@ -1,0 +1,282 @@
+[
+  {
+    "name": "settled",
+    "url": "https://www.stellarmanagement.com/resident-portal",
+    "scrollY": 0,
+    "headings": [
+      "Residential Portal",
+      "Online payment",
+      "Maintenance requests"
+    ],
+    "sections": [
+      {
+        "class": "portal",
+        "box": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "count": 2,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      }
+    ],
+    "source": [
+      {
+        "text": "Make paymentMake payment",
+        "class": "app-button size-s color-blue",
+        "href": "https://www.clickpay.com/custom/stellar/login.html",
+        "visible": false,
+        "box": [
+          352.8,
+          647.73,
+          110.81,
+          30.91
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://www.clickpay.com/custom/stellar/login.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"app-button size-s color-blue\" data-v-fc0b6ea1=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Make payment\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">M</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">a</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relati"
+      },
+      {
+        "text": "Make requestMake request",
+        "class": "app-button size-s color-blue",
+        "href": "https://stellarmanagement.securecafe.com/residentservices/apartmentsforrent/userlogin.aspx",
+        "visible": false,
+        "box": [
+          748.8,
+          647.73,
+          104.58,
+          30.91
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://stellarmanagement.securecafe.com/residentservices/apartmentsforrent/userlogin.aspx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"app-button size-s color-blue\" data-v-fc0b6ea1=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Make request\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">M</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">a</div><div class=\"c\" ar"
+      },
+      {
+        "text": "How to Login",
+        "class": "portal-tooltip desc-m link-white autoAlpha",
+        "href": null,
+        "visible": false,
+        "box": [
+          667.91,
+          842.41,
+          104.17,
+          21.59
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"portal-tooltip desc-m link-white autoAlpha\" data-v-fc0b6ea1=\"\"><span data-v-fc0b6ea1=\"\">How to Login</span><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-fc0b6ea1=\"\" data-v-8b903aee=\"\"><path d=\"M6.99935 12.8339C10.221 12.8339 12.8327 10.2222 12.8327 7.00057C12.8327 3.77891 10.221 1.16724 6.99935 1.16724C3.77769 1.16724 1.16602 3.77891 1.16602 7.00057C1.16602 10.2222 3.77769 12.8339 6.99935 12.8339Z\" stroke=\"white\" stroke-w"
+      }
+    ]
+  },
+  {
+    "name": "before-tooltip",
+    "url": "https://www.stellarmanagement.com/resident-portal",
+    "scrollY": 0,
+    "headings": [
+      "Residential Portal",
+      "Online payment",
+      "Maintenance requests"
+    ],
+    "sections": [
+      {
+        "class": "portal",
+        "box": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "count": 2,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      }
+    ],
+    "source": [
+      {
+        "text": "Make paymentMake payment",
+        "class": "app-button size-s color-blue",
+        "href": "https://www.clickpay.com/custom/stellar/login.html",
+        "visible": true,
+        "box": [
+          352.8,
+          647.73,
+          110.81,
+          30.91
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://www.clickpay.com/custom/stellar/login.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"app-button size-s color-blue\" data-v-fc0b6ea1=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Make payment\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">M</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">a</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relati"
+      },
+      {
+        "text": "Make requestMake request",
+        "class": "app-button size-s color-blue",
+        "href": "https://stellarmanagement.securecafe.com/residentservices/apartmentsforrent/userlogin.aspx",
+        "visible": true,
+        "box": [
+          748.8,
+          647.73,
+          104.58,
+          30.91
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://stellarmanagement.securecafe.com/residentservices/apartmentsforrent/userlogin.aspx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"app-button size-s color-blue\" data-v-fc0b6ea1=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Make request\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">M</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">a</div><div class=\"c\" ar"
+      },
+      {
+        "text": "How to Login",
+        "class": "portal-tooltip desc-m link-white autoAlpha",
+        "href": null,
+        "visible": true,
+        "box": [
+          667.91,
+          842.41,
+          104.17,
+          21.59
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"portal-tooltip desc-m link-white autoAlpha\" data-v-fc0b6ea1=\"\" style=\"opacity: 1; visibility: inherit;\"><span data-v-fc0b6ea1=\"\">How to Login</span><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-fc0b6ea1=\"\" data-v-8b903aee=\"\"><path d=\"M6.99935 12.8339C10.221 12.8339 12.8327 10.2222 12.8327 7.00057C12.8327 3.77891 10.221 1.16724 6.99935 1.16724C3.77769 1.16724 1.16602 3.77891 1.16602 7.00057C1.16602 10.2222 3.77769 12.8339 "
+      }
+    ]
+  },
+  {
+    "name": "after-hover",
+    "url": "https://www.stellarmanagement.com/resident-portal",
+    "scrollY": 0,
+    "headings": [
+      "Residential Portal",
+      "Online payment",
+      "Maintenance requests"
+    ],
+    "sections": [
+      {
+        "class": "portal",
+        "box": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "count": 2,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      }
+    ],
+    "source": [
+      {
+        "text": "Make paymentMake payment",
+        "class": "app-button size-s color-blue",
+        "href": "https://www.clickpay.com/custom/stellar/login.html",
+        "visible": true,
+        "box": [
+          352.8,
+          647.73,
+          110.81,
+          30.91
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://www.clickpay.com/custom/stellar/login.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"app-button size-s color-blue\" data-v-fc0b6ea1=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Make payment\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">M</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">a</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relati"
+      },
+      {
+        "text": "Make requestMake request",
+        "class": "app-button size-s color-blue",
+        "href": "https://stellarmanagement.securecafe.com/residentservices/apartmentsforrent/userlogin.aspx",
+        "visible": true,
+        "box": [
+          748.8,
+          647.73,
+          104.58,
+          30.91
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://stellarmanagement.securecafe.com/residentservices/apartmentsforrent/userlogin.aspx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"app-button size-s color-blue\" data-v-fc0b6ea1=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Make request\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">M</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">a</div><div class=\"c\" ar"
+      },
+      {
+        "text": "How to Login",
+        "class": "portal-tooltip desc-m link-white autoAlpha",
+        "href": null,
+        "visible": true,
+        "box": [
+          667.91,
+          842.41,
+          104.17,
+          21.59
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"portal-tooltip desc-m link-white autoAlpha\" data-v-fc0b6ea1=\"\" style=\"opacity: 1; visibility: inherit;\"><span data-v-fc0b6ea1=\"\">How to Login</span><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-fc0b6ea1=\"\" data-v-8b903aee=\"\"><path d=\"M6.99935 12.8339C10.221 12.8339 12.8327 10.2222 12.8327 7.00057C12.8327 3.77891 10.221 1.16724 6.99935 1.16724C3.77769 1.16724 1.16602 3.77891 1.16602 7.00057C1.16602 10.2222 3.77769 12.8339 "
+      }
+    ]
+  },
+  {
+    "name": "after-click",
+    "url": "https://www.stellarmanagement.com/resident-portal",
+    "scrollY": 0,
+    "headings": [
+      "Residential Portal",
+      "Online payment",
+      "Maintenance requests"
+    ],
+    "sections": [
+      {
+        "class": "portal",
+        "box": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "count": 2,
+        "transition": "color 0.42s cubic-bezier(0.28, 0.11, 0.32, 1)"
+      }
+    ],
+    "source": [
+      {
+        "text": "Make paymentMake payment",
+        "class": "app-button size-s color-blue",
+        "href": "https://www.clickpay.com/custom/stellar/login.html",
+        "visible": true,
+        "box": [
+          352.8,
+          647.73,
+          110.81,
+          30.91
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://www.clickpay.com/custom/stellar/login.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"app-button size-s color-blue\" data-v-fc0b6ea1=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Make payment\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">M</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">a</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relati"
+      },
+      {
+        "text": "Make requestMake request",
+        "class": "app-button size-s color-blue",
+        "href": "https://stellarmanagement.securecafe.com/residentservices/apartmentsforrent/userlogin.aspx",
+        "visible": true,
+        "box": [
+          748.8,
+          647.73,
+          104.58,
+          30.91
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"https://stellarmanagement.securecafe.com/residentservices/apartmentsforrent/userlogin.aspx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"app-button size-s color-blue\" data-v-fc0b6ea1=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\" aria-label=\"Make request\"><!--[--><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">M</div><div class=\"c\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">a</div><div class=\"c\" ar"
+      },
+      {
+        "text": "How to Login",
+        "class": "portal-tooltip desc-m link-white autoAlpha",
+        "href": null,
+        "visible": true,
+        "box": [
+          667.91,
+          842.41,
+          104.17,
+          21.59
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<button class=\"portal-tooltip desc-m link-white autoAlpha\" data-v-fc0b6ea1=\"\" style=\"opacity: 1; visibility: inherit;\"><span data-v-fc0b6ea1=\"\">How to Login</span><svg preserveAspectRatio=\"none\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon size-m\" data-v-fc0b6ea1=\"\" data-v-8b903aee=\"\"><path d=\"M6.99935 12.8339C10.221 12.8339 12.8327 10.2222 12.8327 7.00057C12.8327 3.77891 10.221 1.16724 6.99935 1.16724C3.77769 1.16724 1.16602 3.77891 1.16602 7.00057C1.16602 10.2222 3.77769 12.8339 "
+      }
+    ]
+  }
+]

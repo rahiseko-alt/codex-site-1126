@@ -1,0 +1,249 @@
+[
+  {
+    "name": "top-8s",
+    "url": "https://www.stellarmanagement.com/availabilities",
+    "scrollY": 0,
+    "activeAnimations": [
+      {
+        "target": "DIV",
+        "classes": "filter-search-content",
+        "progress": 0.9999577445022985,
+        "duration": 420,
+        "frames": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "hidden",
+            "computedOffset": 0
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "visible",
+            "computedOffset": 1
+          }
+        ]
+      },
+      {
+        "target": "svg",
+        "classes": {},
+        "progress": 0.7821340132267335,
+        "duration": 420,
+        "frames": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "hidden",
+            "computedOffset": 0
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "visible",
+            "computedOffset": 1
+          }
+        ]
+      },
+      {
+        "target": "svg",
+        "classes": {},
+        "progress": 0.9999577445022985,
+        "duration": 420,
+        "frames": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "hidden",
+            "computedOffset": 0
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "visible",
+            "computedOffset": 1
+          }
+        ]
+      },
+      {
+        "target": "DIV",
+        "classes": "filter-search-content",
+        "progress": 0.9999577445022985,
+        "duration": 420,
+        "frames": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "hidden",
+            "computedOffset": 0
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "visible",
+            "computedOffset": 1
+          }
+        ]
+      },
+      {
+        "target": "svg",
+        "classes": {},
+        "progress": 0.7821340132267335,
+        "duration": 420,
+        "frames": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "hidden",
+            "computedOffset": 0
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "visible",
+            "computedOffset": 1
+          }
+        ]
+      },
+      {
+        "target": "svg",
+        "classes": {},
+        "progress": 0.9999577445022985,
+        "duration": 420,
+        "frames": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "hidden",
+            "computedOffset": 0
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "visible",
+            "computedOffset": 1
+          }
+        ]
+      },
+      {
+        "target": "DIV",
+        "classes": "filter-search-content",
+        "progress": 0.9999577445022985,
+        "duration": 420,
+        "frames": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "hidden",
+            "computedOffset": 0
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "visible",
+            "computedOffset": 1
+          }
+        ]
+      },
+      {
+        "target": "svg",
+        "classes": {},
+        "progress": 0.7821340132267335,
+        "duration": 420,
+        "frames": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "hidden",
+            "computedOffset": 0
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "visible",
+            "computedOffset": 1
+          }
+        ]
+      },
+      {
+        "target": "svg",
+        "classes": {},
+        "progress": 0.9999577445022985,
+        "duration": 420,
+        "frames": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "hidden",
+            "computedOffset": 0
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "composite": "auto",
+            "visibility": "visible",
+            "computedOffset": 1
+          }
+        ]
+      }
+    ],
+    "content": [
+      {
+        "class": "title-2xl autoAlpha",
+        "text": "Find your next home with us",
+        "href": null,
+        "visible": true,
+        "opacity": "1",
+        "outer": "<h1 class=\"title-2xl autoAlpha\" data-v-e0ff53ec=\"\" aria-label=\"Find your next home with us\" style=\"opacity: 1; visibility: inherit;\"><div class=\"textMask\" aria-hidden=\"true\" style=\"position: relative; display: block; text-align: start;\"><div aria-hidden=\"true\" style=\"position: relative; display: block; text-align: start; translate: none; rotate: none; scale: none; tra"
+      },
+      {
+        "class": "app-button size-m color-blue no-animation filter-search-button",
+        "text": "Search",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings",
+        "visible": true,
+        "opacity": "1",
+        "outer": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings\" class=\"app-button size-m color-blue no-animation filter-search-button\" data-v-fc10ac61=\"\" data-v-80b5a65e=\"\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><span data-v-fc10ac61=\"\">Search</span><svg data-v-8b903aee=\"\" data-v-fc10ac61=\"\" preserveAspectRatio=\"none\" viewBox=\"0 0 14"
+      }
+    ]
+  },
+  {
+    "name": "clicked-desktop-search",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/new-york-city-apartment-listings",
+    "scrollY": 0,
+    "activeAnimations": [],
+    "content": [
+      {
+        "class": "title-2xl autoAlpha",
+        "text": "Find your next home with us",
+        "href": null,
+        "visible": true,
+        "opacity": "1",
+        "outer": "<h1 class=\"title-2xl autoAlpha\" data-v-e0ff53ec=\"\" aria-label=\"Find your next home with us\" style=\"opacity: 1; visibility: inherit;\"><div class=\"textMask\" aria-hidden=\"true\" style=\"position: relative; display: block; text-align: start;\"><div aria-hidden=\"true\" style=\"position: relative; display: block; text-align: start; translate: none; rotate: none; scale: none; tra"
+      },
+      {
+        "class": "router-link-active router-link-exact-active app-button size-m color-blue no-animation filter-search-button",
+        "text": "Search",
+        "href": "/no-fee-NYC-rentals/new-york-city-apartment-listings",
+        "visible": true,
+        "opacity": "1",
+        "outer": "<a href=\"/no-fee-NYC-rentals/new-york-city-apartment-listings\" class=\"router-link-active router-link-exact-active app-button size-m color-blue no-animation filter-search-button\" data-v-fc10ac61=\"\" data-v-80b5a65e=\"\" aria-current=\"page\"><span data-v-80b5a65e=\"\"><span class=\"original\" data-v-80b5a65e=\"\"><!--[--><span data-v-fc10ac61=\"\">Search</span><svg data-v-8b903aee="
+      }
+    ]
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "name": "settled",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/new-york-city-Neighborhoods",
+    "scrollY": 0,
+    "headings": [
+      "Find your place in New York",
+      "Explore locations",
+      "Ready to find home?"
+    ],
+    "sections": [
+      {
+        "class": "hero-map",
+        "box": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "count": 1,
+        "transition": "all"
+      },
+      {
+        "class": "capabilities section-spacer",
+        "box": [
+          0,
+          1125,
+          1440,
+          677.28
+        ],
+        "count": 2,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          36,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Manhattan1.jpg\" alt=\"Manhattan — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" data-v-bab11075=\"\">Manha"
+      },
+      {
+        "text": "Upper West Side",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-West-Side-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          376.19,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-West-Side-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659456283.jpg\" alt=\"Upper West Side — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" dat"
+      },
+      {
+        "text": "Brooklyn",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Brooklyn-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          716.38,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Brooklyn-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Brooklyn3.jpg\" alt=\"Brooklyn — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" data-v-bab11075=\"\">Brooklyn"
+      },
+      {
+        "text": "Queens",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Queens-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          1056.56,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Queens-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Queens4.jpg\" alt=\"Queens — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" data-v-bab11075=\"\">Queens</span><"
+      },
+      {
+        "text": "Bronx",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Bronx-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          1396.75,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Bronx-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Bronx5.jpg\" alt=\"Bronx — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" data-v-bab11075=\"\">Bronx</span></a>"
+      },
+      {
+        "text": "Lower Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Lower-Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          1736.94,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Lower-Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659767041.jpg\" alt=\"Lower Manhattan — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" dat"
+      },
+      {
+        "text": "Upper Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          2077.13,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659566017.jpg\" alt=\"Upper Manhattan — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" dat"
+      },
+      {
+        "text": "Tribeca",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Tribeca-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          2417.31,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Tribeca-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786660365502.jpeg\" alt=\"Tribeca — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" data-v-bab11075=\"\""
+      },
+      {
+        "text": "Westchester",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Westchester-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          2757.5,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Westchester-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Westchester14.jpg\" alt=\"Westchester — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" data-v-bab11075=\""
+      },
+      {
+        "text": "Midtown Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Midtown-Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          3097.69,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Midtown-Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659953798.jpg\" alt=\"Midtown Manhattan — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\""
+      },
+      {
+        "text": "Upper East Side",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-East-Side-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          3437.88,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-East-Side-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786660077385.jpg\" alt=\"Upper East Side — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" dat"
+      },
+      {
+        "text": "Greenpoint",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Greenpoint-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          3778.06,
+          1321.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Greenpoint-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659841579.jpg\" alt=\"Greenpoint — New York real estate by Stellar Management\" class=\"capabilities-img\" data-v-bab11075=\"\"></div></div><span class=\"desc-l desc-m-mob\" data-v-bab110"
+      }
+    ]
+  },
+  {
+    "name": "before-neighborhood",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/new-york-city-Neighborhoods",
+    "scrollY": 1110,
+    "headings": [
+      "Find your place in New York",
+      "Explore locations",
+      "Ready to find home?"
+    ],
+    "sections": [
+      {
+        "class": "hero-map",
+        "box": [
+          0,
+          -1110,
+          1440,
+          900
+        ],
+        "count": 1,
+        "transition": "all"
+      },
+      {
+        "class": "capabilities section-spacer",
+        "box": [
+          0,
+          15,
+          1440,
+          677.28
+        ],
+        "count": 2,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          36,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Manhattan1.jpg\" alt=\"Manhattan — "
+      },
+      {
+        "text": "Upper West Side",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-West-Side-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          376.19,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-West-Side-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659456283.jpg\" al"
+      },
+      {
+        "text": "Brooklyn",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Brooklyn-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          716.38,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Brooklyn-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Brooklyn3.jpg\" alt=\"Brooklyn — New"
+      },
+      {
+        "text": "Queens",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Queens-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          1056.56,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Queens-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Queens4.jpg\" alt=\"Queens — New York "
+      },
+      {
+        "text": "Bronx",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Bronx-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          1396.75,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Bronx-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Bronx5.jpg\" alt=\"Bronx — New York rea"
+      },
+      {
+        "text": "Lower Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Lower-Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          1736.94,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Lower-Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659767041.jpg\" al"
+      },
+      {
+        "text": "Upper Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          2077.13,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659566017.jpg\" al"
+      },
+      {
+        "text": "Tribeca",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Tribeca-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          2417.31,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Tribeca-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786660365502.jpeg\" alt=\"Trib"
+      },
+      {
+        "text": "Westchester",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Westchester-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          2757.5,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Westchester-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Westchester14.jpg\" alt=\"Westche"
+      },
+      {
+        "text": "Midtown Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Midtown-Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          3097.69,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Midtown-Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659953798.jpg\" "
+      },
+      {
+        "text": "Upper East Side",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-East-Side-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          3437.88,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-East-Side-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786660077385.jpg\" al"
+      },
+      {
+        "text": "Greenpoint",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Greenpoint-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          3778.06,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Greenpoint-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659841579.jpg\" alt=\"Gr"
+      }
+    ]
+  },
+  {
+    "name": "after-neighborhood",
+    "url": "https://www.stellarmanagement.com/no-fee-NYC-rentals/new-york-city-neighborhoods/Manhattan-rental-apartment-listings",
+    "scrollY": 1110,
+    "headings": [
+      "Find your place in New York",
+      "Explore locations",
+      "Ready to find home?"
+    ],
+    "sections": [
+      {
+        "class": "hero-map",
+        "box": [
+          0,
+          -1110,
+          1440,
+          900
+        ],
+        "count": 1,
+        "transition": "all"
+      },
+      {
+        "class": "capabilities section-spacer",
+        "box": [
+          0,
+          15,
+          1440,
+          677.28
+        ],
+        "count": 2,
+        "transition": "all"
+      }
+    ],
+    "source": [
+      {
+        "text": "Manhattan",
+        "class": "router-link-active router-link-exact-active",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          36,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Manhattan-rental-apartment-listings\" class=\"router-link-active router-link-exact-active\" data-animation=\"image-scale\" data-v-bab11075=\"\" aria-current=\"page\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanag"
+      },
+      {
+        "text": "Upper West Side",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-West-Side-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          376.19,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-West-Side-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659456283.jpg\" al"
+      },
+      {
+        "text": "Brooklyn",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Brooklyn-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          716.38,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Brooklyn-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Brooklyn3.jpg\" alt=\"Brooklyn — New"
+      },
+      {
+        "text": "Queens",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Queens-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          1056.56,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Queens-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Queens4.jpg\" alt=\"Queens — New York "
+      },
+      {
+        "text": "Bronx",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Bronx-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          1396.75,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Bronx-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Bronx5.jpg\" alt=\"Bronx — New York rea"
+      },
+      {
+        "text": "Lower Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Lower-Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          1736.94,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Lower-Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659767041.jpg\" al"
+      },
+      {
+        "text": "Upper Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          2077.13,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659566017.jpg\" al"
+      },
+      {
+        "text": "Tribeca",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Tribeca-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          2417.31,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Tribeca-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786660365502.jpeg\" alt=\"Trib"
+      },
+      {
+        "text": "Westchester",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Westchester-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          2757.5,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Westchester-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/Westchester14.jpg\" alt=\"Westche"
+      },
+      {
+        "text": "Midtown Manhattan",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Midtown-Manhattan-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          3097.69,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Midtown-Manhattan-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659953798.jpg\" "
+      },
+      {
+        "text": "Upper East Side",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-East-Side-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          3437.88,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Upper-East-Side-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786660077385.jpg\" al"
+      },
+      {
+        "text": "Greenpoint",
+        "class": "",
+        "href": "/no-fee-NYC-rentals/new-york-city-neighborhoods/Greenpoint-rental-apartment-listings",
+        "visible": true,
+        "box": [
+          3778.06,
+          211.28,
+          324,
+          477.19
+        ],
+        "expanded": null,
+        "role": null,
+        "outerHTML": "<a href=\"/no-fee-NYC-rentals/new-york-city-neighborhoods/Greenpoint-rental-apartment-listings\" class=\"\" data-animation=\"image-scale\" data-v-bab11075=\"\"><div class=\"capabilities-img-wrapper\" data-v-bab11075=\"\"><div class=\"capabilities-img-container\" data-v-bab11075=\"\" style=\"translate: none; rotate: none; scale: none; will-change: transform; transform: translate(0%, 1.8319%) translate3d(0px, 0px, 0px) scale(1.12, 1.12);\"><img src=\"https://www.stellarmanagement.com/assets/neighborhood/image_1786659841579.jpg\" alt=\"Gr"
+      }
+    ]
+  }
+]
