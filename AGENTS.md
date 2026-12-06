@@ -8,9 +8,15 @@ For a Japanese-market variant based on an existing site, follow [localize-recrea
 When checking animations or interactions against a reference site, follow [verify-site-motion](.agents/skills/verify-site-motion/SKILL.md).
 For end-to-end site work, use the [site-specialist workflow](docs/agents/site-specialist.md).
 
+### サイト制作の機械ゲート
+
+[サイト制作の工程と機械チェック](docs/site-workflows/README.md)を全サイトの共通フローにする。親・サブとも各工程の着手前に `node scripts/site-flow.mjs gate <id> <工程>` を実行し、出力されたスキルを使用する。ゲートが失敗した場合は次工程へ進まず、原版調査・設計図・承認など不足している工程に戻る。
+
+再現は **原版コード・実画面の観測 → 原版JSON → 原版の全行を参照する設計図JSON → 再現実装 → ブラウザ実測と機械照合 → 提示・承認** の順。アレンジは承認版から `generate-arrangement` コマンドで生成し、入力するのは指定済み素材の差し替え値だけ。公開アーカイブは `package` の成功で生成する。検証や承認の記録を代筆して工程を通したり、直接梱包して公開したりしない。
+
 ### ユーザーからサイトのURLを受け取ったとき
 
-制作対象としてサイトのURLを受け取ったら、URLだけの依頼でも **完コピ（再現） → 承認 → アレンジ → 承認** の順で進める。これはスキルの指定や自動発動に関係なく適用するリポジトリ共通の作法。複数のURLを受け取った場合は、サイトごとに版と承認を管理する。
+制作対象としてサイトのURLを受け取ったら、URLだけの依頼でも **原版調査 → JSONの観測表 → JSONの設計図 → 完コピ（再現） → 機械照合 → 承認 → アレンジ → 機械照合 → 承認** の順で進める。これはスキルの指定や自動発動に関係なく適用するリポジトリ共通の作法。複数のURLを受け取った場合は、サイトごとに版と承認を管理する。
 
 共通化するのは作業順と検証方法。再現は原版、アレンジは承認済み再現版から、そのサイト固有のページ、区画、状態、操作を全件洗い出す。共通テンプレート、固定件数、過去のサイトの検査範囲に合わせて削減・統合することは禁止。各版を提示する前に、サブが実装・差分検査・修正・再検査を回し、親が根拠と合否を確認する。確認が足りない箇所は再調査し、作業権限や外部事情で解消できない場合は、該当するタグと理由を付けて保留として報告する。
 
