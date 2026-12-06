@@ -144,3 +144,22 @@ test('承認後の再実測に古い再現版署名を流用できない',t=>{
   f.save(f.record+'/reproduction.json',{...observation,...fingerprints(join(f.root,f.folder))});
   assert.throws(()=>f.run('arrangement'),/承認後に変更/);
 });
+
+test('Gitの変更検査も工程を通っていないサイトを拒否する',t=>{
+  const f=fixture(t);
+  const git=(...args)=>spawnSync('git',args,{cwd:f.root,encoding:'utf8'});
+  assert.equal(git('init','-q').status,0);
+  const commit=()=>git('-c','user.name=Fixture','-c','user.email=fixture@example.test','commit','-qm','fixture');
+  assert.equal(git('add','docs').status,0);
+  assert.equal(commit().status,0);
+  const base=git('rev-parse','HEAD').stdout.trim();
+  f.write(f.folder+'/index.html','<!doctype html><h1>Attempt to skip the flow</h1>');
+  assert.equal(git('add','sites').status,0);
+  const staged=f.command('staged');
+  assert.equal(staged.status,1);
+  assert.match(staged.stderr,/analysis\.approval/);
+  assert.equal(commit().status,0);
+  const ci=f.command('changed',base);
+  assert.equal(ci.status,1);
+  assert.match(ci.stderr,/analysis\.approval/);
+});
