@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "site": "fictional-example",
+  "routes": ["/"],
+  "viewports": [{ "id": "desktop", "width": 1440, "height": 900 }],
+  "rows": [
+    {
+      "id": "main.order",
+      "kind": "structure",
+      "route": "/",
+      "viewport": "desktop",
+      "section": "main",
+      "target": "main",
+      "state": "initial",
+      "status": "確認済み",
+      "value": { "children": ["intro", "featured"] },
+      "evidence": { "code": ["main.html#L10-L25"], "screenshots": ["desktop-initial.png"] }
+    },
+    {
+      "id": "featured.panel.initial",
+      "kind": "layout",
+      "route": "/",
+      "viewport": "desktop",
+      "section": "featured",
+      "target": "panel",
+      "state": "initial",
+      "status": "確認済み",
+      "value": { "rectPx": [510, 190, 420, 510], "position": "sticky", "visible": true, "layer": 2 },
+      "evidence": { "code": ["featured.css#L12-L27"], "screenshots": ["desktop-featured-0.png"] }
+    },
+    {
+      "id": "featured.background.exit",
+      "kind": "motion",
+      "route": "/",
+      "viewport": "desktop",
+      "section": "featured",
+      "target": "background",
+      "state": "second-property",
+      "status": "確認済み",
+      "value": {
+        "trigger": "scroll at 720px into the featured section",
+        "property": "translateY",
+        "delayMs": 0,
+        "durationMs": 1250,
+        "easing": "linear",
+        "direction": "up",
+        "iterations": 1,
+        "keyframes": [{ "atMs": 0, "value": "0%" }, { "atMs": 625, "value": "-15%" }, { "atMs": 1250, "value": "-30%" }]
+      },
+      "evidence": { "code": ["featured.js#L11-L38"], "screenshots": ["desktop-featured-0.png", "desktop-featured-625.png", "desktop-featured-1250.png"] }
+    },
+    {
+      "id": "featured.panel.open",
+      "kind": "operation",
+      "route": "/",
+      "viewport": "desktop",
+      "section": "featured",
+      "target": "panel",
+      "state": "second-property",
+      "status": "確認済み",
+      "value": {
+        "input": "click",
+        "target": "panel",
+        "before": "drawer-closed",
+        "steps": ["start-slide-in", "show-current-property"],
+        "after": "drawer-open"
+      },
+      "evidence": { "code": ["featured.js#L39-L62"], "screenshots": ["desktop-drawer-closed.png", "desktop-drawer-open.png"] }
+    },
+    {
+      "id": "featured.title",
+      "kind": "material",
+      "route": "/",
+      "viewport": "desktop",
+      "section": "featured",
+      "target": "heading",
+      "state": "initial",
+      "status": "確認済み",
+      "value": { "type": "text", "content": "Featured properties" },
+      "evidence": { "code": ["featured.html#L10"], "screenshots": ["desktop-featured-0.png"] }
+    }
+  ]
+}
