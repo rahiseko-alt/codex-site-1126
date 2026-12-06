@@ -8,17 +8,16 @@
 
 ---
 
-## 2026-12-05 Stellar Management 英語版の確認用実装を公開
+## 2026-12-06 Stellar Management の確認版を削除し原版を再調査
 
 **決めたこと**
 
-- Belgrade Arbor は現行の作業ブランチから削除した。旧公開URLを第三者として取得するとHTTP 401。Sitesプロジェクトの管理画面への接続に失敗したため、保存済みプロジェクトは所有者限定で残る。
-- Stellar Management の確認版を独自素材で実装し、固定スクロール、背景とカードの同時切り替え、詳細、地域、検索を確認。トップと下層57ルートを保存した。[差分とスクショ](../../sites/stellar-management-study/docs/comparison.md)
-- ソース c43160c、ブランチ review/property-sites-source-restart。Sitesのバージョン1を公開。[確認版](https://borough-block-stellar-review.kkoheikosehira.chatgpt.site/)
+- ユーザーの指示で Stellar Management の確認版を作業ブランチから削除。Sites は所有者限定に変更。
+- JSON比較ツールの形式で、原版コードと実画面の観測表までを作る。
 
 **次にやること**
 
-- Stellar Managementの確認版についてユーザーの反応を待つ。承認前なら同じ1件の修正・再検査。アレンジや次のサイトを並行で始めない。
+- 原版の観測表を仕上げる。この指示の範囲は観測表まで。
 
 ## 2026-12-05 Belgrade Arbor 確認版の削除と Stellar Management への移行
 
